@@ -102,8 +102,8 @@ sealed class ShortcutSendOutcome(val key: String) {
     val text: String get() = when (this) {
         is Answered -> reply
         Sent -> tr("Sent to Hermes.")
-        StillWorking -> tr("Hermes is still working on it. The answer will be in the chat in Conduit.")
-        NeedsInput -> tr("Hermes needs your answer. Open the chat in Conduit.")
+        StillWorking -> tr("Hermes is still working on it. The answer will be in the chat in CollaborativeIA.")
+        NeedsInput -> tr("Hermes needs your answer. Open the chat in CollaborativeIA.")
         Queued -> tr("Hermes is busy in that chat, so it will read this when its current reply finishes.")
         JoinedRunningReply -> tr("Hermes added this to the reply already running in that chat.")
     }

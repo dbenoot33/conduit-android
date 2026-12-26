@@ -340,11 +340,11 @@ class NotificationActionsTest {
         assertEquals("Hermes is waiting on another command now. Tap to review it.", notRejected.body)
 
         assertEquals(
-            "Conduit couldn't answer it from the notification. Tap to answer it in the chat.",
+            "CollaborativeIA couldn't answer it from the notification. Tap to answer it in the chat.",
             NotificationActions.notSent(ApprovalAnswerOutcome.Unavailable, approve = true)!!.body,
         )
         assertEquals(
-            "Conduit couldn't reach Hermes in time. Tap to answer it in the chat.",
+            "CollaborativeIA couldn't reach Hermes in time. Tap to answer it in the chat.",
             NotificationActions.notSent(ApprovalAnswerOutcome.Failed, approve = false)!!.body,
         )
         assertNull(NotificationActions.notSent(ApprovalAnswerOutcome.Answered, approve = true))

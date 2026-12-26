@@ -130,7 +130,7 @@ internal object PhoneSettingsText {
     }
 
     fun pause(p: PhoneSyncPause) = when (p) {
-        PhoneSyncPause.SignInRequired -> tr("Paused: sign in to this dashboard again. Sharing catches up when you open Conduit.")
+        PhoneSyncPause.SignInRequired -> tr("Paused: sign in to this dashboard again. Sharing catches up when you open CollaborativeIA.")
         PhoneSyncPause.PluginMissing -> tr("Paused: update the CollaborativeIA plugin on this host to share your calendar and phone status.")
         PhoneSyncPause.OtherDashboard -> tr("Waiting: this goes only to the dashboard it was turned on for. Switch back to it to sync.")
         is PhoneSyncPause.PluginOff -> trf("Paused: %s", p.remedy)
@@ -478,7 +478,7 @@ fun PhoneSettingsScreen(
                         ConduitHairlineDivider()
                         SettingsToggleRow(
                             title = tr("Include with messages"),
-                            subtitle = tr("Include your shared battery, Power Save, car mode, and Focus state with messages sent from Conduit."),
+                            subtitle = tr("Include your shared battery, Power Save, car mode, and Focus state with messages sent from CollaborativeIA."),
                             checked = draft.turnStatus, onCheckedChange = { applyChoices(draft.copy(turnStatus = it)) },
                         )
                     }

@@ -166,7 +166,7 @@ class WidgetLaunchLink private constructor(
                 items += "scope=" + enc(reference.scopeProfile)
                 items += "session=" + enc(reference.sessionId)
                 items += "unverified=" + if (reference.isUnverified) "true" else "false"
-                reference.botName?.let { items += "agent=" + enc(it) }
+                reference.botName?.let { items += "bot=" + enc(it) }
             }
             val query = if (items.isEmpty()) "" else "?" + items.joinToString("&")
             return "conduit://widget/v1/${action.route}$query"

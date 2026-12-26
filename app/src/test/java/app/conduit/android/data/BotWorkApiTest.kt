@@ -264,7 +264,7 @@ class BotWorkApiTest {
         assertFalse(BotWorkApi.workstreamActMayHaveLanded(IOException("other")))
 
         assertEquals(
-            "No answer from this bot's work. Its chat shows whether it went in.",
+            "No answer from this agent's work. Its chat shows whether it went in.",
             BotWorkApi.workstreamActRefusal(DashboardHttpException(504, "Gateway Timeout")),
         )
         assertEquals(
@@ -272,11 +272,11 @@ class BotWorkApiTest {
             BotWorkApi.workstreamActRefusal(DashboardHttpException(409, "W1 can't continue while it's running.")),
         )
         assertEquals(
-            "Couldn't reach this bot's work. Try again in a moment.",
+            "Couldn't reach this agent's work. Try again in a moment.",
             BotWorkApi.workstreamActRefusal(DashboardHttpException(500, "")),
         )
         assertEquals(
-            "Couldn't reach this bot's work. Try again in a moment.",
+            "Couldn't reach this agent's work. Try again in a moment.",
             BotWorkApi.workstreamActRefusal(IOException("boom")),
         )
         assertEquals(
@@ -284,7 +284,7 @@ class BotWorkApiTest {
             BotWorkApi.questionAnswerRefusal(DashboardHttpException(409, "Already answered.")),
         )
         assertEquals(
-            "Couldn't reach this bot's work. Try again in a moment.",
+            "Couldn't reach this agent's work. Try again in a moment.",
             BotWorkApi.questionAnswerRefusal(IOException("boom")),
         )
     }

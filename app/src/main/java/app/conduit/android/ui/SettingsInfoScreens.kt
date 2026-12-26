@@ -340,7 +340,7 @@ fun HelpPrivacyScreen(
                         .fillMaxWidth()
                         .padding(14.dp),
                 ) {
-                    Footnote(tr("Hermes Conduit is an independent client and is not affiliated with or endorsed by Nous Research. © 2026 Hermes Conduit."))
+                    Footnote(tr("Hermes CollaborativeIA is an independent client and is not affiliated with or endorsed by Nous Research. © 2026 Hermes CollaborativeIA."))
                 }
             }
         }
@@ -466,7 +466,7 @@ fun ConnectionSettingsScreen(
                             onClick = onReconnect,
                             modifier = Modifier.fillMaxWidth(),
                         )
-                        Footnote(tr("Reconnect only reconnects Conduit."))
+                        Footnote(tr("Reconnect only reconnects CollaborativeIA."))
                     }
                 }
             }

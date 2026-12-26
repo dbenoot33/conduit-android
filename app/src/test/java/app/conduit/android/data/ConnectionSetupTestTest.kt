@@ -198,7 +198,7 @@ class ConnectionSetupTestTest {
         val state = fold(runProbe(ConnectionSetupResult(baseUrl(), "ana", "s3cret")))
         assertEquals(ConnectionSetupTestStage.DASHBOARD, state.failedStage)
         assertEquals(ConnectionSetupTestFailure.ACCESS_DENIED, state.failedFailure)
-        assertTrue(state.terminalMessage!!.startsWith("Conduit reached the server, but it refused this device."))
+        assertTrue(state.terminalMessage!!.startsWith("CollaborativeIA reached the server, but it refused this device."))
         assertEquals(1, server.requestCount)
     }
 

@@ -189,7 +189,7 @@ class CallPhotoTest {
         // compress() throws IllegalStateException for it.
         val gone = photo(64, 48).apply { recycle() }
         val failure = runBlocking { addCallPhoto(context, gone, chat(ChatIds(live = "live", stored = "stored")), live = null) }
-        assertEquals("Conduit couldn't save the photo. Try again.", failure)
+        assertEquals("CollaborativeIA couldn't save the photo. Try again.", failure)
         assertTrue(store.pendingScreenshots.value.isEmpty())
         assertEquals(before, stagedFiles())
     }

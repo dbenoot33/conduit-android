@@ -295,7 +295,7 @@ object LiveTurnCopy {
             val bot = attributes.profileName.clean()
             val chat = attributes.chatTitle.clean()
             when {
-                bot != null && chat != null && !bot.equals(chat, ignoreCase = true) -> "$agent · $chat"
+                bot != null && chat != null && !bot.equals(chat, ignoreCase = true) -> "$bot · $chat"
                 else -> chat ?: bot ?: "Hermes"
             }
         }

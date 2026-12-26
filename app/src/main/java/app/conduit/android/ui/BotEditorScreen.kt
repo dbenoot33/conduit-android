@@ -326,7 +326,7 @@ fun BotEditorScreen(
                     }
                 }
             }
-            Footnote(tr("Shown until the bot has a picture. Its color is the bot's color in Conduit."))
+            Footnote(tr("Shown until the agent has a picture. Its color is the agent's color in CollaborativeIA."))
         }
 
         // --- Name ---

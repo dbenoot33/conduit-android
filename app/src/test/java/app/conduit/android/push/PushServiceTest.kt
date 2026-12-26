@@ -416,7 +416,7 @@ class PushServiceTest {
             service(store(), dashboard).pair("work")
             fail("a failed kanban roster read should surface")
         } catch (e: PushException) {
-            assertTrue(e.message!!.contains("Paired work, but couldn't load the other bots"))
+            assertTrue(e.message!!.contains("Paired work, but couldn't load the other agents"))
         }
     }
 
@@ -431,7 +431,7 @@ class PushServiceTest {
             service(store(), dashboard).pair("work")
             fail("a failed roster read should surface")
         } catch (e: PushException) {
-            assertTrue(e.message!!.contains("Paired work, but couldn't load the other bots"))
+            assertTrue(e.message!!.contains("Paired work, but couldn't load the other agents"))
         }
         // The viewed bot paired before the roster read failed; no silent fallback ran.
         assertEquals(listOf("work"), dashboard.calls.filter { it.path == pairPath }.map { it.profile })
@@ -478,7 +478,7 @@ class PushServiceTest {
             service(store, dashboard).pair("work")
             fail("a bot that refuses pairing should be reported")
         } catch (e: PushException) {
-            assertTrue(e.message!!.contains("Paired 2 of 3 bots. Failed: lab"))
+            assertTrue(e.message!!.contains("Paired 2 of 3 agents. Failed: lab"))
         }
         assertEquals(setOf("work", "home"), store.keyRecords().map { it.profile }.toSet())
     }
@@ -545,7 +545,7 @@ class PushServiceTest {
             push.pair("work")
             fail("a bot that refuses pairing should be reported")
         } catch (e: PushException) {
-            assertTrue(e.message!!.contains("Paired 2 of 3 bots. Failed: home"))
+            assertTrue(e.message!!.contains("Paired 2 of 3 agents. Failed: home"))
         }
 
         assertEquals(setOf("work", "lab"), store.keyRecords().map { it.profile }.toSet())

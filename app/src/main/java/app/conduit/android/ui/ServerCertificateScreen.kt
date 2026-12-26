@@ -57,7 +57,7 @@ fun ServerCertificateScreen(address: String, onBack: () -> Unit) {
             when (val found = check) {
                 null -> Unit
                 ServerCertificateCheck.AlreadyTrusted ->
-                    Finding(tr("Android already trusts this server’s certificate, so certificates aren’t what’s stopping Conduit."))
+                    Finding(tr("Android already trusts this server’s certificate, so certificates aren’t what’s stopping CollaborativeIA."))
                 ServerCertificateCheck.ChainIncomplete ->
                     Finding(tr("The server doesn’t send its full certificate chain, so CollaborativeIA can’t save the root. Set the server to send the full chain. If you made the authority yourself, also install its root certificate from wherever you made it."))
                 ServerCertificateCheck.NotAnAuthority ->

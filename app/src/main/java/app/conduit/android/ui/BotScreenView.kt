@@ -330,7 +330,7 @@ fun BotScreenScreen(
                             BotScreenAvailability.Unsupported -> ConduitEmptyState(
                                 icon = ConduitIcons.Desktop,
                                 title = tr("No screen on this host"),
-                                description = tr("A agent's screen needs Hermes on a Linux host and a recent Hermes."),
+                                description = tr("An agent's screen needs Hermes on a Linux host and a recent Hermes."),
                                 modifier = Modifier.padding(top = 48.dp),
                             )
                             is BotScreenAvailability.Failed -> ConduitEmptyState(

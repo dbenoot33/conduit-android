@@ -80,7 +80,7 @@ object MiniAppWeb {
         (function(){var q=Promise.resolve();
         function forget(){return caches.keys().then(function(ks){return Promise.all(ks.map(function(k){return caches.delete(k);}));}).then(function(){return navigator.serviceWorker?navigator.serviceWorker.getRegistration():null;}).then(function(reg){return reg?reg.unregister():null;}).catch(function(){});}
         function call(p){return fetch('/api/ask',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({prompt:String(p)})})
-        .then(function(r){if(r.status===401||r.status===410||r.status===423){forget().then(function(){location.reload();});}return r.json().catch(function(){throw new Error('Conduit sent an answer this app can\'t read')});},function(){throw new Error('Open Conduit, then try again')})
+        .then(function(r){if(r.status===401||r.status===410||r.status===423){forget().then(function(){location.reload();});}return r.json().catch(function(){throw new Error('CollaborativeIA sent an answer this app can\'t read')});},function(){throw new Error('Open CollaborativeIA, then try again')})
         .then(function(j){if(!j.ok)throw new Error(j.text);return j.text;});}
         window.hermes=Object.freeze({ask:function(p){var r=q.then(function(){return call(p);});q=r.catch(function(){});return r;}});
         if('serviceWorker' in navigator){
@@ -178,7 +178,7 @@ object MiniAppWeb {
               await Promise.all(ks.map(k => caches.delete(k)));
               await self.registration.unregister().catch(() => {});
             }
-            // The cached page, while Conduit served it within OFFLINE_DAYS.
+            // The cached page, while CollaborativeIA served it within OFFLINE_DAYS.
             async function cached() {
               try {
                 const c = await caches.open(CACHE);
@@ -190,7 +190,7 @@ object MiniAppWeb {
               }
             }
             async function offline() {
-              return (await cached()) || new Response('Open Conduit to load this app.', { status: 503, headers: { 'Content-Type': 'text/plain; charset=utf-8' } });
+              return (await cached()) || new Response('Open CollaborativeIA to load this app.', { status: 503, headers: { 'Content-Type': 'text/plain; charset=utf-8' } });
             }
             async function page(req) {
               try {
@@ -208,7 +208,7 @@ object MiniAppWeb {
                   } catch (_) {}
                   return res;
                 }
-                // Conduit is up but busy or broken: the cached copy beats an error page.
+                // CollaborativeIA is up but busy or broken: the cached copy beats an error page.
                 if (res.status >= 500) return (await cached()) || res;
                 return res;
               } catch (_) {
@@ -249,7 +249,7 @@ object MiniAppWeb {
      */
     fun removedPage(): String = notice(
         tr("This app was removed"),
-        tr("It was removed in Conduit. You can uninstall it from your home screen."),
+        tr("It was removed in CollaborativeIA. You can uninstall it from your home screen."),
         script = WIPE,
     )
 
@@ -265,7 +265,7 @@ object MiniAppWeb {
      */
     fun retiredPage(): String = notice(
         tr("This app now opens inside CollaborativeIA"),
-        tr("Its dashboard uses App Lock, so it can't run outside Conduit. Open it from Conduit, and uninstall this copy from your home screen."),
+        tr("Its dashboard uses App Lock, so it can't run outside CollaborativeIA. Open it from CollaborativeIA, and uninstall this copy from your home screen."),
         script = WIPE,
     )
 

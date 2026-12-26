@@ -50,7 +50,7 @@ object CallBotAction {
     const val EXTRA_PROFILE = "extra_profile"
     private const val MAX = 512
 
-    fun title(): String = tr("Call a Agent")
+    fun title(): String = tr("Call an Agent")
 
     fun profileSwitchNotice(plan: CallBotPlan): String? =
         if (plan.switchedProfile) trf("This will switch your active profile from %s to %s.", plan.currentProfile, plan.profile) else null

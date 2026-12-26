@@ -161,7 +161,7 @@ class AgentSettingsUiTest {
         composeRule.onNodeWithText("Ask me every time").assertIsSelected()
         composeRule.onNodeWithText("Off").performClick()
         composeRule.onNodeWithText("Off").assertIsSelected()
-        composeRule.onNodeWithText("Hermes can explain Conduit's settings but can't change them.").assertExists()
+        composeRule.onNodeWithText("Hermes can explain CollaborativeIA's settings but can't change them.").assertExists()
         assertEquals(AgentSettingsMode.Off, sync.mode)
     }
 }

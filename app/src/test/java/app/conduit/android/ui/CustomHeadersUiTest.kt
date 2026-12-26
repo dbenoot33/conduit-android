@@ -111,7 +111,7 @@ class CustomHeadersUiTest {
         type("Header 1 name", "X Key")
         compose.onNodeWithText("This isn’t a valid header name. Use letters, digits, and dashes.").assertExists()
         type("Header 1 name", "Cookie")
-        compose.onNodeWithText("Conduit manages this header itself, so it can't be set here.").assertExists()
+        compose.onNodeWithText("CollaborativeIA manages this header itself, so it can't be set here.").assertExists()
         compose.onNodeWithText("Save").performScrollTo().assertIsNotEnabled()
 
         type("Header 1 name", "X-Key")

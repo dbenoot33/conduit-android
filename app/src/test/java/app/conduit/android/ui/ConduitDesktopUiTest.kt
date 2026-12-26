@@ -37,9 +37,9 @@ class ConduitDesktopUiTest {
             ConduitTheme { ConduitDesktopScreen({ true }, connected, onPairComputer = {}, onBack = {}) }
         }
         composeRule.onNodeWithText("hermesconduit.app/desktop").assertExists()
-        composeRule.onNodeWithText("Conduit for desktop has used this Hermes.").assertDoesNotExist()
+        composeRule.onNodeWithText("CollaborativeIA for desktop has used this Hermes.").assertDoesNotExist()
         connected = true
-        composeRule.onNodeWithText("Conduit for desktop has used this Hermes.").assertExists()
+        composeRule.onNodeWithText("CollaborativeIA for desktop has used this Hermes.").assertExists()
     }
 
     @Test

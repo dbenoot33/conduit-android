@@ -140,7 +140,7 @@ internal object LocationSettingsText {
     }
 
     fun pause(p: SyncPause): String = when (p) {
-        SyncPause.SignInRequired -> tr("Paused: sign in to this dashboard again. Location is sent again once you open Conduit.")
+        SyncPause.SignInRequired -> tr("Paused: sign in to this dashboard again. Location is sent again once you open CollaborativeIA.")
         SyncPause.PluginMissing -> tr("Paused: update the CollaborativeIA plugin on this host to share your location.")
         is SyncPause.PluginOff -> trf("Paused: %s", p.remedy)
         is SyncPause.Refused -> trf("Paused: the host refused location data (%s).", p.detail)
@@ -426,7 +426,7 @@ fun LocationSettingsScreen(onBack: () -> Unit) {
             ) {
                 SettingsToggleRow(
                     title = tr("In the background"),
-                    subtitle = tr("On Android this sends a position when you open Conduit. It doesn't follow you in the background or notice saved places yet; with location allowed all the time, Walking past can notice shops near you."),
+                    subtitle = tr("On Android this sends a position when you open CollaborativeIA. It doesn't follow you in the background or notice saved places yet; with location allowed all the time, Walking past can notice shops near you."),
                     checked = settings.background,
                     onCheckedChange = { on ->
                         if (on) requestLayer("background") else controller.setLayer(background = false)

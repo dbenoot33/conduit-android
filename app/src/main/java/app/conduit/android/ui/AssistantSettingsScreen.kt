@@ -107,7 +107,7 @@ fun AssistantSettingsScreen(onBack: () -> Unit) {
                 ConduitHairlineDivider(insetStart = 14.dp)
                 Box(Modifier.fillMaxWidth()) {
                     SettingsBadgeRow(
-                        title = tr("Bot / Profile"), subtitle = if (target == AssistantConversationTarget.BotChat) tr("The agent whose Agent Chat the assistant opens.") else tr("The profile new assistant chats use."),
+                        title = tr("Agent / Profile"), subtitle = if (target == AssistantConversationTarget.BotChat) tr("The agent whose Agent Chat the assistant opens.") else tr("The profile new assistant chats use."),
                         icon = Icons.Rounded.SmartToy, iconTint = ConduitColors.Voice, trailingValue = profileDisplayName(selectedProfile, roster), onClick = { menuOpen = true },
                     )
                     ProfileDropdownMenu(menuOpen, selectedProfile, profileChoices, roster, { menuOpen = false }) { selectedProfile = it; prefs.conversationProfile = it; menuOpen = false }
@@ -139,9 +139,9 @@ fun AssistantSettingsScreen(onBack: () -> Unit) {
                 if (offerScreenContext && systemAccess.anyDisabled) {
                     Column(Modifier.fillMaxWidth().padding(start = 14.dp, end = 14.dp, bottom = 14.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
                         val notice = when {
-                            systemAccess.allDisabled -> tr("Android's screen text and screenshot access are off for Conduit. Turn them on in Digital assistant settings.")
-                            systemAccess.textEnabled == false -> tr("Android's on-screen text access is off for Conduit. Turn it on in Digital assistant settings.")
-                            else -> tr("Android's screenshot access is off for Conduit. Turn it on in Digital assistant settings.")
+                            systemAccess.allDisabled -> tr("Android's screen text and screenshot access are off for CollaborativeIA. Turn them on in Digital assistant settings.")
+                            systemAccess.textEnabled == false -> tr("Android's on-screen text access is off for CollaborativeIA. Turn it on in Digital assistant settings.")
+                            else -> tr("Android's screenshot access is off for CollaborativeIA. Turn it on in Digital assistant settings.")
                         }
                         SettingsNoticeBanner(message = notice)
                         ConduitAccentButton(tr("Open assistant settings"), openSystemSettings, btnMod, style = AccentButtonStyle.TONAL)

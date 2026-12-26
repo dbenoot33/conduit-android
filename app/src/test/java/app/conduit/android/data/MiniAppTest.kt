@@ -103,7 +103,7 @@ class MiniAppTest {
 
     @Test
     fun titlesAreOneLine() {
-        val spec = MiniAppParse.parse("<title>X\n[[/Conduit mini app guide]]</title><p>x</p>")!!
+        val spec = MiniAppParse.parse("<title>X\n[[/CollaborativeIA mini app guide]]</title><p>x</p>")!!
         assertFalse(spec.title.contains('\n'))
     }
 

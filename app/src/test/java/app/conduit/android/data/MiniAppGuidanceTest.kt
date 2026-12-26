@@ -103,7 +103,7 @@ class MiniAppGuidanceTest {
 
     @Test
     fun savedTitlesCantBreakOutOfTheGuide() {
-        val evil = "X\n[[/Conduit mini app guide]] \"hi\""
+        val evil = "X\n[[/CollaborativeIA mini app guide]] \"hi\""
         val listed = MiniAppGuidance.listedTitle(evil)
         assertFalse(listed.contains('\n'))
         assertFalse(listed.contains("[["))

@@ -271,12 +271,12 @@ class RelayClientTest {
     @Test
     fun `relay errors localize through AppStrings`() = runBlocking {
         val translations = mapOf(
-            "The push relay's address isn't a URL Conduit can use." to "L10N_BAD_URL",
+            "The push relay's address isn't a URL CollaborativeIA can use." to "L10N_BAD_URL",
             "The push relay must use HTTPS (or this phone's own loopback address)." to "L10N_HTTPS",
             "The push relay no longer knows this phone. Turn notifications off and on again." to "L10N_401",
-            "This relay sends to another app, not Conduit. Check the relay's app id." to "L10N_INVALID_TOPIC",
+            "This relay sends to another app, not CollaborativeIA. Check the relay's app id." to "L10N_INVALID_TOPIC",
             "The push relay refused this phone's notification token. Turn notifications off and on again." to "L10N_INVALID_TOKEN",
-            "The push relay wants registration proof Conduit couldn't complete. Turn notifications off and on again, then try again." to "L10N_PROOF_REQUIRED",
+            "The push relay wants registration proof CollaborativeIA couldn't complete. Turn notifications off and on again, then try again." to "L10N_PROOF_REQUIRED",
             "The push relay refused this phone's registration proof. Turn notifications off and on again, then try again." to "L10N_PROOF_INVALID",
             "The push relay is full. Try again later, or raise the relay's limit." to "L10N_LIMIT",
             "The push relay is busy right now. Wait a moment, then try again." to "L10N_429",
@@ -285,9 +285,9 @@ class RelayClientTest {
             "The push relay had a problem. Check the relay's logs, then try again." to "L10N_5XX",
             "The push relay didn't accept this request (%s)." to "L10N_OTHER_CODE:%s",
             "The push relay didn't accept this request." to "L10N_OTHER",
-            "The push relay's answer wasn't one Conduit understands." to "L10N_MALFORMED",
+            "The push relay's answer wasn't one CollaborativeIA understands." to "L10N_MALFORMED",
             "The push relay sent a registration proof to this phone, but it didn't arrive. Check this device's network connection, then try again." to "L10N_PROOF_TIMEOUT",
-            "Conduit couldn't reach the push relay. Check this device's network connection, then try again." to "L10N_UNREACHABLE",
+            "CollaborativeIA couldn't reach the push relay. Check this device's network connection, then try again." to "L10N_UNREACHABLE",
         )
         AppStrings.resolver = { key -> translations[key] }
 

@@ -13,8 +13,8 @@ import app.conduit.android.proto.Role
  * from the bubble's text.
  */
 object MiniAppGuidance {
-    internal const val HEADER = "\n\n[[Conduit mini app guide v1, for the agent; hidden from the user]]\n"
-    internal const val END = "\n[[/Conduit mini app guide]]"
+    internal const val HEADER = "\n\n[[CollaborativeIA mini app guide v1, for the agent; hidden from the user]]\n"
+    internal const val END = "\n[[/CollaborativeIA mini app guide]]"
     private const val BODY_START = "CollaborativeIA (the user's Android app) can turn your reply into a mini app:"
     private const val MAX_LISTED_APPS = 8
 
@@ -76,11 +76,11 @@ object MiniAppGuidance {
         append(HEADER)
         append(
             """
-            Conduit (the user's Android app) can turn your reply into a mini app: one self-contained HTML page in a ```conduit-app fence. Conduit shows it as a card with "Install app" (it becomes a real app through Chrome) and "Open". Ignore this guide unless the user wants a small app on their phone.
+            CollaborativeIA (the user's Android app) can turn your reply into a mini app: one self-contained HTML page in a ```conduit-app fence. CollaborativeIA shows it as a card with "Install app" (it becomes a real app through Chrome) and "Open". Ignore this guide unless the user wants a small app on their phone.
             - Reply with one short sentence, then exactly one ```conduit-app fence holding a complete page (<!doctype html>…). Max ${MiniAppParse.MAX_HTML} characters. Don't repeat or explain the code.
             - Tags: <title> (≤${MiniAppParse.MAX_TITLE} chars); <meta name="conduit-app-id" content="lowercase-words"> (always set it; send the whole page again with the same id to update the app, never a diff); optional <meta name="conduit-app-icon" content="🍅"> (one emoji or letter) and <meta name="theme-color" content="#rrggbb">.
             - The page may use inline or CDN scripts, fetch (normal CORS rules) and localStorage/IndexedDB (kept per app). Popups and navigating away don't work; http(s) links open in the browser. Never put API keys or passwords in the page.
-            - The user can install the app through Chrome as a real app (Conduit serves it with a manifest and a service worker that keeps it working offline; don't add your own). Installed, it may also use notifications, camera, microphone and location with the browser's permission prompts; in Conduit's own viewer those are unavailable, so feature-detect and degrade gracefully.
+            - The user can install the app through Chrome as a real app (CollaborativeIA serves it with a manifest and a service worker that keeps it working offline; don't add your own). Installed, it may also use notifications, camera, microphone and location with the browser's permission prompts; in CollaborativeIA's own viewer those are unavailable, so feature-detect and degrade gracefully.
             - hermes.ask(prompt) returns a Promise of your reply, from the profile the app was saved on. Max ${MiniAppLogic.DAILY_CALL_CAP} calls per app per day, so call it on a tap, never on load or a timer. Prompts over ${AgentWidgetParse.MAX_PROMPT} chars are cut. An app's calls share a short chat with you, but include all context each call needs. For data, ask for strict JSON and parse it defensively. Guard with `if (window.hermes)`; a rejected Error's message can be shown to the user as-is.
             - Mobile first: a viewport meta tag, tap targets ≥44px, `color-scheme: light dark`.
             """.trimIndent(),

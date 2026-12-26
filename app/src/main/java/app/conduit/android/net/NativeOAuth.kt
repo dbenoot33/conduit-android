@@ -203,12 +203,12 @@ class LoopbackCallbackServer(private val expectedState: String) {
                 is NativeOAuthFlow.CallbackParse.Code -> {
                     writeResponse(
                         conn, 200, "OK",
-                        "Signed in to Hermes. You can close this window and return to Conduit.",
+                        "Signed in to Hermes. You can close this window and return to CollaborativeIA.",
                     )
                     finish { it.complete(parsed.code) }
                 }
                 is NativeOAuthFlow.CallbackParse.Rejected -> {
-                    writeResponse(conn, 400, "Bad Request", "Sign-in was not completed. You can return to Conduit.")
+                    writeResponse(conn, 400, "Bad Request", "Sign-in was not completed. You can return to CollaborativeIA.")
                     finish { it.completeExceptionally(BrowserSignInRejectedException(parsed.error)) }
                 }
                 NativeOAuthFlow.CallbackParse.StateMismatch -> writeResponse(

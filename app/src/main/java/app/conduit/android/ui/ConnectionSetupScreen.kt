@@ -152,7 +152,7 @@ internal fun tailscaleChecklistLines(): List<String> = listOf(
     tr("Both are signed in to the same tailnet."),
     tr("The Hermes dashboard is running."),
     tr("Hermes configures Tailscale Serve for the dashboard."),
-    tr("Hermes tells you the address to enter into Conduit."),
+    tr("Hermes tells you the address to enter into CollaborativeIA."),
 )
 
 @Composable

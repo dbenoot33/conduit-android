@@ -118,7 +118,7 @@ internal object HealthSettingsText {
     }
 
     fun pause(p: SyncPause): String = when (p) {
-        SyncPause.SignInRequired -> tr("Paused: sign in to this dashboard again. Health data is sent again once you open Conduit.")
+        SyncPause.SignInRequired -> tr("Paused: sign in to this dashboard again. Health data is sent again once you open CollaborativeIA.")
         SyncPause.PluginMissing -> tr("Update the CollaborativeIA plugin on your Hermes host to share health data.")
         is SyncPause.PluginOff -> trf("Paused: %s", p.remedy)
         is SyncPause.Refused -> trf("Paused: the host refused health data (%s).", p.detail)

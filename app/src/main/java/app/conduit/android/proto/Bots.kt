@@ -20,7 +20,7 @@ import kotlinx.serialization.json.intOrNull
  */
 object BotMode {
     /** A wire constant, never a user-facing literal (iOS `canonicalChatTitle`). */
-    const val CANONICAL_CHAT_TITLE = "Agent Chat"
+    const val CANONICAL_CHAT_TITLE = "Bot Chat"
 
     /** Upper bound for the per-profile exact-title lookup (iOS `lookupSessionLimit`). */
     const val LOOKUP_SESSION_LIMIT = 200

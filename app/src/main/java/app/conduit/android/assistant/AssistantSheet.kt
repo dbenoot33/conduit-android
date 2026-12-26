@@ -543,7 +543,7 @@ internal fun AssistantReadyStage(
         ) {
             when {
                 state.systemContextBlocked -> SettingsNoticeBanner(
-                    tr("Android's screen context is off for Conduit. Turn on screen text or screenshot access in Digital assistant settings."),
+                    tr("Android's screen context is off for CollaborativeIA. Turn on screen text or screenshot access in Digital assistant settings."),
                     trailing = { ConduitAccentButton(tr("Settings"), { AssistantRole.openSettings(context) }, Modifier.heightIn(min = 44.dp), style = AccentButtonStyle.TONAL) },
                 )
                 state.waitingForContext -> WorkingRow(tr("Checking screen…"))

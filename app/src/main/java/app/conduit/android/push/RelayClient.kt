@@ -362,7 +362,7 @@ class RelayClient(
         val code = body?.string("error") ?: ""
         return when {
             status == 401 -> tr("The push relay no longer knows this phone. Turn notifications off and on again.")
-            code == "invalid_topic" -> tr("This relay sends to another app, not Conduit. Check the relay's app id.")
+            code == "invalid_topic" -> tr("This relay sends to another app, not CollaborativeIA. Check the relay's app id.")
             code == "invalid_device_token" -> tr("The push relay refused this phone's notification token. Turn notifications off and on again.")
             code == "token_proof_required" ->
                 tr("The push relay wants registration proof CollaborativeIA couldn't complete. Turn notifications off and on again, then try again.")

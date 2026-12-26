@@ -851,7 +851,7 @@ class GptLiveConversationControllerTest {
 
     @Test fun aBriefingTheHostDidNotTakeIsAppended() = call {
         peer.started()
-        assertTrue(peer.appended("session.instructions.append").joinToString("").contains("Conduit voice app rules"))
+        assertTrue(peer.appended("session.instructions.append").joinToString("").contains("CollaborativeIA voice app rules"))
     }
 
     @Test fun aPictureIsMentionedQuietly() = call {

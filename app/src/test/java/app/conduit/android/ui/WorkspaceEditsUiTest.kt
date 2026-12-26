@@ -189,7 +189,7 @@ class WorkspaceEditsUiTest {
         show(waitFor = "src")
         menu("src", "Delete")
         waitForText("The folder and everything in it are deleted")
-        waitForText("anything Conduit doesn't list")
+        waitForText("anything CollaborativeIA doesn't list")
         compose.onNodeWithText("Cancel").performClick()
         assertTrue(host.posts.isEmpty())
     }

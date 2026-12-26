@@ -188,7 +188,7 @@ fun ConnectionSetupAssistant(onUseAddress: (ConnectionSetupResult) -> Unit, onCl
                     MethodRow("Tailscale", tr("Use Tailscale when you want to reach Hermes securely while away from home."), tr("Recommended for remote access")) {
                         flow = flow.selectMethod(AccessMethod.TAILSCALE)
                     }
-                    MethodRow(tr("Cloudflare Tunnel (free)"), tr("No Tailscale needed: Cloudflare gives the dashboard a public HTTPS address you enter in Conduit."), tr("Free to use")) {
+                    MethodRow(tr("Cloudflare Tunnel (free)"), tr("No Tailscale needed: Cloudflare gives the dashboard a public HTTPS address you enter in CollaborativeIA."), tr("Free to use")) {
                         flow = flow.selectMethod(AccessMethod.CLOUDFLARE)
                     }
                     MethodRow(tr("I already have a domain or reverse proxy"), tr("Use this if you already access Hermes through an HTTPS hostname you manage.")) {
@@ -226,7 +226,7 @@ fun ConnectionSetupAssistant(onUseAddress: (ConnectionSetupResult) -> Unit, onCl
                     tr("Both are signed in to the same tailnet."),
                     tr("The Hermes dashboard is running."),
                     tr("Hermes configures Tailscale Serve for the dashboard."),
-                    tr("Hermes tells you the address to enter into Conduit."),
+                    tr("Hermes tells you the address to enter into CollaborativeIA."),
                 ),
                 note = tr("CollaborativeIA never installs or configures Tailscale, and it doesn’t assume an address or port — Hermes tells you what to use."),
                 onReady = { flow = flow.confirmDetailsReady() },
@@ -239,7 +239,7 @@ fun ConnectionSetupAssistant(onUseAddress: (ConnectionSetupResult) -> Unit, onCl
                     tr("cloudflared is installed on the Hermes machine."),
                     tr("The Hermes dashboard is running."),
                     tr("Hermes starts a quick tunnel for the dashboard (cloudflared tunnel --url http://localhost:9119, with your dashboard port), or a named tunnel on your own domain."),
-                    tr("Hermes tells you the address to enter into Conduit."),
+                    tr("Hermes tells you the address to enter into CollaborativeIA."),
                 ),
                 note = tr("A quick tunnel's address changes when it restarts, and anyone who finds it can try to sign in — keep your dashboard password strong. A named tunnel on your own domain (optionally behind Cloudflare Access) is steadier. CollaborativeIA itself never exposes your machine; the tunnel runs on the Hermes machine.") +
                     " " +

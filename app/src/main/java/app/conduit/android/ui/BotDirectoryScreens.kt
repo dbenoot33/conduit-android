@@ -208,7 +208,7 @@ fun BotDirectorySettingsScreen(connection: ConduitConnection, onBack: () -> Unit
         }
         item {
             Text(
-                tr("Your agents register what they have, keep or can get, so the others know whom to ask. The directory holds titles, short descriptions and where things are, never their contents, and finding an entry gives a agent nothing: it still has to ask the agent that has it. A agent can make one of its entries more private; only you can open one up, here or in a agent's Holds."),
+                tr("Your agents register what they have, keep or can get, so the others know whom to ask. The directory holds titles, short descriptions and where things are, never their contents, and finding an entry gives an agent nothing: it still has to ask the agent that has it. An agent can make one of its entries more private; only you can open one up, here or in an agent's Holds."),
                 color = ConduitColors.TextSecondary,
                 style = MaterialTheme.typography.bodySmall,
                 modifier = Modifier.padding(horizontal = ConduitSpacing.XS),

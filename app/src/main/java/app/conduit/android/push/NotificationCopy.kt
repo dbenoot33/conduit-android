@@ -52,7 +52,7 @@ object NotificationCopy {
             )
             "phone.changes" -> Preview(
                 title = if (named) trf("%s has a change for you", name) else tr("Hermes has a change for you"),
-                body = tr("Tap to review it in Conduit."),
+                body = tr("Tap to review it in CollaborativeIA."),
             )
             "room.invite" -> Preview(title = tr("Room invite"), body = tr("Someone you've linked with invited you to a room."))
             "feed.report" -> Preview(title = tr("Feed report"), body = tr("New report in your Inbox."))

@@ -501,7 +501,7 @@ class AssistantActivity : FragmentActivity() {
         })[key, ChatViewModel::class.java]
         val botChat = assistantPrefs.conversationTarget == AssistantConversationTarget.BotChat && !lockScreenMode
         (stored?.let { it to profile } ?: if (botChat) resolveLinkedBotChat(conn, profile) else null)?.let { (id, owner) ->
-            return AssistantSession(vm("assistant-agent-$owner-$id-$launchId") { ChatViewModel.forStored(conn, id, app.chatCache, profile = owner, onNotificationEvent = onNotification, dashboardIdProvider = dashId, hermesInboxStore = app.hermesInboxStore) }, owner)
+            return AssistantSession(vm("assistant-bot-$owner-$id-$launchId") { ChatViewModel.forStored(conn, id, app.chatCache, profile = owner, onNotificationEvent = onNotification, dashboardIdProvider = dashId, hermesInboxStore = app.hermesInboxStore) }, owner)
         }
         return AssistantSession(vm("assistant-new-$profile-$launchId") { ChatViewModel.forNew(conn, cache = app.chatCache, profile = profile, onNotificationEvent = onNotification, dashboardIdProvider = dashId, hermesInboxStore = app.hermesInboxStore) }, profile)
     }

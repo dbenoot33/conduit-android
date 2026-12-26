@@ -138,7 +138,7 @@ class PairComputerTest {
         MlKit.initialize(RuntimeEnvironment.getApplication())
         open(home, link = null)
         composeRule.onNodeWithText("Scan Code").performClick()
-        composeRule.onNodeWithText("Point the camera at the code Conduit shows on your computer.").assertExists()
+        composeRule.onNodeWithText("Point the camera at the code CollaborativeIA shows on your computer.").assertExists()
         composeRule.runOnUiThread { back!!.onBackPressed() }
         composeRule.onNodeWithText("Scan Code").assertExists()
         assertEquals(0, left)

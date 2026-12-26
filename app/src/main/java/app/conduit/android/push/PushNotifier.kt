@@ -730,7 +730,7 @@ class PushNotifier(
         notificationId = LOCAL_TEST_NOTIFICATION_ID,
         channel = CHANNEL_REPLIES,
         title = tr("CollaborativeIA notifications work"),
-        body = tr("This is a local test notification from Conduit."),
+        body = tr("This is a local test notification from CollaborativeIA."),
         tap = null,
         bigText = true,
     )

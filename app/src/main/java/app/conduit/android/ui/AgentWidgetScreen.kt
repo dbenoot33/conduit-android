@@ -112,7 +112,7 @@ fun AgentWidgetScreen(widgetId: String, onBack: () -> Unit) {
                             return@launch
                         }
                         val specJson = AgentWidgetParse.toJson(current.spec).toString()
-                        val prompt = "Here is my Conduit home-screen widget spec:\n\n" +
+                        val prompt = "Here is my CollaborativeIA home-screen widget spec:\n\n" +
                             "```json\n$specJson\n```\n\n" +
                             "Change it: $request\n\n" +
                             "Reply with the full updated spec in a ```${AgentWidgetSpec.FENCE_LANGUAGE} code block, " +

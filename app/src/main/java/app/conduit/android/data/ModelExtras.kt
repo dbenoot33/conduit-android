@@ -174,7 +174,7 @@ data class HelperModelSlot(
             "conduit_predict" to Words("CollaborativeIA predictions", "Suggested replies and draft guesses in CollaborativeIA, when Predictive uses the fast model."),
             "conduit_work_watch" to Words(
                 "CollaborativeIA work watch",
-                "Reads what a agent’s workstreams report while they work and tells its Agent Chat when one may affect another.",
+                "Reads what an agent’s workstreams report while they work and tells its Agent Chat when one may affect another.",
             ),
         )
 

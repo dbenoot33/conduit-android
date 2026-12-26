@@ -162,7 +162,7 @@ object GroupTranscript {
     private fun who(e: GroupEvent, members: List<GroupMember>): String {
         val id = (e.payload["member_id"] as? kotlinx.serialization.json.JsonPrimitive)?.content
         return members.firstOrNull { it.memberId.equals(id, true) || it.profile.equals(id, true) }?.label
-            ?: id ?: "A agent"
+            ?: id ?: "An agent"
     }
 
     /**

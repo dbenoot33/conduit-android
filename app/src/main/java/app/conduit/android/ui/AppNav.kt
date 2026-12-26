@@ -2326,10 +2326,10 @@ private const val ROUTE_WORKSPACE = "workspace?$ARG_PATH={$ARG_PATH}&$ARG_PROFIL
 private const val ROUTE_ARTIFACTS = "artifacts?$ARG_SESSIONS={$ARG_SESSIONS}&$ARG_FOLDER={$ARG_FOLDER}&$ARG_PROFILE={$ARG_PROFILE}"
 private const val ROUTE_HOSTED_APPS = "hosted-apps?$ARG_SUGGESTED={$ARG_SUGGESTED}&$ARG_PROFILE={$ARG_PROFILE}"
 private const val ROUTE_CHAT_IN_FOLDER = "project-chat?$ARG_CWD={$ARG_CWD}&$ARG_PROFILE={$ARG_PROFILE}"
-private const val ROUTE_BOT_EDITOR = "bot-editor/{$ARG_PROFILE}"
-private const val ROUTE_BOT_WORK_SETTINGS = "bot-work-settings/{$ARG_PROFILE}?$ARG_NAME={$ARG_NAME}"
-private const val ROUTE_WORK_WATCH_MODEL = "bot-work-watch-model/{$ARG_PROFILE}"
-private const val ROUTE_BOT_SCREEN = "bot-screen/{$ARG_PROFILE}"
+private const val ROUTE_BOT_EDITOR = "agent-editor/{$ARG_PROFILE}"
+private const val ROUTE_BOT_WORK_SETTINGS = "agent-work-settings/{$ARG_PROFILE}?$ARG_NAME={$ARG_NAME}"
+private const val ROUTE_WORK_WATCH_MODEL = "agent-work-watch-model/{$ARG_PROFILE}"
+private const val ROUTE_BOT_SCREEN = "agent-screen/{$ARG_PROFILE}"
 private fun chatViewModelFactory(create: () -> ChatViewModel) =
     viewModelFactory { initializer { create() } }
 

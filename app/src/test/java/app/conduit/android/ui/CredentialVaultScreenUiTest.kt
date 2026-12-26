@@ -281,7 +281,7 @@ class CredentialVaultScreenUiTest {
         show()
         refuse = "vault.list" to RpcError(5095, "The vault is busy.", null)
         compose.onNodeWithText("Lock").performClick()
-        val unchecked = "Conduit couldn't check that Keywarden is locked. Pull down to check again."
+        val unchecked = "CollaborativeIA couldn't check that Keywarden is locked. Pull down to check again."
         compose.onNodeWithText(unchecked).assertExists()
         compose.onNodeWithText("Unlocked").assertExists()
         compose.onNodeWithText("Library card").assertExists()

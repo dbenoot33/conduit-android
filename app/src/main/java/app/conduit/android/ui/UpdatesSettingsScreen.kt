@@ -156,7 +156,7 @@ fun UpdateAvailableBanner(
                 tone = ConduitColors.Success,
                 icon = Icons.Rounded.InstallMobile,
                 title = trf("Update ready! Version %s", state.release.versionName),
-                subtitle = tr("Downloaded and verified. Tap Install to update Conduit."),
+                subtitle = tr("Downloaded and verified. Tap Install to update CollaborativeIA."),
                 modifier = modifier,
             ) {
                 ConduitAccentButton(

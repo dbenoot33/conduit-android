@@ -181,7 +181,7 @@ private fun HostedAppsDirectory(
             Footnote(
                 tr(
                     "Connect an app once and Hermes can read and act in it for you, in any chat. " +
-                        "You sign in on the app's own page; Hermes and Nous Portal keep the sign-in, never Conduit.",
+                        "You sign in on the app's own page; Hermes and Nous Portal keep the sign-in, never CollaborativeIA.",
                 ),
             )
         }
