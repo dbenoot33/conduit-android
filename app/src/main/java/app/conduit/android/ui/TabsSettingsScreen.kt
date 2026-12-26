@@ -98,7 +98,7 @@ internal fun TabsSettingsScreen(unavailable: Set<V2Tab>, onBack: () -> Unit) {
         }
         item(key = "note") {
             Footnote(
-                tr("Put tabs in the order you want, and turn off the ones you don't use. Conduit opens on the first tab. Chats and Settings always stay in the bar, which holds up to five tabs."),
+                tr("Put tabs in the order you want, and turn off the ones you don't use. CollaborativeIA opens on the first tab. Chats and Settings always stay in the bar, which holds up to five tabs."),
             )
         }
         if (!layout.isStandard) {

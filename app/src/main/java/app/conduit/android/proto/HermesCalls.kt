@@ -263,7 +263,7 @@ data class HermesTestCallResult(
                 else trf("Rang %s. Calls from this profile go to that device.", name)
             Outcome.Computer ->
                 if (directArmed) "Rang this phone. Answer it to hear that calls work."
-                else "Rang Conduit on your computer. No phone is paired with this profile."
+                else "Rang CollaborativeIA on your computer. No phone is paired with this profile."
             Outcome.NotRung -> trf("%s got a notification instead of a ring.", name)
             Outcome.Muted -> trf("Nothing rang: %s turned off this kind of notification.", name)
             Outcome.AppleRefused -> "Nothing reached $name: the push service refused it (${reason ?: "?"})."
@@ -272,7 +272,7 @@ data class HermesTestCallResult(
             Outcome.RelayFailed ->
                 if (rangViaDirectFeed) "Rang this phone. Answer it to hear that calls work."
                 else tr("Nothing rang: the push relay couldn't take the call. Try again in a moment.")
-            Outcome.Nowhere -> tr("Nothing rang: no device is paired with this profile, and no computer running Conduit is asking for its calls.")
+            Outcome.Nowhere -> tr("Nothing rang: no device is paired with this profile, and no computer running CollaborativeIA is asking for its calls.")
         }
     }
 

@@ -339,7 +339,7 @@ class PagesUiTest {
 
     @Test fun `a host without the route says to update the plugin`() {
         composeRule.setContent { PagesScreen(stores, onBack = {}) }
-        waitFor("need a newer Conduit plugin")
+        waitFor("need a newer CollaborativeIA plugin")
     }
 
     @Test fun `a reply draws its page, and a deleted one can be tried again`() {

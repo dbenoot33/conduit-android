@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">Conduit</string>
-    <string name="widget_launcher_label">Conduit</string>
-    <string name="widget_launcher_description">Open Conduit, start a new chat, or talk.</string>
+    <string name="app_name">CollaborativeIA</string>
+    <string name="widget_launcher_label">CollaborativeIA</string>
+    <string name="widget_launcher_description">Open CollaborativeIA, start a new chat, or talk.</string>
     <string name="widget_agent_label">Agent widget</string>
     <string name="widget_agent_description">A widget your agent built in chat: live content and buttons on your home screen.</string>
     <string name="tile_ask_screen_label">Ask about screen</string>

@@ -172,7 +172,7 @@ class ProviderKeySharingTest {
         assertEquals("anthropic", post["provider"]!!.jsonPrimitive.content)
         assertEquals("sk-new", post["api_key"]!!.jsonPrimitive.content)
         assertEquals(ProviderKeySharing.SHARED_KEY_LABEL, post["label"]!!.jsonPrimitive.content)
-        assertEquals("Conduit (all profiles)", post["label"]!!.jsonPrimitive.content)
+        assertEquals("CollaborativeIA (all profiles)", post["label"]!!.jsonPrimitive.content)
         val env = obj(sent.last().body)
         assertEquals("ANTHROPIC_API_KEY", env["key"]!!.jsonPrimitive.content)
         assertEquals("default", env["profile"]!!.jsonPrimitive.content)
@@ -344,7 +344,7 @@ class ProviderKeySharingTest {
         assertEquals("anthropic", post["provider"]!!.jsonPrimitive.content)
         assertEquals("sk-own", post["api_key"]!!.jsonPrimitive.content)
         assertEquals(ProviderKeySharing.OWN_KEY_LABEL, post["label"]!!.jsonPrimitive.content)
-        assertEquals("Conduit (this profile)", post["label"]!!.jsonPrimitive.content)
+        assertEquals("CollaborativeIA (this profile)", post["label"]!!.jsonPrimitive.content)
         val env = obj(sent[4].body)
         assertEquals("WORK_ANTHROPIC_API_KEY", env["key"]!!.jsonPrimitive.content)
         assertEquals("work", env["profile"]!!.jsonPrimitive.content)
@@ -597,7 +597,7 @@ class ProviderKeySharingTest {
             """{"providers":[{"provider":"anthropic","entries":[
                 {"id":"a","index":1,"label":"L","source":"config","auth_type":"API_KEY"},
                 {"id":"env1","index":2,"label":"ANTHROPIC_API_KEY","source":"env:ANTHROPIC_API_KEY","auth_type":"api_key"},
-                {"id":"new","index":3,"label":"Conduit (all profiles)","source":"config","auth_type":"api_key"}
+                {"id":"new","index":3,"label":"CollaborativeIA (all profiles)","source":"config","auth_type":"api_key"}
             ]}]}""",
         )
         val sharing = sharing()

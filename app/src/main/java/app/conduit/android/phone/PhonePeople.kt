@@ -203,7 +203,7 @@ data class PhoneContactEdit(
 }
 
 sealed class PhoneContactChangeError(message: String) : Exception(message) {
-    class NoAccess : PhoneContactChangeError(tr("Conduit needs Contacts access to change contacts. Allow it in Android Settings."))
+    class NoAccess : PhoneContactChangeError(tr("CollaborativeIA needs Contacts access to change contacts. Allow it in Android Settings."))
     class NotFound : PhoneContactChangeError(tr("That contact isn't on this phone any more."))
 }
 

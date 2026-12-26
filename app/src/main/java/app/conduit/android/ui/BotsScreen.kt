@@ -802,7 +802,7 @@ fun BotsScreen(
                         )
                         Spacer(Modifier.width(10.dp))
                         Text(
-                            text = tr("Loading bots…"),
+                            text = tr("Loading agents…"),
                             style = MaterialTheme.typography.bodyMedium,
                             color = ConduitColors.TextSecondary,
                         )
@@ -814,8 +814,8 @@ fun BotsScreen(
                     Box(Modifier.fillMaxSize(), contentAlignment = Alignment.Center) {
                         ConduitEmptyState(
                             icon = Icons.Rounded.SmartToy,
-                            title = tr("Bot Mode unavailable"),
-                            description = tr("This Hermes has no Bot Mode yet."),
+                            title = tr("Agent Mode unavailable"),
+                            description = tr("This Hermes has no Agent Mode yet."),
                         )
                     }
                 }
@@ -824,7 +824,7 @@ fun BotsScreen(
                     Box(Modifier.fillMaxSize(), contentAlignment = Alignment.Center) {
                         ConduitEmptyState(
                             icon = Icons.Rounded.ErrorOutline,
-                            title = tr("Couldn't load your bots."),
+                            title = tr("Couldn't load your agents."),
                             description = tr("Check your connection and try again."),
                             actionLabel = tr("Try again"),
                             actionIcon = Icons.Rounded.Refresh,
@@ -837,9 +837,9 @@ fun BotsScreen(
                     Box(Modifier.fillMaxSize(), contentAlignment = Alignment.Center) {
                         ConduitEmptyState(
                             icon = Icons.Rounded.SmartToy,
-                            title = tr("No bots yet"),
-                            description = tr("Create your first bot with its own personality, memory, and tools."),
-                            actionLabel = if (onNewBot != null) tr("Create Bot") else tr("Refresh"),
+                            title = tr("No agents yet"),
+                            description = tr("Create your first agent with its own personality, memory, and tools."),
+                            actionLabel = if (onNewBot != null) tr("Create Agent") else tr("Refresh"),
                             actionIcon = if (onNewBot != null) Icons.Rounded.Add else Icons.Rounded.Refresh,
                             onAction = onNewBot ?: triggerRefresh,
                         )
@@ -972,7 +972,7 @@ fun BotsScreen(
     deletingCategory?.let { name ->
         ConfirmationDialog(
             title = trf("Delete %s?", name),
-            message = tr("Its bots go back to Other. Nothing else changes."),
+            message = tr("Its agents go back to Other. Nothing else changes."),
             confirmLabel = tr("Delete"),
             isDestructive = true,
             onConfirm = {
@@ -998,7 +998,7 @@ fun BotsScreen(
     deleteFor?.let { bot ->
         ConfirmationDialog(
             title = trf("Delete %s?", botDisplayName(bot)),
-            message = tr("This permanently deletes the bot's Hermes profile, with its chats, memory and skills. This can't be undone."),
+            message = tr("This permanently deletes the agent's Hermes profile, with its chats, memory and skills. This can't be undone."),
             confirmLabel = tr("Delete"),
             isDestructive = true,
             onConfirm = {
@@ -1438,7 +1438,7 @@ private fun BotsHomeHeader(
                             onClick = onOpenSearch,
                             modifier = Modifier
                                 .size(44.dp)
-                                .semantics { contentDescription = tr("Search bots") },
+                                .semantics { contentDescription = tr("Search agents") },
                         ) {
                             Box(Modifier.fillMaxSize(), contentAlignment = Alignment.Center) {
                                 Icon(
@@ -1452,7 +1452,7 @@ private fun BotsHomeHeader(
                     }
                     if (onNewBot != null) {
                         ConduitAddButton(
-                            contentDescription = tr("New Bot"),
+                            contentDescription = tr("New Agent"),
                             tint = ConduitColors.TextPrimary,
                             onClick = {
                                 Haptics.tap(view)
@@ -1696,7 +1696,7 @@ private fun BotsHomeInlineSearchBar(
                         Box(contentAlignment = Alignment.CenterStart) {
                             if (query.isEmpty()) {
                                 Text(
-                                    text = tr("Search bots"),
+                                    text = tr("Search agents"),
                                     style = MaterialTheme.typography.bodyMedium,
                                     color = ConduitColors.TextSecondary,
                                     maxLines = 1,
@@ -1796,7 +1796,7 @@ private fun BotsAdaptiveRoster(
         if (isSearching && state.shown.isEmpty() && matchingHiddenBots.isEmpty()) {
             item(key = "search:empty") {
                 Text(
-                    text = tr("No bots match"),
+                    text = tr("No agents match"),
                     style = MaterialTheme.typography.bodyMedium,
                     color = ConduitColors.TextSecondary,
                     textAlign = TextAlign.Center,
@@ -1928,7 +1928,7 @@ private fun BotsAdaptiveRoster(
                         } else {
                             item(key = "band:all:label") {
                                 BotsHomeBandLabel(
-                                    text = tr("All bots"),
+                                    text = tr("All agents"),
                                     modifier = Modifier
                                         .fillMaxWidth()
                                         .padding(
@@ -2075,7 +2075,7 @@ private fun HiddenBotsDisclosureRow(
             )
             .padding(horizontal = ConduitSpacing.ScreenHorizontal, vertical = 8.dp)
             .semantics {
-                contentDescription = trf("Hidden bots: %s", count)
+                contentDescription = trf("Hidden agents: %s", count)
                 stateDescription = if (expanded) tr("Expanded") else tr("Collapsed")
             },
         verticalAlignment = Alignment.CenterVertically,
@@ -2363,7 +2363,7 @@ private fun BotsHomeRoomHintCard(
                 }
             }
             Text(
-                text = tr("Tap New to bring bots together in a group chat."),
+                text = tr("Tap New to bring agents together in a group chat."),
                 style = MaterialTheme.typography.bodySmall,
                 color = ConduitColors.TextSecondary,
                 modifier = Modifier.weight(1f),
@@ -3866,7 +3866,7 @@ private fun BotContextDropdownMenu(
         onDismissRequest = onDismiss,
     ) {
         DropdownMenuItem(
-            text = { Text(tr("Open Bot Chat")) },
+            text = { Text(tr("Open Agent Chat")) },
             leadingIcon = { Icon(Icons.Rounded.ChatBubbleOutline, contentDescription = null) },
             onClick = {
                 onDismiss()
@@ -3885,7 +3885,7 @@ private fun BotContextDropdownMenu(
         }
         if (callbacks.canEdit) {
             DropdownMenuItem(
-                text = { Text(tr("Edit Bot")) },
+                text = { Text(tr("Edit Agent")) },
                 leadingIcon = { Icon(Icons.Rounded.Edit, contentDescription = null) },
                 onClick = {
                     onDismiss()
@@ -3911,7 +3911,7 @@ private fun BotContextDropdownMenu(
         )
         callbacks.onScreen?.let { openScreen ->
             DropdownMenuItem(
-                text = { Text(tr("Bot Screen")) },
+                text = { Text(tr("Agent Screen")) },
                 leadingIcon = { Icon(Icons.Rounded.DesktopWindows, contentDescription = null) },
                 onClick = {
                     onDismiss()
@@ -3921,7 +3921,7 @@ private fun BotContextDropdownMenu(
         }
         callbacks.onDirectory?.let { openDirectory ->
             DropdownMenuItem(
-                text = { Text(tr("Bot directory")) },
+                text = { Text(tr("Agent directory")) },
                 leadingIcon = { Icon(Icons.Rounded.WorkOutline, contentDescription = null) },
                 onClick = {
                     onDismiss()
@@ -3931,7 +3931,7 @@ private fun BotContextDropdownMenu(
         }
         if (callbacks.canReorder) {
             DropdownMenuItem(
-                text = { Text(tr("Reorder Bots")) },
+                text = { Text(tr("Reorder Agents")) },
                 leadingIcon = { Icon(Icons.Rounded.SwapVert, contentDescription = null) },
                 onClick = {
                     onDismiss()
@@ -4075,7 +4075,7 @@ private fun BotsList(
         if (isSearching && state.shown.isEmpty() && matchingHiddenBots.isEmpty()) {
             item(key = "search:empty") {
                 Text(
-                    text = tr("No bots match"),
+                    text = tr("No agents match"),
                     style = MaterialTheme.typography.bodyMedium,
                     color = ConduitColors.TextSecondary,
                     textAlign = TextAlign.Center,
@@ -4121,7 +4121,7 @@ private fun BotsList(
             } else {
                 item(key = "list:band:all") {
                     BotsHomeBandLabel(
-                        text = tr("All bots"),
+                        text = tr("All agents"),
                         modifier = Modifier
                             .fillMaxWidth()
                             .padding(

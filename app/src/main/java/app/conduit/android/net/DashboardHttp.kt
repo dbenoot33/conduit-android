@@ -106,14 +106,14 @@ class DashboardHttpException(
                     if (meaningful) trf("Hermes ran into a problem: %s. Check the Hermes logs, then try again.", trimmed)
                     else tr("Hermes ran into a problem on the server. Check the Hermes logs, then try again.")
                 else ->
-                    if (meaningful) trimmed else tr("Hermes didn't accept this request. Updating Hermes and Conduit usually fixes this.")
+                    if (meaningful) trimmed else tr("Hermes didn't accept this request. Updating Hermes and CollaborativeIA usually fixes this.")
             }
         }
 
     companion object {
         /** iOS `HermesError`'s reach failure (`DashboardTicketBridge.describe`, status 0). */
         const val NETWORK_MESSAGE =
-            "Conduit couldn't reach your Hermes dashboard. Check this device's network connection and that the dashboard is running."
+            "CollaborativeIA couldn't reach your Hermes dashboard. Check this device's network connection and that the dashboard is running."
 
         /** Bare HTTP reason phrases, which say nothing a person can act on (iOS `genericDetails`). */
         private val GENERIC_DETAILS = setOf(

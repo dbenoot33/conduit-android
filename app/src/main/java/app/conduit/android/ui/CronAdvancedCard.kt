@@ -157,7 +157,7 @@ internal fun CronAdvancedCard(
                             colors = editorFieldColors(),
                             modifier = Modifier.fillMaxWidth(),
                         )
-                        SectionFootnote(tr("The monitor runs first, and the bot runs only when its output changes."))
+                        SectionFootnote(tr("The monitor runs first, and the agent runs only when its output changes."))
                     }
                     CronMonitorMode.URL -> {
                         OutlinedTextField(
@@ -174,7 +174,7 @@ internal fun CronAdvancedCard(
                             colors = editorFieldColors(),
                             modifier = Modifier.fillMaxWidth(),
                         )
-                        SectionFootnote(tr("The monitor runs first, and the bot runs only when its output changes."))
+                        SectionFootnote(tr("The monitor runs first, and the agent runs only when its output changes."))
                     }
                 }
                 Row(

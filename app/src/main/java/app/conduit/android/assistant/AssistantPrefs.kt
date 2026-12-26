@@ -10,7 +10,7 @@ enum class AssistantStart(val key: String, val title: String) {
 
 /** Where the assistant's conversation goes by default. */
 enum class AssistantConversationTarget(val key: String, val title: String) {
-    NewChat("new", "New chat"), BotChat("bot", "Bot Chat");
+    NewChat("new", "New chat"), BotChat("bot", "Agent Chat");
     companion object { fun of(key: String?) = entries.firstOrNull { it.key == key } ?: NewChat }
 }
 

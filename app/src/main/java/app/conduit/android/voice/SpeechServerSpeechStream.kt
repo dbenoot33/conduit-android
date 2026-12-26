@@ -323,7 +323,7 @@ class SpeechServerSpeechStream(
     }
 
     private fun mismatchError(): IOException = IOException(
-        tr("Your speech server answered instead of reading the reply. Set its model address to the one in Conduit's voice settings."),
+        tr("Your speech server answered instead of reading the reply. Set its model address to the one in CollaborativeIA's voice settings."),
     )
 
     private fun send(frame: JsonObject, afterEnd: Boolean = false): Boolean {

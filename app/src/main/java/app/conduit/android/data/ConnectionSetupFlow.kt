@@ -19,7 +19,7 @@ enum class SetupStep {
 enum class SetupPrompt(val title: String, val text: String) {
     DASHBOARD_NOT_RUNNING(
         "Ask Hermes to set up the dashboard",
-        "Please get Hermes' web app ready for Conduit. If Hermes' gateway already serves its web app (webapp.enabled in config.yaml), use that. If a standalone `hermes dashboard` already runs, keep using it. Otherwise turn the web app on in the gateway rather than starting a separate `hermes dashboard`. Make sure it requires authentication, and tell me which port it is using when it is ready. Do not disable authentication.",
+        "Please get Hermes' web app ready for CollaborativeIA. If Hermes' gateway already serves its web app (webapp.enabled in config.yaml), use that. If a standalone `hermes dashboard` already runs, keep using it. Otherwise turn the web app on in the gateway rather than starting a separate `hermes dashboard`. Make sure it requires authentication, and tell me which port it is using when it is ready. Do not disable authentication.",
     ),
     DASHBOARD_UNKNOWN(
         "Ask Hermes to check the dashboard",
@@ -27,11 +27,11 @@ enum class SetupPrompt(val title: String, val text: String) {
     ),
     LAN_DETAILS(
         "Ask Hermes for your connection details",
-        "Please make sure the Hermes dashboard is reachable from other devices on my local network, then tell me the machine's local IP address and the dashboard port I should use with Hermes Conduit. Keep dashboard authentication enabled.",
+        "Please make sure the Hermes dashboard is reachable from other devices on my local network, then tell me the machine's local IP address and the dashboard port I should use with Hermes CollaborativeIA. Keep dashboard authentication enabled.",
     ),
     TAILSCALE_SERVE(
         "Ask Hermes to configure Tailscale Serve",
-        "Please check whether the Hermes dashboard is running. Make sure Tailscale is available on this machine, then configure Tailscale Serve so I can securely access the dashboard from my phone. Keep dashboard authentication enabled. When it is ready, tell me the hostname/address and port I should use with Hermes Conduit.",
+        "Please check whether the Hermes dashboard is running. Make sure Tailscale is available on this machine, then configure Tailscale Serve so I can securely access the dashboard from my phone. Keep dashboard authentication enabled. When it is ready, tell me the hostname/address and port I should use with Hermes CollaborativeIA.",
     ),
     REVERSE_PROXY_DETAILS(
         "Ask Hermes to confirm your HTTPS address",

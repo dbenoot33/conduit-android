@@ -54,7 +54,7 @@ object ApkInstaller {
             ?: return ApkValidationResult.Invalid(tr("Downloaded file is not a valid Android package."))
 
         if (archiveInfo.packageName != context.packageName) {
-            return ApkValidationResult.Invalid(tr("Update package ID does not match Conduit."))
+            return ApkValidationResult.Invalid(tr("Update package ID does not match CollaborativeIA."))
         }
 
         val installedVersionCode = installedVersionCode(context)

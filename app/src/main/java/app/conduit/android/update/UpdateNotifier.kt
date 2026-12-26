@@ -73,7 +73,7 @@ class UpdateNotifier(context: Context) : UpdateNotificationSink {
         val builder = NotificationCompat.Builder(appContext, CHANNEL_UPDATES)
             .setSmallIcon(R.drawable.ic_stat_conduit)
             .setContentTitle(trf("Downloading version %s…", release.versionName))
-            .setContentText(tr("Conduit is downloading its update."))
+            .setContentText(tr("CollaborativeIA is downloading its update."))
             .setCategory(NotificationCompat.CATEGORY_PROGRESS)
             .setOngoing(true)
             .setOnlyAlertOnce(true)

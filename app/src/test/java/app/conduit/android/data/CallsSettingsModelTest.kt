@@ -148,7 +148,7 @@ class CallsSettingsModelTest {
         assertEquals(listOf("test:conduit-chan"), fake.events)
         assertTrue(m.state.value.testRang)
         assertEquals(
-            "Rang Conduit on your computer. No phone is paired with this profile.",
+            "Rang CollaborativeIA on your computer. No phone is paired with this profile.",
             m.state.value.testMessage,
         )
     }

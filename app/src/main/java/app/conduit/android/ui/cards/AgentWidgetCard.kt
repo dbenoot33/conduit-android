@@ -127,7 +127,7 @@ fun AgentWidgetCard(spec: AgentWidgetSpec, cardKey: String? = null, dashboardId:
                                 manager.requestPinAppWidget(provider, null, AgentWidgetProvider.pinCallback(context, saved.id, saved.nonce))
                             }
                         if (!pinRequested) {
-                            Toast.makeText(context, tr("Pin the Conduit widget from your launcher"), Toast.LENGTH_LONG).show()
+                            Toast.makeText(context, tr("Pin the CollaborativeIA widget from your launcher"), Toast.LENGTH_LONG).show()
                         }
                     },
                 )

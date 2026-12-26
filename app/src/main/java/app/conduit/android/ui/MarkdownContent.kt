@@ -1834,7 +1834,7 @@ internal fun wrapHtml(
     val scheme = if (isDark) "dark" else "light"
     val baseStyle = "<meta name=\"color-scheme\" content=\"$scheme\">" +
         "<style>html,body{background:transparent;color:$colorCss;font-family:-apple-system,BlinkMacSystemFont,'Roboto',sans-serif;margin:0;padding:8px;line-height:1.45;}a{color:$accentCss;}</style>"
-    val bridge = "<script>window.hermes={maxLength:500,send:function(){return Promise.resolve({ok:false,error:'undelivered'})}};setTimeout(function(){if(window.ConduitBridge)window.ConduitBridge.reportHeight(Math.ceil(document.body.scrollHeight));},200);</script>"
+    val bridge = "<script>window.hermes={maxLength:500,send:function(){return Promise.resolve({ok:false,error:'undelivered'})}};setTimeout(function(){if(window.CollaborativeIABridge)window.CollaborativeIABridge.reportHeight(Math.ceil(document.body.scrollHeight));},200);</script>"
     return if (html.contains("<html", ignoreCase = true)) {
         val withHead = if (html.contains("<head>", ignoreCase = true)) {
             html.replaceFirst(Regex("<head>", RegexOption.IGNORE_CASE), "<head>$baseStyle")

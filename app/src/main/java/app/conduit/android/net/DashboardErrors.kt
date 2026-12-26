@@ -66,7 +66,7 @@ fun dashboardErrorMessage(error: Throwable): String = when (error) {
         is AuthError.Network -> DashboardHttpException.NETWORK_MESSAGE
         AuthError.NotHermes -> tr("That address isn't a Hermes dashboard.")
         AuthError.SessionExpired -> DashboardHttpException(401, "").userMessage
-        AuthError.NoSignInMethod -> tr("This dashboard offers no sign-in Conduit can use.")
+        AuthError.NoSignInMethod -> tr("This dashboard offers no sign-in CollaborativeIA can use.")
         AuthError.UnexpectedResponse -> tr("The dashboard answered unexpectedly. Try again.")
     }
     is TimeoutCancellationException -> tr("Hermes didn't answer.")

@@ -35,8 +35,8 @@ fun BotReorderScreen(viewModel: BotsViewModel, onBack: () -> Unit) {
     // The bots as the order puts them, pinned or not: the order is by name.
     val shown = state.visible
     val names = shown.map(state::orderKey)
-    InfoPage(title = tr("Reorder Bots"), onBack = onBack) {
-        Footnote("Bots Home, New Group Chat and Mention a Bot follow this order. Pinned bots stay first.")
+    InfoPage(title = tr("Reorder Agents"), onBack = onBack) {
+        Footnote("Agents Home, New Group Chat and Mention a Agent follow this order. Pinned agents stay first.")
         InfoSection(tr("Bots")) {
             shown.forEachIndexed { index, bot ->
                 Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically) {

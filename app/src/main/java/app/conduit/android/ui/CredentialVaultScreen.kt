@@ -195,7 +195,7 @@ private fun VaultPage(vault: CredentialVault, reconnected: Flow<Unit>, profileNa
             anchorItemKeys = mapOf(tr("Saved") to "saved", tr("Password managers") to "managers"),
         ) {
             item(key = "intro") {
-                Note(trf("For the %s profile. Ask Hermes to sign in to a site and it asks you for the login once, on the spot, then signs in by itself. Passwords stay encrypted on the Hermes computer and go straight into the page: the model never sees them, and Conduit never shows them.", profileName))
+                Note(trf("For the %s profile. Ask Hermes to sign in to a site and it asks you for the login once, on the spot, then signs in by itself. Passwords stay encrypted on the Hermes computer and go straight into the page: the model never sees them, and CollaborativeIA never shows them.", profileName))
             }
             item(key = "saved") { ConduitSectionHeader(tr("Saved"), horizontalPadding = 0.dp) }
             error?.let { item(key = "error") { SettingsNoticeBanner(it, isError = snapshot != null) } }
@@ -231,7 +231,7 @@ private fun VaultPage(vault: CredentialVault, reconnected: Flow<Unit>, profileNa
             }
             items(shown.managers) { source ->
                 val unchecked = lockUnchecked?.takeIf { error != null && it !in busy }
-                    ?.let { it to trf("Conduit couldn't check that %s is locked. Pull down to check again.", source.displayName) }
+                    ?.let { it to trf("CollaborativeIA couldn't check that %s is locked. Pull down to check again.", source.displayName) }
                 WithProblem(problem ?: unchecked, source.name) {
                     ManagerCard(
                         source,
@@ -586,6 +586,6 @@ private fun VaultItemSheet(item: VaultItem?, onDismiss: () -> Unit, save: suspen
             }
         }
         // Under the secret fields: the label, site and login name above do show in the list.
-        Note(tr("Saved encrypted on the Hermes computer. Conduit keeps none of it and never shows it again."))
+        Note(tr("Saved encrypted on the Hermes computer. CollaborativeIA keeps none of it and never shows it again."))
     }
 }

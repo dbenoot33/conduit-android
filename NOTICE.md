@@ -94,3 +94,12 @@ Robolectric 4.16.1.
 Bundled web assets (KaTeX, Mermaid and the noVNC Bot Screen viewer) ship under
 `app/src/main/assets/`; see [app/src/main/assets/THIRD_PARTY.md](app/src/main/assets/THIRD_PARTY.md)
 for their versions, sources and licenses.
+
+
+---
+
+This repository is a fork of Hermes-Conduit-Android/conduit-android,
+redistributed as CollaborativeIA for Android under the same MIT License.
+Modifications: CollaborativeIA branding (name, navy #002150 + gold mark,
+localized strings) and terminology ("bot" -> "agent" in displayed text).
+Copyright (c) 2026 Conduit for Android contributors is retained above.

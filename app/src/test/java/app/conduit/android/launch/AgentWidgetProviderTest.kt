@@ -69,7 +69,7 @@ class AgentWidgetProviderTest {
     fun unboundPlaceholderSaysHowToMakeOne() {
         val view = inflate(appWidgetId)
         val title = view.findViewById<TextView>(R.id.widget_agent_title)
-        assertEquals("Conduit widget", title.text.toString())
+        assertEquals("CollaborativeIA widget", title.text.toString())
         val empty = view.findViewById<TextView>(R.id.agent_empty_text)
         assertTrue(empty.text.toString().contains("Ask your agent"))
     }

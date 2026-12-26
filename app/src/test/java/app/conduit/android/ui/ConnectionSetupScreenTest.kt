@@ -37,7 +37,7 @@ class ConnectionSetupScreenTest {
     @Test
     fun `connectionTestFailureMessage uses translated copy without leaking raw errors`() {
         val expectedKey =
-            "Conduit couldn't reach your Hermes dashboard. Check this device's network connection and that the dashboard is running."
+            "CollaborativeIA couldn't reach your Hermes dashboard. Check this device's network connection and that the dashboard is running."
         assertEquals(expectedKey, connectionTestFailureMessage())
 
         AppStrings.resolver = { key ->
@@ -67,7 +67,7 @@ class ConnectionSetupScreenTest {
                 "ZH:Both are signed in to the same tailnet.",
                 "ZH:The Hermes dashboard is running.",
                 "ZH:Hermes configures Tailscale Serve for the dashboard.",
-                "ZH:Hermes tells you the address to enter into Conduit.",
+                "ZH:Hermes tells you the address to enter into CollaborativeIA.",
             ),
             localized,
         )

@@ -225,7 +225,7 @@ fun InboxScreen(
                         ConduitEmptyState(
                             icon = Icons.Rounded.Inbox,
                             title = tr("Inbox is empty"),
-                            description = tr("Scheduled jobs that deliver to Inbox appear here so you can catch up without cluttering Bot Chat."),
+                            description = tr("Scheduled jobs that deliver to Inbox appear here so you can catch up without cluttering Agent Chat."),
                         )
                     }
                     else -> PullToRefreshBox(

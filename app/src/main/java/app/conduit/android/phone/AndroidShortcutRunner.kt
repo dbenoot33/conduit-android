@@ -15,7 +15,7 @@ import java.util.concurrent.ConcurrentHashMap
 
 sealed class PhoneShortcutError(message: String) : Exception(message) {
     /** Conduit wasn't on screen; no answer is recorded so the card returns on next exchange. */
-    class NotOnScreen : PhoneShortcutError(tr("Open Conduit to run this automation."))
+    class NotOnScreen : PhoneShortcutError(tr("Open CollaborativeIA to run this automation."))
     class CouldNotOpen : PhoneShortcutError(tr("That automation couldn't be opened."))
     class Failed(val detail: String?) : PhoneShortcutError(
         if (detail.isNullOrBlank()) tr("The shortcut stopped with an error.")

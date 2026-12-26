@@ -46,7 +46,7 @@ object SettingsSearchIndexRegistry {
             card(tr("Ask Hermes About Screen"), tr("Ask Hermes About Screen"))
             card(tr("Digital assistant"))
             card(tr("Default assistant"), tr("Set as default assistant"))
-            card(tr("Behavior"), tr("Bot / Profile"), tr("Speak typed replies"), tr("Floating bubble"))
+            card(tr("Behavior"), tr("Agent / Profile"), tr("Speak typed replies"), tr("Floating bubble"))
             card(tr("Screen context & lock screen"), tr("Offer screen context"), tr("Allow on lock screen"))
             card(tr("Preview"), tr("Try assistant overlay"))
         }
@@ -126,13 +126,13 @@ object SettingsSearchIndexRegistry {
             card(tr("Combine Dashboards"))
         }
         with(HELP_PRIVACY) {
-            card(tr("Hermes Conduit"), tr("Active profile"), tr("Version"))
+            card(tr("Hermes CollaborativeIA"), tr("Active profile"), tr("Version"))
             card(tr("Data handling"), tr("Delete Saved Chats"))
             card(tr("Links"), tr("Privacy policy"), tr("Support"), "GitHub")
-            card(tr("Open source"), tr("License notices"), tr("Hermes Conduit for iOS"))
+            card(tr("Open source"), tr("License notices"), tr("Hermes CollaborativeIA for iOS"))
             card(tr("Disclaimer"))
         }
-        CONDUIT_DESKTOP.cards(tr("Conduit for desktop"), tr("Pair a Computer"))
+        CONDUIT_DESKTOP.cards(tr("CollaborativeIA for desktop"), tr("Pair a Computer"))
         DIAGNOSTICS.card(tr("Diagnostics"))
     }
 

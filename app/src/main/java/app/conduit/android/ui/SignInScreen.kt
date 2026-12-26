@@ -939,9 +939,9 @@ private fun BrowserSignInCard(
             AuthSectionCardTitle(icon = Icons.Rounded.Language, title = tr("Browser sign-in"))
             Text(
                 text = when {
-                    legacy -> tr("Sign in on your dashboard's own sign-in page here. Conduit will keep the session on this device.")
-                    edge -> tr("This dashboard sits behind Cloudflare Access. Sign in through its sign-in page here, and Conduit will keep the session on this device.")
-                    else -> tr("Conduit opens your browser to sign in. After you finish there, come back here and Conduit will connect.")
+                    legacy -> tr("Sign in on your dashboard's own sign-in page here. CollaborativeIA will keep the session on this device.")
+                    edge -> tr("This dashboard sits behind Cloudflare Access. Sign in through its sign-in page here, and CollaborativeIA will keep the session on this device.")
+                    else -> tr("CollaborativeIA opens your browser to sign in. After you finish there, come back here and CollaborativeIA will connect.")
                 },
                 style = MaterialTheme.typography.bodySmall,
                 color = ConduitColors.TextSecondary,
@@ -977,7 +977,7 @@ private fun BrowserSignInCard(
             } else {
                 ConduitAccentButton(
                     label = when {
-                        legacy -> tr("Sign in in Conduit")
+                        legacy -> tr("Sign in in CollaborativeIA")
                         edge -> tr("Sign in through Cloudflare")
                         else -> tr("Sign in with browser")
                     },
@@ -1135,7 +1135,7 @@ private fun ConnectionHelpCard(
                 context.getSystemService(ClipboardManager::class.java)?.setPrimaryClip(
                     ClipData.newPlainText(
                         tr("Hermes setup prompt"),
-                        tr("Help me connect my Android phone running Conduit to this Hermes dashboard over Tailscale or HTTPS and print a QR code if available."),
+                        tr("Help me connect my Android phone running CollaborativeIA to this Hermes dashboard over Tailscale or HTTPS and print a QR code if available."),
                     ),
                 )
                 copiedPrompt = true
@@ -1236,7 +1236,7 @@ private fun conduitTextFieldColors() = OutlinedTextFieldDefaults.colors(
 internal fun BiometricRow(checked: Boolean, onChange: (Boolean) -> Unit) {
     SettingsToggleRow(
         title = tr("Use biometrics"),
-        subtitle = tr("Your fingerprint, face or screen lock unlocks the saved sign-in when Conduit opens."),
+        subtitle = tr("Your fingerprint, face or screen lock unlocks the saved sign-in when CollaborativeIA opens."),
         checked = checked,
         onCheckedChange = onChange,
         icon = Icons.Rounded.Fingerprint,

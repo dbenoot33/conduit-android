@@ -273,7 +273,7 @@ object ProfileSettings {
         ProfileSettingField(
             key = "display.memory_notifications",
             label = "Self-improvement updates",
-            help = "Choose whether Conduit follows Hermes, always shows, or never shows maintenance updates.",
+            help = "Choose whether CollaborativeIA follows Hermes, always shows, or never shows maintenance updates.",
             control = ProfileSettingControl.LabeledOptions(
                 listOf(
                     LabeledOption("default", "Use Hermes default"),

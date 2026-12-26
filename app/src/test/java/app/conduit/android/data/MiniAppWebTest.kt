@@ -135,7 +135,7 @@ class MiniAppWebTest {
         assertTrue(sw.contains("const c = await caches.open(CACHE);"))
         assertTrue(sw.contains("const seen = await c.match('/__seen');"))
         assertTrue(sw.contains("Date.now() - at < OFFLINE_DAYS * 86400000 ? await c.match('/') : null"))
-        assertTrue(sw.contains("Open Conduit to load this app."))
+        assertTrue(sw.contains("Open CollaborativeIA to load this app."))
     }
 
     @Test

@@ -3207,14 +3207,14 @@ private fun PulseSettingsSubpage(
                                             )
                                             if (walking && state.whereReady && !watchesSpots) {
                                                 Text(
-                                                    text = tr("This phone isn't watching shops: in Settings > Location, share in the background at Precise, and allow Conduit's location all the time, with Precise location on."),
+                                                    text = tr("This phone isn't watching shops: in Settings > Location, share in the background at Precise, and allow CollaborativeIA's location all the time, with Precise location on."),
                                                     style = MaterialTheme.typography.bodySmall,
                                                     color = ConduitColors.Attention,
                                                     modifier = Modifier.padding(horizontal = 14.dp, vertical = 6.dp),
                                                 )
                                             } else if (walking && state.whereReady && spotRoomFull) {
                                                 Text(
-                                                    text = tr("This phone isn't watching shops: your saved places use all the places Android lets Conduit watch. Remove one in Settings > Location to make room."),
+                                                    text = tr("This phone isn't watching shops: your saved places use all the places Android lets CollaborativeIA watch. Remove one in Settings > Location to make room."),
                                                     style = MaterialTheme.typography.bodySmall,
                                                     color = ConduitColors.Attention,
                                                     modifier = Modifier.padding(horizontal = 14.dp, vertical = 6.dp),

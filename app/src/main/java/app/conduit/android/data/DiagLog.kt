@@ -150,7 +150,7 @@ object DiagLog {
         @Suppress("DEPRECATION")
         val versionCode = info?.let { if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.P) it.longVersionCode else it.versionCode.toLong() }
         val appHeader = buildString {
-            appendLine("Hermes Conduit diagnostics")
+            appendLine("Hermes CollaborativeIA diagnostics")
             appendLine("version ${info?.versionName.orEmpty()} (${versionCode ?: 0L})")
             appendLine("android SDK ${Build.VERSION.SDK_INT}")
             appendLine("device ${Build.MODEL}")

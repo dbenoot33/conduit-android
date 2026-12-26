@@ -213,7 +213,7 @@ class ConduitActionActivity : FragmentActivity() {
                 )
                 savedInstanceState?.getBoolean(STATE_IN_FLIGHT) == true -> viewModel.setState(
                     SendToHermesAction.readRequest(intent),
-                    ActionUiState.Error(tr("Conduit was interrupted while sending. Check the chat in Conduit before trying again.")),
+                    ActionUiState.Error(tr("CollaborativeIA was interrupted while sending. Check the chat in CollaborativeIA before trying again.")),
                 )
                 else -> loadIntent(intent)
             }
@@ -297,7 +297,7 @@ class ConduitActionActivity : FragmentActivity() {
         if (unlocking || app == null || !BiometricAuth.isAvailable(this)) return
         unlocking = true
         lifecycleScope.launch {
-            val ok = try { BiometricAuth.authenticate(this@ConduitActionActivity, tr("Unlock Conduit")) } finally { unlocking = false }
+            val ok = try { BiometricAuth.authenticate(this@ConduitActionActivity, tr("Unlock CollaborativeIA")) } finally { unlocking = false }
             if (!ok) return@launch
             app.appLock.unlocked()
             val saved = savedCredentials(app)?.also(app.connection::resumeSaved)
@@ -311,7 +311,7 @@ class ConduitActionActivity : FragmentActivity() {
         saved: Credentials?,
         signedIn: Boolean,
     ): ActionUiState = when {
-        !signedIn -> ActionUiState.Error(tr("Conduit isn't signed in. Sign in to Conduit first, then try again."))
+        !signedIn -> ActionUiState.Error(tr("CollaborativeIA isn't signed in. Sign in to CollaborativeIA first, then try again."))
         parsed.text.trim().isEmpty() -> ActionUiState.Error(ShortcutSendError.empty.message)
         else -> {
             val resolvedTitle = parsed.chat?.let { lookupPickedChatTitle(app, saved, it) }
@@ -362,7 +362,7 @@ class ConduitActionActivity : FragmentActivity() {
                             style = body, color = ConduitColors.TextSecondary, textAlign = TextAlign.Center,
                             modifier = fill.padding(vertical = ConduitSpacing.SM),
                         )
-                        if (state.available) ConduitAccentButton(tr("Unlock Conduit"), ::unlock, fill, enabled = !unlocking)
+                        if (state.available) ConduitAccentButton(tr("Unlock CollaborativeIA"), ::unlock, fill, enabled = !unlocking)
                         ConduitAccentButton(tr("Cancel"), cancel, fill, style = AccentButtonStyle.TONAL)
                     }
                     is ActionUiState.Confirm -> {
@@ -399,7 +399,7 @@ class ConduitActionActivity : FragmentActivity() {
                             }
                         }
                         if (state.destinationUnverified) {
-                            SettingsNoticeBanner(message = tr("Conduit couldn't verify this chat name on this device."))
+                            SettingsNoticeBanner(message = tr("CollaborativeIA couldn't verify this chat name on this device."))
                         }
                         Row(fill, horizontalArrangement = Arrangement.spacedBy(ConduitSpacing.SM)) {
                             ConduitAccentButton(tr("Cancel"), cancel, Modifier.weight(1f), style = AccentButtonStyle.TONAL)

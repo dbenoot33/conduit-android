@@ -392,7 +392,7 @@ fun VoiceSettingsScreen(onBack: () -> Unit, profile: String? = null) {
                             subtitle = if (pushToTalk) {
                                 tr("Not used while push to talk is on: each turn starts when you hold the button.")
                             } else {
-                                tr("When enabled, Conduit automatically listens again after each response and keeps listening through long silences until you pause the mic. When disabled, the session stays open and you start the next listening turn manually. This does not change Pause Mic, Interrupt, Close, or wake-word settings.")
+                                tr("When enabled, CollaborativeIA automatically listens again after each response and keeps listening through long silences until you pause the mic. When disabled, the session stays open and you start the next listening turn manually. This does not change Pause Mic, Interrupt, Close, or wake-word settings.")
                             },
                             icon = Icons.Rounded.RecordVoiceOver,
                             iconTint = ConduitColors.Voice,
@@ -447,7 +447,7 @@ fun VoiceSettingsScreen(onBack: () -> Unit, profile: String? = null) {
                 Column(modifier = Modifier.fillMaxWidth()) {
                     SettingsToggleRow(
                         title = tr("Read replies aloud"),
-                        subtitle = tr("Reads each reply in the open chat as it arrives, whether you typed or dictated the message. Stop it from the player or the speaker button. A reading starts only while Conduit is on screen, then carries on with the phone locked."),
+                        subtitle = tr("Reads each reply in the open chat as it arrives, whether you typed or dictated the message. Stop it from the player or the speaker button. A reading starts only while CollaborativeIA is on screen, then carries on with the phone locked."),
                         icon = Icons.Rounded.Speed,
                         iconTint = ConduitColors.Accent,
                         checked = readReplies,
@@ -563,7 +563,7 @@ fun VoiceSettingsScreen(onBack: () -> Unit, profile: String? = null) {
             ConduitSettingsCard(modifier = Modifier.fillMaxWidth()) {
                 SettingsBadgeRow(
                     title = tr("Digital assistant"),
-                    subtitle = tr("Set Conduit as your phone's assistant and choose its defaults"),
+                    subtitle = tr("Set CollaborativeIA as your phone's assistant and choose its defaults"),
                     icon = Icons.Rounded.SmartToy,
                     iconTint = ConduitColors.Accent,
                     onClick = { openAssistant = true },
@@ -841,7 +841,7 @@ private fun BotChipFlowRow(
     ) {
         if (includeAllBots) {
             BotChip(
-                label = tr("All bots"),
+                label = tr("All agents"),
                 isSelected = selected == null,
                 enabled = enabled,
                 onClick = { onSelect(null) },
@@ -1019,7 +1019,7 @@ private fun SpeakingVoicePicker(
                         )
                     }
                     if (config?.isEdgeProvider == true && config.edgeVoice == null) {
-                        Footnote(tr("This bot hasn't saved a speaking voice, so Hermes' default voice is in force. Picking one saves it for this bot."))
+                        Footnote(tr("This agent hasn't saved a speaking voice, so Hermes' default voice is in force. Picking one saves it for this agent."))
                     }
                     config?.takeIf { it.isEdgeProvider }?.edgeVoice
                         ?.takeIf { EdgeSpeakingVoices.byId(it) == null }
@@ -1125,9 +1125,9 @@ private fun SpeakingVoicePicker(
                 .padding(14.dp),
         ) {
             if (selectedProfile.isBlank() || selectedProfile.equals("default", ignoreCase = true)) {
-                Footnote(tr("This sets the Hermes speaking voice for the default profile. Other bots keep their own."))
+                Footnote(tr("This sets the Hermes speaking voice for the default profile. Other agents keep their own."))
             } else {
-                Footnote(trf("This sets the Hermes speaking voice for profile %s. Other bots keep their own.", profileDisplayName(selectedProfile)))
+                Footnote(trf("This sets the Hermes speaking voice for profile %s. Other agents keep their own.", profileDisplayName(selectedProfile)))
             }
         }
     }
@@ -1237,11 +1237,11 @@ private fun SpeechToTextPicker(
                         )
                     }
                     if (state.selectedProfile == null && state.mixed) {
-                        Footnote(tr("Your bots use different ones. Picking one sets it for all of them."))
+                        Footnote(tr("Your agents use different ones. Picking one sets it for all of them."))
                     }
                     val selectedConfig = state.selectedProfile?.let { state.byProfile[it] }
                     if (selectedConfig != null && selectedConfig.provider == null) {
-                        Footnote(tr("Hermes picks one itself for this bot until you choose."))
+                        Footnote(tr("Hermes picks one itself for this agent until you choose."))
                     }
                     if (state.selectedProfile == null && state.allLoaded && !state.mixed && state.selectedProvider == null) {
                         Footnote(tr("Hermes picks one itself until you choose."))
@@ -1354,7 +1354,7 @@ private fun WakePhraseSection(app: ConduitApp) {
             Column(modifier = Modifier.fillMaxWidth()) {
                 SettingsToggleRow(
                     title = tr("Listen for a wake phrase"),
-                    subtitle = tr("Say the phrase while Conduit is open to start voice on this profile. Listening runs on this phone, stops during calls and in the background, and the microphone indicator stays on while it listens."),
+                    subtitle = tr("Say the phrase while CollaborativeIA is open to start voice on this profile. Listening runs on this phone, stops during calls and in the background, and the microphone indicator stays on while it listens."),
                     icon = Icons.Rounded.AutoAwesome,
                     iconTint = ConduitColors.Voice,
                     checked = phrases.isNotEmpty(),
@@ -1372,7 +1372,7 @@ private fun WakePhraseSection(app: ConduitApp) {
                 if (denied) {
                     Box(modifier = Modifier.padding(horizontal = 14.dp, vertical = 6.dp)) {
                         SettingsNoticeBanner(
-                            message = tr("Allow Microphone and Speech Recognition for Conduit in Settings to use a wake phrase."),
+                            message = tr("Allow Microphone and Speech Recognition for CollaborativeIA in Settings to use a wake phrase."),
                         )
                     }
                 }
@@ -1386,7 +1386,7 @@ private fun WakePhraseSection(app: ConduitApp) {
                     ) {
                         WordListEditor(
                             title = tr("Wake phrases"),
-                            purpose = tr("Use at least two words, such as \"%s\". Add a second spelling if Conduit mishears a name.").replace(
+                            purpose = tr("Use at least two words, such as \"%s\". Add a second spelling if CollaborativeIA mishears a name.").replace(
                                 "%s",
                                 WakePhraseMatcher.suggested(ChatViewModel.AGENT_NAME),
                             ),
@@ -1803,13 +1803,13 @@ private fun SpeechServerSection(app: ConduitApp) {
                     style = MaterialTheme.typography.titleSmall,
                     color = ConduitColors.TextPrimary,
                 )
-                Footnote(tr("Your voice is recognized by a server you run, such as Hugging Face speech-to-speech or the one Hermes Live Voice starts. Hermes connects to it for Conduit, so it can run on another machine on your network."))
+                Footnote(tr("Your voice is recognized by a server you run, such as Hugging Face speech-to-speech or the one Hermes Live Voice starts. Hermes connects to it for CollaborativeIA, so it can run on another machine on your network."))
 
                 val current = status
                 if (current != null && current.pluginMissing) {
                     SettingsNoticeBanner(
                         message = current.reason
-                            ?: tr("Update the Conduit plugin on your Hermes host to use your own speech server."),
+                            ?: tr("Update the CollaborativeIA plugin on your Hermes host to use your own speech server."),
                     )
                 } else {
                     OutlinedTextField(
@@ -1854,7 +1854,7 @@ private fun SpeechServerSection(app: ConduitApp) {
                     if (current != null && current.driveTurns != null && current.configured) {
                         SettingsToggleRow(
                             title = tr("Hermes answers"),
-                            subtitle = tr("For a server with a model of its own, such as a hosted realtime model: it then only listens and reads Hermes' replies aloud. Leave it off for a server you point at Conduit, such as speech-to-speech."),
+                            subtitle = tr("For a server with a model of its own, such as a hosted realtime model: it then only listens and reads Hermes' replies aloud. Leave it off for a server you point at CollaborativeIA, such as speech-to-speech."),
                             icon = Icons.Rounded.SmartToy,
                             iconTint = ConduitColors.Accent,
                             checked = driveTurnsDraft ?: (current.driveTurns == true),
@@ -1940,7 +1940,7 @@ private fun SpeechServerSection(app: ConduitApp) {
                     onRotate = ::rotate,
                     copy = { text ->
                         context.getSystemService(ClipboardManager::class.java)
-                            ?.setPrimaryClip(ClipData.newPlainText("Conduit", text))
+                            ?.setPrimaryClip(ClipData.newPlainText("CollaborativeIA", text))
                     },
                 )
             }
@@ -1962,10 +1962,10 @@ private fun SpeechServerVoicePart(
     }
     when {
         status.ownModel == true && status.available -> Footnote(
-            tr("This server's own model answers Live calls, and the Conduit plugin runs every other call's turns on it, so there's nothing to set up on it."),
+            tr("This server's own model answers Live calls, and the CollaborativeIA plugin runs every other call's turns on it, so there's nothing to set up on it."),
         )
         status.drivesTurns && status.available -> Footnote(
-            tr("Hermes answers on this server, so there's nothing to set up on it. The Conduit plugin runs each turn and has the server read the reply aloud."),
+            tr("Hermes answers on this server, so there's nothing to set up on it. The CollaborativeIA plugin runs each turn and has the server read the reply aloud."),
         )
         status.modelAddress != null && status.apiKey != null -> {
             val address = status.modelAddress

@@ -151,7 +151,7 @@ class AssistantSheetUiTest {
 
         composeRule.onNodeWithContentDescription("Mute microphone").assertIsDisplayed().performClick()
         assertEquals(1, micToggles)
-        composeRule.onNodeWithContentDescription("Open live call in Conduit").assertIsDisplayed().performClick()
+        composeRule.onNodeWithContentDescription("Open live call in CollaborativeIA").assertIsDisplayed().performClick()
         assertEquals(1, liveClicks)
 
         phase = AssistantDictationPhase.Speaking; speech = AssistantSpeech.State.Preparing
@@ -171,7 +171,7 @@ class AssistantSheetUiTest {
         composeRule.onNodeWithText("Listening").assertIsDisplayed(); composeRule.onNodeWithContentDescription("Stop listening").assertIsDisplayed()
         composeRule.onNodeWithContentDescription("Resume reading response").performClick(); assertEquals(3, speechToggles)
 
-        composeRule.onNodeWithText("Swipe up to open in Conduit").assertIsDisplayed().performClick()
+        composeRule.onNodeWithText("Swipe up to open in CollaborativeIA").assertIsDisplayed().performClick()
         assertEquals(1, openConduitClicks)
         composeRule.onRoot().performTouchInput { swipeUp(startY = centerY, endY = top + 10f, durationMillis = 120) }
         composeRule.waitForIdle()
@@ -359,7 +359,7 @@ class AssistantSheetUiTest {
         composeRule.mainClock.advanceTimeBy(80L)
         composeRule.onNodeWithText("Screenshot").performClick()
         composeRule.onNodeWithContentDescription("Mute microphone").performClick()
-        composeRule.onNodeWithContentDescription("Open live call in Conduit").performClick()
+        composeRule.onNodeWithContentDescription("Open live call in CollaborativeIA").performClick()
         composeRule.onNodeWithContentDescription("Close").performClick()
         composeRule.onNode(scrimMatcher).performTouchInput { click(Offset(centerX, top + 24f)) }
         composeRule.mainClock.advanceTimeByFrame()
@@ -647,7 +647,7 @@ class AssistantSheetUiTest {
         }
     }
 
-    @Test fun `lock screen hides inline confirmation cards and offers Open in Conduit`() {
+    @Test fun `lock screen hides inline confirmation cards and offers Open in CollaborativeIA`() {
         val timerPrompt = PhoneChangePrompt(
             change = PhoneChange(
                 id = "timer-lock",
@@ -667,7 +667,7 @@ class AssistantSheetUiTest {
         }
         composeRule.onNodeWithText("Hermes wants to start a timer").assertDoesNotExist()
         composeRule.onNodeWithText("Hermes is waiting for your approval or input.").assertIsDisplayed()
-        composeRule.onNodeWithText("Open in Conduit").assertIsDisplayed()
+        composeRule.onNodeWithText("Open in CollaborativeIA").assertIsDisplayed()
     }
 
     @Test fun `stage displays phone change error banner when unlocked and hides it on lock screen`() {

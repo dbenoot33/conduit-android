@@ -100,14 +100,14 @@ fun BotDirectorySettingsScreen(connection: ConduitConnection, onBack: () -> Unit
     var reload by remember { mutableStateOf(0) }
 
     LaunchedEffect(api, reload) {
-        if (api == null) { failure = tr("Couldn't read the bot directory."); return@LaunchedEffect }
+        if (api == null) { failure = tr("Couldn't read the agent directory."); return@LaunchedEffect }
         try {
             policy = api.policy(profile)
             failure = null
         } catch (e: CancellationException) {
             throw e
         } catch (e: Throwable) {
-            failure = botDirectoryFailure(e, tr("Couldn't read the bot directory."))
+            failure = botDirectoryFailure(e, tr("Couldn't read the agent directory."))
         }
     }
 
@@ -130,7 +130,7 @@ fun BotDirectorySettingsScreen(connection: ConduitConnection, onBack: () -> Unit
     }
 
     SettingsSubpageScaffold(
-        title = tr("Bot directory"),
+        title = tr("Agent directory"),
         onBack = onBack,
         anchorItemKeys = mapOf(tr("Who can find what") to "bot-directory-header"),
     ) {
@@ -208,7 +208,7 @@ fun BotDirectorySettingsScreen(connection: ConduitConnection, onBack: () -> Unit
         }
         item {
             Text(
-                tr("Your bots register what they have, keep or can get, so the others know whom to ask. The directory holds titles, short descriptions and where things are, never their contents, and finding an entry gives a bot nothing: it still has to ask the bot that has it. A bot can make one of its entries more private; only you can open one up, here or in a bot's Holds."),
+                tr("Your agents register what they have, keep or can get, so the others know whom to ask. The directory holds titles, short descriptions and where things are, never their contents, and finding an entry gives an agent nothing: it still has to ask the agent that has it. An agent can make one of its entries more private; only you can open one up, here or in an agent's Holds."),
                 color = ConduitColors.TextSecondary,
                 style = MaterialTheme.typography.bodySmall,
                 modifier = Modifier.padding(horizontal = ConduitSpacing.XS),
@@ -270,7 +270,7 @@ private fun BotsPickerSheet(
                 }
             }
             Text(
-                tr("These bots can find it in the directory. Finding it doesn't give them what it is: they still have to ask."),
+                tr("These agents can find it in the directory. Finding it doesn't give them what it is: they still have to ask."),
                 color = ConduitColors.TextSecondary, style = MaterialTheme.typography.bodySmall,
             )
             Row(Modifier.fillMaxWidth().padding(vertical = ConduitSpacing.XXS), horizontalArrangement = Arrangement.End) {
@@ -311,7 +311,7 @@ fun BotHoldsSheet(connection: ConduitConnection, profile: String, botName: Strin
             throw e
         } catch (e: Throwable) {
             if (changes == started) {
-                failure = botDirectoryFailure(e, tr("Couldn't read the bot directory."))
+                failure = botDirectoryFailure(e, tr("Couldn't read the agent directory."))
             }
         }
     }
@@ -341,7 +341,7 @@ fun BotHoldsSheet(connection: ConduitConnection, profile: String, botName: Strin
         containerColor = ConduitColors.Background,
         dragHandle = null,
     ) {
-        ConduitSheetHeader(title = tr("Bot directory"), onDismiss = onDismiss)
+        ConduitSheetHeader(title = tr("Agent directory"), onDismiss = onDismiss)
         Column(
             Modifier
                 .fillMaxWidth()
@@ -351,7 +351,7 @@ fun BotHoldsSheet(connection: ConduitConnection, profile: String, botName: Strin
             verticalArrangement = Arrangement.spacedBy(ConduitSpacing.SM),
         ) {
             Text(
-                trf("What %s told the bot directory it has, keeps or can get, so your other bots know to ask it. Only titles, short descriptions and where things are, never their contents.", botName),
+                trf("What %s told the agent directory it has, keeps or can get, so your other agents know to ask it. Only titles, short descriptions and where things are, never their contents.", botName),
                 color = ConduitColors.TextSecondary, style = MaterialTheme.typography.bodySmall,
             )
             failure?.let {
@@ -361,7 +361,7 @@ fun BotHoldsSheet(connection: ConduitConnection, profile: String, botName: Strin
             val read = holds
             if (read == null && failure == null) CircularProgressIndicator(Modifier.padding(ConduitSpacing.LG).size(24.dp))
             if (read != null && read.entries.isEmpty()) {
-                Text(trf("Nothing registered yet. %s adds what it holds when another bot may need it.", botName), color = ConduitColors.TextSecondary)
+                Text(trf("Nothing registered yet. %s adds what it holds when another agent may need it.", botName), color = ConduitColors.TextSecondary)
             }
             read?.entries?.forEach { hold ->
                 ConduitSettingsCard {
@@ -419,7 +419,7 @@ fun BotHoldsSheet(connection: ConduitConnection, profile: String, botName: Strin
                                 item(BotDirectoryLevel.Private.title, hold.own.level == BotDirectoryVisibility.Level.Private) {
                                     setVisibility(hold, BotDirectoryVisibility(BotDirectoryVisibility.Level.Private))
                                 }
-                                item(tr("Selected bots…"), hold.own.level == BotDirectoryVisibility.Level.Selected) { picking = hold }
+                                item(tr("Selected agents…"), hold.own.level == BotDirectoryVisibility.Level.Selected) { picking = hold }
                                 item(BotDirectoryLevel.MyBots.title, hold.own.level == BotDirectoryVisibility.Level.MyBots) {
                                     setVisibility(hold, BotDirectoryVisibility(BotDirectoryVisibility.Level.MyBots))
                                 }
@@ -444,7 +444,7 @@ fun BotHoldsSheet(connection: ConduitConnection, profile: String, botName: Strin
         AlertDialog(
             onDismissRequest = { removing = null },
             title = { Text(tr("Remove from the directory?")) },
-            text = { Text(trf("Your other bots stop finding “%s”. %s keeps whatever it is; it can register it again.", hold.title, botName)) },
+            text = { Text(trf("Your other agents stop finding “%s”. %s keeps whatever it is; it can register it again.", hold.title, botName)) },
             confirmButton = {
                 TextButton(onClick = {
                     removing = null

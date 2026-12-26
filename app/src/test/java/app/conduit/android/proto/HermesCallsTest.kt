@@ -174,7 +174,7 @@ class HermesCallsTest {
         // computer: the same `computer` outcome then rang this phone.
         val computer = HermesTestCallResult.parse(obj("""{"ok":true,"test":{"outcome":"computer"}}"""))!!
         assertEquals(
-            "Rang Conduit on your computer. No phone is paired with this profile.",
+            "Rang CollaborativeIA on your computer. No phone is paired with this profile.",
             computer.message(null),
         )
         assertEquals(

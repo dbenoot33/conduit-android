@@ -32,7 +32,7 @@ import org.w3c.dom.NodeList
 import java.io.File
 import javax.xml.parsers.DocumentBuilderFactory
 
-/** Robolectric coverage for Call a Bot intents, shortcuts, manifest declarations and call guard. */
+/** Robolectric coverage for Call an Agent intents, shortcuts, manifest declarations and call guard. */
 @RunWith(RobolectricTestRunner::class)
 @Config(sdk = [35], application = Application::class)
 class CallBotActionAndroidTest {
@@ -66,8 +66,8 @@ class CallBotActionAndroidTest {
     }
 
     @Test
-    fun `uses the generic Call a Bot title`() {
-        assertEquals("Call a Bot", CallBotAction.title())
+    fun `uses the generic Call an Agent title`() {
+        assertEquals("Call an Agent", CallBotAction.title())
     }
 
     @Test
@@ -128,7 +128,7 @@ class CallBotActionAndroidTest {
     }
 
     @Test
-    fun `an active in-app voice session blocks a second Call a Bot action`() = runTest {
+    fun `an active in-app voice session blocks a second Call an Agent action`() = runTest {
         VoiceLaunch.active = true
         try {
             val creds = Credentials(baseUrl = "https://dash.example", mode = AuthMode.Token("t"), profile = "default")
@@ -149,7 +149,7 @@ class CallBotActionAndroidTest {
     }
 
     @Test
-    fun `an active phone call blocks starting a Call a Bot action`() = runTest {
+    fun `an active phone call blocks starting a Call an Agent action`() = runTest {
         val audio = context.getSystemService(Context.AUDIO_SERVICE) as AudioManager
         audio.mode = AudioManager.MODE_IN_COMMUNICATION
         try {

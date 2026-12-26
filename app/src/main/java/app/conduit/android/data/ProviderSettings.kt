@@ -657,7 +657,7 @@ data class ProviderEntry(
     )
 
     companion object {
-        const val SHARED_KEY_LABEL = "Conduit (all profiles)"
+        const val SHARED_KEY_LABEL = "CollaborativeIA (all profiles)"
     }
 }
 

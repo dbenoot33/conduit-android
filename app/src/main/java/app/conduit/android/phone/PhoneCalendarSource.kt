@@ -5,11 +5,11 @@ import kotlinx.serialization.json.JsonObject
 
 /** Errors from reading or mutating calendars or reminders (mirrors iOS `PhoneCalendarSourceError`). */
 sealed class PhoneCalendarSourceError(message: String) : Exception(message) {
-    class Denied : PhoneCalendarSourceError(tr("Conduit doesn't have access to your calendar. Allow it in Android Settings."))
+    class Denied : PhoneCalendarSourceError(tr("CollaborativeIA doesn't have access to your calendar. Allow it in Android Settings."))
     class NotFound : PhoneCalendarSourceError(tr("That item isn't on this phone any more."))
     class NoSuchCalendar : PhoneCalendarSourceError(tr("The calendar or list to move it to isn't on this phone any more."))
     class ReadOnly : PhoneCalendarSourceError(tr("That calendar can't be changed."))
-    class WriteOnly : PhoneCalendarSourceError(tr("Conduit can only add events, so it can't find existing ones."))
+    class WriteOnly : PhoneCalendarSourceError(tr("CollaborativeIA can only add events, so it can't find existing ones."))
     class LocationAlarm : PhoneCalendarSourceError(tr("Reminders that go off at a place can't be set from Hermes yet."))
 }
 

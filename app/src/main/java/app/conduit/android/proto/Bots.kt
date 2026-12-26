@@ -241,7 +241,7 @@ sealed interface BotChatResolution {
 }
 
 /** The lookup answered empty while the roster still confirms a canonical chat: never mint. */
-class BotChatUnconfirmedAbsence : Exception("This bot's chat could not be confirmed. Try again.")
+class BotChatUnconfirmedAbsence : Exception("This agent's chat could not be confirmed. Try again.")
 
 object BotChatResolver {
     /** iOS `BotChatResolver.resolve`: open the confirmed row, or create only once absence is confirmed. */

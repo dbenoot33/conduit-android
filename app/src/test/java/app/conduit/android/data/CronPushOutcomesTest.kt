@@ -52,8 +52,8 @@ class CronPushOutcomesTest {
             "relay_refused" to "Relay refused", "relay_forgot_host" to "Relay refused",
             "blocked_before_relay" to "Relay refused", "clock_ahead" to "Relay refused",
             "paused_after_refusal" to "Relay refused", "unpaired" to "No paired device",
-            "paired_again" to "No paired device", "bot_chat" to "Sent from the Bot Chat",
-            "bot_chat_turn" to "Sent from the Bot Chat", "call" to "A call rang instead",
+            "paired_again" to "No paired device", "bot_chat" to "Sent from the Agent Chat",
+            "bot_chat_turn" to "Sent from the Agent Chat", "call" to "A call rang instead",
         )
         words.forEach { (reason, label) ->
             assertEquals(reason, label, CronPushOutcome(CronPushOutcome.Kind.MUTED, reason).reasonLabel)

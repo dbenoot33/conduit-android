@@ -46,6 +46,6 @@ class MiniAppAskTest {
         app.appLock.unlocked()
         val (ok, text) = runBlocking { MiniAppAsk.answer(app, record, "hi", browser = true) }
         assertFalse(ok)
-        assertEquals("This app now opens only inside Conduit", text)
+        assertEquals("This app now opens only inside CollaborativeIA", text)
     }
 }

@@ -130,8 +130,8 @@ internal object PhoneSettingsText {
     }
 
     fun pause(p: PhoneSyncPause) = when (p) {
-        PhoneSyncPause.SignInRequired -> tr("Paused: sign in to this dashboard again. Sharing catches up when you open Conduit.")
-        PhoneSyncPause.PluginMissing -> tr("Paused: update the Conduit plugin on this host to share your calendar and phone status.")
+        PhoneSyncPause.SignInRequired -> tr("Paused: sign in to this dashboard again. Sharing catches up when you open CollaborativeIA.")
+        PhoneSyncPause.PluginMissing -> tr("Paused: update the CollaborativeIA plugin on this host to share your calendar and phone status.")
         PhoneSyncPause.OtherDashboard -> tr("Waiting: this goes only to the dashboard it was turned on for. Switch back to it to sync.")
         is PhoneSyncPause.PluginOff -> trf("Paused: %s", p.remedy)
         is PhoneSyncPause.Refused -> trf("Paused: the host refused the upload (%s).", p.detail)
@@ -195,7 +195,7 @@ fun PhoneSettingsScreen(
         val target = pendingApply ?: return@rememberLauncherForActivityResult
         pendingApply = null
         if (target.calendar != PhoneCalendarAccess.OFF && !PhoneSettingsText.permissionsFor(target.calendar).all { grants[it] == true }) {
-            permissionError = tr("Conduit doesn't have access to your calendar. Allow it in Android Settings.")
+            permissionError = tr("CollaborativeIA doesn't have access to your calendar. Allow it in Android Settings.")
             if (prefs.isOn) draft = prefs
             return@rememberLauncherForActivityResult
         }
@@ -322,7 +322,7 @@ fun PhoneSettingsScreen(
                     }
                     ConduitHairlineDivider(insetStart = 14.dp)
                     SettingsToggleRow(
-                        title = tr("Reminders"), subtitle = tr("On Android, reminders are stored privately in Conduit and synced with Hermes."),
+                        title = tr("Reminders"), subtitle = tr("On Android, reminders are stored privately in CollaborativeIA and synced with Hermes."),
                         icon = Icons.Rounded.TaskAlt, iconTint = ConduitColors.Accent, checked = draft.reminders,
                         onCheckedChange = { applyChoices(draft.copy(reminders = it)) },
                     )
@@ -386,7 +386,7 @@ fun PhoneSettingsScreen(
                 SectionCard(title = tr("Saved reminders")) {
                     if (ui.reminders.isEmpty()) {
                         Text(
-                            tr("Reminders Hermes adds stay inside Conduit and appear here, not in another app."),
+                            tr("Reminders Hermes adds stay inside CollaborativeIA and appear here, not in another app."),
                             style = MaterialTheme.typography.bodySmall, color = ConduitColors.TextSecondary,
                             modifier = Modifier.fillMaxWidth().padding(14.dp),
                         )
@@ -424,7 +424,7 @@ fun PhoneSettingsScreen(
                     SectionCard(title = tr("Changes from Hermes")) {
                         SettingsToggleRow(
                             title = tr("Add without asking"),
-                            subtitle = tr("New events, reminders, and alarms go in right away with an Undo banner; timers start in your Clock app while Conduit is open. Updates, cancellations, and deletions always ask."),
+                            subtitle = tr("New events, reminders, and alarms go in right away with an Undo banner; timers start in your Clock app while CollaborativeIA is open. Updates, cancellations, and deletions always ask."),
                             icon = Icons.Rounded.AutoAwesome, iconTint = ConduitColors.Accent, checked = draft.autoAdd,
                             onCheckedChange = { applyChoices(draft.copy(autoAdd = it)) },
                         )
@@ -467,7 +467,7 @@ fun PhoneSettingsScreen(
                                     onClick = {
                                         val token = app.shortcutInbox.broadcastAuth.token() ?: return@TextButton
                                         (context.getSystemService(Context.CLIPBOARD_SERVICE) as? ClipboardManager)
-                                            ?.setPrimaryClip(ClipData.newPlainText("Conduit Focus token", token))
+                                            ?.setPrimaryClip(ClipData.newPlainText("CollaborativeIA Focus token", token))
                                         Toast.makeText(context, tr("Copied"), Toast.LENGTH_SHORT).show()
                                     },
                                 ) { Text(tr("Copy token"), color = ConduitColors.TextSecondary) }
@@ -478,7 +478,7 @@ fun PhoneSettingsScreen(
                         ConduitHairlineDivider()
                         SettingsToggleRow(
                             title = tr("Include with messages"),
-                            subtitle = tr("Include your shared battery, Power Save, car mode, and Focus state with messages sent from Conduit."),
+                            subtitle = tr("Include your shared battery, Power Save, car mode, and Focus state with messages sent from CollaborativeIA."),
                             checked = draft.turnStatus, onCheckedChange = { applyChoices(draft.copy(turnStatus = it)) },
                         )
                     }
@@ -489,7 +489,7 @@ fun PhoneSettingsScreen(
                 SectionCard(title = tr("Alarms and timers")) {
                     SettingsToggleRow(
                         title = tr("Let Hermes set alarms and timers"),
-                        subtitle = tr("Timers run in your Android Clock app. Hermes sees only alarms Conduit set and always asks before cancelling one."),
+                        subtitle = tr("Timers run in your Android Clock app. Hermes sees only alarms CollaborativeIA set and always asks before cancelling one."),
                         icon = Icons.Rounded.Alarm, iconTint = ConduitColors.Attention,
                         checked = draft.alarms, onCheckedChange = { applyChoices(draft.copy(alarms = it)) },
                     )
@@ -511,7 +511,7 @@ fun PhoneSettingsScreen(
                         if (!ui.canScheduleExactAlarms) {
                             Column(Modifier.padding(14.dp)) {
                                 SettingsNoticeBanner(
-                                    message = tr("Conduit isn't allowed to set exact alarms. Allow it in Android Settings."),
+                                    message = tr("CollaborativeIA isn't allowed to set exact alarms. Allow it in Android Settings."),
                                     trailing = {
                                         TextButton(onClick = { controller.alarmSource.exactAlarmSettingsIntent()?.let { runCatching { context.startActivity(it) } } }) {
                                             Text(tr("Settings"), color = ConduitColors.Accent)
@@ -593,7 +593,7 @@ fun PhoneSettingsScreen(
                 SectionCard(title = tr("Shortcuts")) {
                     SettingsToggleRow(
                         title = tr("Let Hermes run shortcuts you list"),
-                        subtitle = tr("Allowlisted Android URI or intent automations run while Conduit is open."),
+                        subtitle = tr("Allowlisted Android URI or intent automations run while CollaborativeIA is open."),
                         icon = Icons.Rounded.PlayArrow, iconTint = ConduitColors.Voice,
                         checked = draft.shortcuts, onCheckedChange = { applyChoices(draft.copy(shortcuts = it)) },
                     )
@@ -601,7 +601,7 @@ fun PhoneSettingsScreen(
                         ConduitHairlineDivider()
                         SettingsToggleRow(
                             title = tr("Run without asking"),
-                            subtitle = tr("When Conduit is open, an allowlisted shortcut runs straight away. Otherwise it waits on a card."),
+                            subtitle = tr("When CollaborativeIA is open, an allowlisted shortcut runs straight away. Otherwise it waits on a card."),
                             checked = draft.shortcutsAuto, onCheckedChange = { applyChoices(draft.copy(shortcutsAuto = it)) },
                         )
                         draft.shortcutList.forEach { shortcut ->
@@ -650,7 +650,7 @@ fun PhoneSettingsScreen(
                                 onClick = { Haptics.selection(view); showConsent = true }, modifier = Modifier.fillMaxWidth(),
                             )
                             Text(
-                                text = if (ui.deletePending) tr("Sharing is off. The host couldn't be reached, so Conduit deletes the data there the next time it connects.") else tr("Sharing is off."),
+                                text = if (ui.deletePending) tr("Sharing is off. The host couldn't be reached, so CollaborativeIA deletes the data there the next time it connects.") else tr("Sharing is off."),
                                 style = MaterialTheme.typography.bodySmall, color = ConduitColors.TextSecondary,
                             )
                         }
@@ -669,7 +669,7 @@ fun PhoneSettingsScreen(
         PhoneConfirmDialog(
             title = tr("Calendar & phone"),
             body = trf(
-                "Conduit sends what you chose to the %s profile on %s, sealed end to end. Notes, attendees and emails stay on this phone unless you turn them on, and you can stop sharing and delete the host's copy at any time.",
+                "CollaborativeIA sends what you chose to the %s profile on %s, sealed end to end. Notes, attendees and emails stay on this phone unless you turn them on, and you can stop sharing and delete the host's copy at any time.",
                 profile, host.ifBlank { tr("your Hermes host") },
             ),
             confirmLabel = tr("Turn on"), confirmColor = ConduitColors.Accent, dismissLabel = tr("Not now"),
@@ -681,7 +681,7 @@ fun PhoneSettingsScreen(
     if (showTurnOff) {
         PhoneConfirmDialog(
             title = tr("Turn off sharing"),
-            body = tr("Conduit stops sending your calendar, reminders, status, Focus, alarms, people, and shortcuts. Delete what the host already has too?"),
+            body = tr("CollaborativeIA stops sending your calendar, reminders, status, Focus, alarms, people, and shortcuts. Delete what the host already has too?"),
             confirmLabel = tr("Stop sharing and delete"), confirmColor = ConduitColors.Destructive, dismissLabel = tr("Cancel"),
             extraLabel = tr("Turn off, keep it"),
             onExtra = { showTurnOff = false; controller.turnOff(deleteFromHost = false) },
@@ -694,12 +694,12 @@ fun PhoneSettingsScreen(
         val displayHost = host.ifBlank { tr("your Hermes host") }
         val body = if (includeWrite) {
             trf(
-                "Conduit will ask Android for permission to read and edit contacts so it can keep picked people up to date and apply contact edits you approve for the %s profile on %s. Only the people you pick are shared, sealed end to end.",
+                "CollaborativeIA will ask Android for permission to read and edit contacts so it can keep picked people up to date and apply contact edits you approve for the %s profile on %s. Only the people you pick are shared, sealed end to end.",
                 profile, displayHost,
             )
         } else {
             trf(
-                "Conduit will ask Android for permission to read contacts so it can refresh phone numbers, emails, and birthdays for the people you pick and share them with the %s profile on %s, sealed end to end.",
+                "CollaborativeIA will ask Android for permission to read contacts so it can refresh phone numbers, emails, and birthdays for the people you pick and share them with the %s profile on %s, sealed end to end.",
                 profile, displayHost,
             )
         }

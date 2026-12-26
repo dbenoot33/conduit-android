@@ -339,9 +339,9 @@ object NotificationActions {
             ApprovalAnswerOutcome.Changed ->
                 tr("Hermes is waiting on another command now. Tap to review it.")
             ApprovalAnswerOutcome.Unavailable ->
-                tr("Conduit couldn't answer it from the notification. Tap to answer it in the chat.")
+                tr("CollaborativeIA couldn't answer it from the notification. Tap to answer it in the chat.")
             ApprovalAnswerOutcome.Failed, ApprovalAnswerOutcome.Answered ->
-                tr("Conduit couldn't reach Hermes in time. Tap to answer it in the chat.")
+                tr("CollaborativeIA couldn't reach Hermes in time. Tap to answer it in the chat.")
         }
         return NotSent(title, body)
     }

@@ -108,7 +108,7 @@ private class ChainReader : X509TrustManager {
 
     override fun checkServerTrusted(chain: Array<X509Certificate>, authType: String) {
         this.chain = chain.toList()
-        throw CertificateException("Conduit only reads this certificate")
+        throw CertificateException("CollaborativeIA only reads this certificate")
     }
 
     override fun checkClientTrusted(chain: Array<X509Certificate>, authType: String) = throw CertificateException()

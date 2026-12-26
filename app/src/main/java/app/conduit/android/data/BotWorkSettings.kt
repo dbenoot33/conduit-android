@@ -163,14 +163,14 @@ data class BotWorkSettings(
         fun policyCaption(policy: BotWorkPolicy, botName: String): String = when (policy) {
             BotWorkPolicy.OPEN ->
                 trf(
-                    "%s does everything in its Bot Chat, and runs work in the background only when you ask or it’s clearly long. The chat is busy while it works.",
+                    "%s does everything in its Agent Chat, and runs work in the background only when you ask or it’s clearly long. The chat is busy while it works.",
                     botName,
                 )
             BotWorkPolicy.STRICT ->
-                tr("Everything but cards, maps, notifications, memories and its questions to you runs in the background, so its Bot Chat is always free to talk.")
+                tr("Everything but cards, maps, notifications, memories and its questions to you runs in the background, so its Agent Chat is always free to talk.")
             BotWorkPolicy.LOOKUPS, BotWorkPolicy.OFF ->
                 trf(
-                    "%s answers and does quick things in its Bot Chat. Anything that takes longer runs in the background, and you’re told there when it’s done.",
+                    "%s answers and does quick things in its Agent Chat. Anything that takes longer runs in the background, and you’re told there when it’s done.",
                     botName,
                 )
         }
@@ -194,11 +194,11 @@ data class BotWorkSettings(
         /** Caption for a chosen approvals mode (iOS `BotWorkSettingsView.approvalsCaption`). */
         fun approvalsCaption(settings: BotWorkSettings, botName: String): String = when {
             settings.approvals == Approvals.CHATS && settings.chatApprovals == "off" ->
-                tr("Approvals are off for this bot in Hermes, so its chats and workstreams run without asking.")
+                tr("Approvals are off for this agent in Hermes, so its chats and workstreams run without asking.")
             settings.approvals == Approvals.CHATS ->
-                tr("Workstreams ask for approval as this bot’s chats do in Hermes.")
+                tr("Workstreams ask for approval as this agent’s chats do in Hermes.")
             settings.approvals == Approvals.ASK && settings.chatApprovals == "off" ->
-                tr("Approvals are off for this bot in Hermes, so no approval card comes. Its workstreams are told to wait for your own go-ahead before a step that can’t be undone.")
+                tr("Approvals are off for this agent in Hermes, so no approval card comes. Its workstreams are told to wait for your own go-ahead before a step that can’t be undone.")
             settings.approvals == Approvals.ASK ->
                 trf("Before a step that can’t be undone, workstreams wait for your own go-ahead, never %s’s alone.", botName)
             else ->

@@ -498,7 +498,7 @@ private fun UsageSection(readout: SessionUsageReadout?) {
             SessionUsageReadout.NothingYet ->
                 UsageCaption(tr("Nothing has run in this chat yet."))
             SessionUsageReadout.NeedsPluginUpdate ->
-                UsageCaption(tr("Update the Conduit plugin on this host to see this chat's tokens and cost."))
+                UsageCaption(tr("Update the CollaborativeIA plugin on this host to see this chat's tokens and cost."))
             is SessionUsageReadout.Unavailable -> UsageCaption(shown.reason)
             SessionUsageReadout.Failed ->
                 UsageCaption(tr("Couldn't load this chat's usage."))

@@ -1052,7 +1052,7 @@ class ChatViewModelTest {
         assertEquals(listOf("hook-1", "local-turn-1"), conn.resumeCalls)
         assertNull(vm.state.value.approval)
         assertEquals(
-            "Hermes is waiting on an approval, but Conduit couldn't open that chat. Go back and try again.",
+            "Hermes is waiting on an approval, but CollaborativeIA couldn't open that chat. Go back and try again.",
             vm.state.value.error,
         )
     }
@@ -1348,7 +1348,7 @@ class ChatViewModelTest {
 
         val note = vm.state.value.messages.last()
         assertEquals(Role.System, note.role)
-        assertEquals("Hermes doesn't run /snapshot for Conduit chats.\nUse the app menu.", note.text)
+        assertEquals("Hermes doesn't run /snapshot for CollaborativeIA chats.\nUse the app menu.", note.text)
     }
 
     @Test

@@ -829,7 +829,7 @@ fun ChatScreen(
             if (inlineResult != null) {
                 store.setRefusal(null, profileName)
                 if (!inlineResult) {
-                    store.setRefusal(tr("Couldn't reach this bot's work. Try again in a moment."), profileName, item.ref)
+                    store.setRefusal(tr("Couldn't reach this agent's work. Try again in a moment."), profileName, item.ref)
                 }
                 scope.launch { store.refresh(profileName, afterAction = true) }
                 inlineResult
@@ -1216,7 +1216,7 @@ fun ChatScreen(
                                 if (botScreenSupported && chatBot != null) {
                                     ConduitCapsuleIconButton(
                                         icon = Icons.Rounded.DesktopWindows,
-                                        contentDescription = tr("Bot's Screen"),
+                                        contentDescription = tr("Agent's Screen"),
                                         enabled = connectionStatus.connected,
                                         onClick = {
                                             Haptics.tap(view)
@@ -1338,7 +1338,7 @@ fun ChatScreen(
                                         if (isBotChat) {
                                             DropdownMenuItem(
                                                 leadingIcon = { Icon(Icons.Rounded.Tune, contentDescription = null, modifier = Modifier.size(18.dp)) },
-                                                text = { Text(tr("Edit Bot")) },
+                                                text = { Text(tr("Edit Agent")) },
                                                 enabled = connectionStatus.connected,
                                                 colors = menuColors,
                                                 onClick = {
@@ -1862,7 +1862,7 @@ fun ChatScreen(
                             onOpenContext = { contextSheetOpen = true },
                             onVoice = {
                                 if (far == null) voiceOpen = true
-                                else Toast.makeText(context, tr("Open this dashboard to talk to its bots."), Toast.LENGTH_LONG).show()
+                                else Toast.makeText(context, tr("Open this dashboard to talk to its agents."), Toast.LENGTH_LONG).show()
                             },
                             modelName = activeModel ?: if (connectionStatus.connected) tr("Model") else null,
                             onOpenModelPicker = { modelPickerOpen = true },

@@ -53,13 +53,13 @@ fun ServerCertificateScreen(address: String, onBack: () -> Unit) {
         }
         if (url == null) return@InfoPage
         InfoSection(tr("Install this server’s certificate")) {
-            Footnote(tr("If your dashboard uses its own certificate authority or a self-signed certificate, Conduit can save it as a file for you to install in Android’s Settings."))
+            Footnote(tr("If your dashboard uses its own certificate authority or a self-signed certificate, CollaborativeIA can save it as a file for you to install in Android’s Settings."))
             when (val found = check) {
                 null -> Unit
                 ServerCertificateCheck.AlreadyTrusted ->
-                    Finding(tr("Android already trusts this server’s certificate, so certificates aren’t what’s stopping Conduit."))
+                    Finding(tr("Android already trusts this server’s certificate, so certificates aren’t what’s stopping CollaborativeIA."))
                 ServerCertificateCheck.ChainIncomplete ->
-                    Finding(tr("The server doesn’t send its full certificate chain, so Conduit can’t save the root. Set the server to send the full chain. If you made the authority yourself, also install its root certificate from wherever you made it."))
+                    Finding(tr("The server doesn’t send its full certificate chain, so CollaborativeIA can’t save the root. Set the server to send the full chain. If you made the authority yourself, also install its root certificate from wherever you made it."))
                 ServerCertificateCheck.NotAnAuthority ->
                     Finding(tr("This certificate isn’t marked as a certificate authority, and Android only installs those. Make a new one with the basic constraint CA:TRUE, or issue it from your own certificate authority."))
                 is ServerCertificateCheck.Failed -> Finding(found.failure.message)

@@ -402,7 +402,7 @@ class BotWorkSettingsController(
             workstreamModel: BotWorkModelSpec?,
             providers: List<ProviderInfo>,
         ): Pair<String, String?> {
-            val defaultTitle = tr("Same as Bot Chat")
+            val defaultTitle = tr("Same as Agent Chat")
             val reasoning = workstreamModel?.reasoningEffort
                 ?.takeIf { it.isNotEmpty() }
                 ?.let { ReasoningLevel.displayTitle(it) }
@@ -590,12 +590,12 @@ fun BotWorkSettingsScreen(
                         WorkCaption(
                             if (settings.isOn) {
                                 trf(
-                                    "%s starts a chat of its own for longer tasks, works on them in the background, and tells you in its Bot Chat when they’re done.",
+                                    "%s starts a chat of its own for longer tasks, works on them in the background, and tells you in its Agent Chat when they’re done.",
                                     botName,
                                 )
                             } else {
                                 trf(
-                                    "%s does everything in its Bot Chat itself. Work that’s already running carries on.",
+                                    "%s does everything in its Agent Chat itself. Work that’s already running carries on.",
                                     botName,
                                 )
                             },
@@ -632,7 +632,7 @@ fun BotWorkSettingsScreen(
                                 )
                                 WorkCaption(
                                     trf(
-                                        "%s does up to %s steps of a task in its Bot Chat. A task that needs more carries on in the background.",
+                                        "%s does up to %s steps of a task in its Agent Chat. A task that needs more carries on in the background.",
                                         botName,
                                         steps.toString(),
                                     ),
@@ -742,12 +742,12 @@ fun BotWorkSettingsScreen(
                             enabled = enabled,
                         ) {
                             if (availableModels.isNotEmpty()) {
-                                val providerChoices = listOf("" to tr("Same as Bot Chat")) +
+                                val providerChoices = listOf("" to tr("Same as Agent Chat")) +
                                     availableModels.map { it.name to it.title }
                                 WorkMenuRow(
                                     label = tr("Provider"),
                                     value = if (customSpec == null) {
-                                        tr("Same as Bot Chat")
+                                        tr("Same as Agent Chat")
                                     } else {
                                         matchedProvider?.title ?: customSpec.provider.ifEmpty { tr("Not set") }
                                     },
@@ -799,9 +799,9 @@ fun BotWorkSettingsScreen(
                                     value = summaryValue,
                                     detail = summaryDetail,
                                     choices = if (customSpec == null) {
-                                        listOf("" to tr("Same as Bot Chat"))
+                                        listOf("" to tr("Same as Agent Chat"))
                                     } else {
-                                        listOf("" to tr("Same as Bot Chat"), customSpec.model to summaryValue)
+                                        listOf("" to tr("Same as Agent Chat"), customSpec.model to summaryValue)
                                     },
                                     enabled = enabled && customSpec != null,
                                     onPick = { picked ->

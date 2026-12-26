@@ -112,7 +112,7 @@ fun LockScreen(
             }
             Spacer(Modifier.height(24.dp))
             Text(
-                text = tr("Conduit"),
+                text = tr("CollaborativeIA"),
                 style = MaterialTheme.typography.headlineMedium,
                 color = ConduitColors.TextPrimary,
             )
@@ -153,7 +153,7 @@ fun LockScreen(
                         contentColor = ConduitColors.Background,
                     ),
                 ) {
-                    Text(tr("Unlock Conduit"))
+                    Text(tr("Unlock CollaborativeIA"))
                 }
                 Spacer(Modifier.height(8.dp))
                 TextButton(onClick = onSignOut, modifier = Modifier.fillMaxWidth()) {

@@ -441,9 +441,9 @@ internal fun PagesScreen(stores: suspend () -> List<PageStore>, onBack: () -> Un
                 val outdated = listFailure?.let(::isGone) == true
                 ConduitEmptyState(
                     icon = Icons.Rounded.ErrorOutline,
-                    title = tr(if (outdated) "Update the Conduit plugin" else "Live Pages couldn't load"),
+                    title = tr(if (outdated) "Update the CollaborativeIA plugin" else "Live Pages couldn't load"),
                     description = if (outdated) {
-                        tr("Live Pages need a newer Conduit plugin on your Hermes host.")
+                        tr("Live Pages need a newer CollaborativeIA plugin on your Hermes host.")
                     } else {
                         listFailure?.let(::dashboardErrorMessage).orEmpty()
                     },

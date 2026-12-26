@@ -434,9 +434,9 @@ private fun errorMessageFor(error: Throwable, isDelete: Boolean): String {
     if (error is DashboardHttpException) {
         if (error.status == 404) SealedHostClient.pluginOffRemedy(error.detail)?.let { return it }
         if (error.status == 404 || (error.status == 409 && HostKeyConflict.isNewerPluginStore(error.detail))) {
-            return tr("Update the Conduit plugin on your Hermes host to see and delete what was logged.")
+            return tr("Update the CollaborativeIA plugin on your Hermes host to see and delete what was logged.")
         }
     }
-    return if (isDelete) tr("Conduit couldn't reach Hermes, so what it keeps wasn't deleted. Try again once you're connected.")
-    else tr("Conduit couldn't reach the inbox on your Hermes host. Try again in a moment.")
+    return if (isDelete) tr("CollaborativeIA couldn't reach Hermes, so what it keeps wasn't deleted. Try again once you're connected.")
+    else tr("CollaborativeIA couldn't reach the inbox on your Hermes host. Try again in a moment.")
 }

@@ -26,15 +26,15 @@ enum class BotDirectoryLevel(val wire: String) {
     val title: String
         get() = when (this) {
             Private -> tr("Private")
-            Selected -> tr("Selected bots")
-            MyBots -> tr("My bots")
+            Selected -> tr("Selected agents")
+            MyBots -> tr("My agents")
         }
 
     val caption: String
         get() = when (this) {
-            Private -> tr("Only the bot that registered it, and you.")
-            Selected -> tr("The bots you pick.")
-            MyBots -> tr("All your bots on this Hermes.")
+            Private -> tr("Only the agent that registered it, and you.")
+            Selected -> tr("The agents you pick.")
+            MyBots -> tr("All your agents on this Hermes.")
         }
 
     companion object {
@@ -221,7 +221,7 @@ data class BotDirectoryPolicy(val categories: List<BotDirectoryCategory>, val bo
     }
 }
 
-class BotDirectoryMalformed : IOException(tr("Hermes answered in a way this version of Conduit doesn't understand. Update Conduit and try again."))
+class BotDirectoryMalformed : IOException(tr("Hermes answered in a way this version of CollaborativeIA doesn't understand. Update CollaborativeIA and try again."))
 
 /** The directory routes (iOS `BotDirectoryClient`), each for one profile. */
 class BotDirectoryApi(private val request: DashboardRequest) {

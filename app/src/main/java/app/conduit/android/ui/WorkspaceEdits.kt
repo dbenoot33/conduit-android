@@ -49,7 +49,7 @@ class WorkspaceTarget(
         val listing = api.list(root, folder, profile, WorkspaceApi.CALL_TIMEOUT_MS)
         val row = listing.entries.firstOrNull { !it.isDirectory && it.name == entry.name }
         if (row == null && listing.fromPlugin) {
-            if (listing.truncated) throw WorkspaceFailure(tr("This folder has too many items for Conduit to find the file in it."))
+            if (listing.truncated) throw WorkspaceFailure(tr("This folder has too many items for CollaborativeIA to find the file in it."))
             return null
         }
         val modified = row?.modified ?: throw WorkspaceFailure(tr(WorkspaceApi.MALFORMED))
@@ -57,7 +57,7 @@ class WorkspaceTarget(
         val bytes = api.fileBytes(entry.path, profile)
         if (bytes.size > maxBytes) throw WorkspaceFailure(tr(TOO_LARGE))
         if (row.size != null && row.size != bytes.size.toLong()) {
-            throw WorkspaceFailure(tr("This file changed while Conduit was reading it. Try again."))
+            throw WorkspaceFailure(tr("This file changed while CollaborativeIA was reading it. Try again."))
         }
         return HostFile(bytes, modified)
     }

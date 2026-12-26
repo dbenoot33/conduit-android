@@ -461,7 +461,7 @@ class AskScreenAndroidTest {
         assertTrue("Service must stop itself when consent result is missing", shadowOf(controller.get()).isStoppedBySelf)
 
         shadowOf(Looper.getMainLooper()).idle()
-        assertEquals("A capture that fails must say so", "Conduit couldn't take the screenshot. Try again.", ShadowToast.getTextOfLatestToast())
+        assertEquals("A capture that fails must say so", "CollaborativeIA couldn't take the screenshot. Try again.", ShadowToast.getTextOfLatestToast())
     }
 
     @Test

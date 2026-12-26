@@ -119,8 +119,8 @@ fun PairComputerScreen(
             },
             onClose = { scanning = false },
             title = tr("Pair a Computer"),
-            hint = tr("Point the camera at the code Conduit shows on your computer."),
-            unreadableText = tr("That code isn't a Conduit pairing code."),
+            hint = tr("Point the camera at the code CollaborativeIA shows on your computer."),
+            unreadableText = tr("That code isn't a CollaborativeIA pairing code."),
             unsupportedText = tr("This device can't scan codes."),
         )
         return
@@ -172,7 +172,7 @@ fun PairComputerScreen(
 }
 
 internal fun pairComputerIntro(): String =
-    tr("Sign in to Conduit on your Windows PC or Mac without typing anything. Open Conduit there, choose Pair with your iPhone, and scan the code it shows.")
+    tr("Sign in to CollaborativeIA on your Windows PC or Mac without typing anything. Open CollaborativeIA there, choose Pair with your iPhone, and scan the code it shows.")
 
 internal fun pairingFailureText(failure: PairingFailure): String = when (failure) {
     PairingFailure.CodeGone -> tr("This code was replaced or ran out. Make a new one on the computer and scan it again.")

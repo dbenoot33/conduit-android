@@ -430,7 +430,7 @@ class BotWorkSettingsUiTest {
     }
 
     @Test
-    fun `workstream model supports standalone reasoning effort on Same as Bot Chat and preserves effort across model changes`() = runTest {
+    fun `workstream model supports standalone reasoning effort on Same as Agent Chat and preserves effort across model changes`() = runTest {
         var current = sampleSettings(workstreamModel = null)
         val sentDiffs = mutableListOf<JsonObject>()
 
@@ -449,7 +449,7 @@ class BotWorkSettingsUiTest {
         controller.start()
         advanceUntilIdle()
 
-        // 1. Standalone reasoning effort on "Same as Bot Chat" (model == "", provider == "").
+        // 1. Standalone reasoning effort on "Same as Agent Chat" (model == "", provider == "").
         controller.setWorkstreamReasoningEffort("high")
         advanceUntilIdle()
         assertEquals(BotWorkModelSpec(model = "", provider = "", reasoningEffort = "high"), controller.state.value.settings?.workstreamModel)
@@ -466,7 +466,7 @@ class BotWorkSettingsUiTest {
             controller.state.value.settings?.workstreamModel,
         )
 
-        // 3. Switching back to "Same as Bot Chat" keeps reasoning effort and drops provider.
+        // 3. Switching back to "Same as Agent Chat" keeps reasoning effort and drops provider.
         controller.setWorkstreamModel(provider = "", model = "")
         advanceUntilIdle()
         assertEquals(
@@ -474,7 +474,7 @@ class BotWorkSettingsUiTest {
             controller.state.value.settings?.workstreamModel,
         )
 
-        // 4. Clearing reasoning effort on "Same as Bot Chat" resets workstreamModel to null (emits JsonNull).
+        // 4. Clearing reasoning effort on "Same as Agent Chat" resets workstreamModel to null (emits JsonNull).
         controller.setWorkstreamReasoningEffort(null)
         advanceUntilIdle()
         controller.stop()
@@ -483,7 +483,7 @@ class BotWorkSettingsUiTest {
     }
 
     @Test
-    fun `workstreamModelLines formats Same as Bot Chat, provider title, model label, and reasoning`() {
+    fun `workstreamModelLines formats Same as Agent Chat, provider title, model label, and reasoning`() {
         val providers = listOf(
             ProviderInfo(
                 name = "anthropic",
@@ -493,11 +493,11 @@ class BotWorkSettingsUiTest {
         )
 
         assertEquals(
-            "Same as Bot Chat" to null,
+            "Same as Agent Chat" to null,
             BotWorkSettingsController.workstreamModelLines(null, providers),
         )
         assertEquals(
-            "Same as Bot Chat" to "High",
+            "Same as Agent Chat" to "High",
             BotWorkSettingsController.workstreamModelLines(
                 BotWorkModelSpec(model = "", provider = "", reasoningEffort = "high"),
                 providers,

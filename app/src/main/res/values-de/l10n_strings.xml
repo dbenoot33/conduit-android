@@ -9,17 +9,17 @@
     <string name="l_003b44f55ed9" formatted="false">"Hermes hat ungültiges Ersatz-Audio zurückgegeben."</string>
     <string name="l_004fe838fee9" formatted="false">"Hermes hat dies abgelehnt, weil die Dashboard-Anmeldung abgelaufen ist oder es nicht erlaubt. Melde dich erneut an und versuche es dann noch einmal."</string>
     <string name="l_0066160dc521" formatted="false">"Der geplante Job konnte nicht fortgesetzt werden: %s"</string>
-    <string name="l_007c43e9eea7" formatted="false">"Nichts hat geklingelt: Mit diesem Profil ist kein Gerät gekoppelt, und kein Computer mit Conduit fragt nach seinen Anrufen."</string>
+    <string name="l_007c43e9eea7" formatted="false">"Nichts hat geklingelt: Mit diesem Profil ist kein Gerät gekoppelt, und kein Computer mit CollaborativeIA fragt nach seinen Anrufen."</string>
     <string name="l_0084e8faecb6" formatted="false">"Eingeklappt"</string>
     <string name="l_008afff0dc58" formatted="false">"Jemand anderes hat die Kontrolle über den Bildschirm übernommen."</string>
     <string name="l_009bf6b90cde" formatted="false">"Neuer Chat"</string>
     <string name="l_00b463b5016f" formatted="false">"Noch keine Konnektoren"</string>
-    <string name="l_00ca39f94dce" formatted="false">"Nutzt gerade den Bildschirm des Bots"</string>
-    <string name="l_00e24c3eb806" formatted="false">"Dieses Profil ist auf einem anderen Hermes-Dashboard. Wechsle zuerst in Conduit dorthin und führe dies dann erneut aus."</string>
+    <string name="l_00ca39f94dce" formatted="false">"Nutzt gerade den Bildschirm des Agents"</string>
+    <string name="l_00e24c3eb806" formatted="false">"Dieses Profil ist auf einem anderen Hermes-Dashboard. Wechsle zuerst in CollaborativeIA dorthin und führe dies dann erneut aus."</string>
     <string name="l_00fa4519c9b6" formatted="false">"Bevor Pulse dir schreibt, kann es deinen Kalender, deine Erinnerungen, Kontakte und Wecker prüfen, Orte in Karten nachschlagen und im Web suchen, wenn es einem Versprechen nachgeht. Auf deinem iPhone ändert es nie etwas."</string>
-    <string name="l_0121d0993be6" formatted="false">"Ein Bot-Bildschirm braucht Hermes auf einem Linux-Host und eine aktuelle Hermes-Version."</string>
+    <string name="l_0121d0993be6" formatted="false">"Ein Agent-Bildschirm braucht Hermes auf einem Linux-Host und eine aktuelle Hermes-Version."</string>
     <string name="l_01373e9208b8" formatted="false">"Wecker löschen"</string>
-    <string name="l_013c82924ca6" formatted="false">"Noch nichts eingetragen. %s trägt ein, was es hat, wenn ein anderer Bot es brauchen könnte."</string>
+    <string name="l_013c82924ca6" formatted="false">"Noch nichts eingetragen. %s trägt ein, was es hat, wenn ein anderer Agent es brauchen könnte."</string>
     <string name="l_013ec284eed0" formatted="false">"Triage"</string>
     <string name="l_014bcd654c60" formatted="false">"Links"</string>
     <string name="l_016ab70f9c51" formatted="false">"Später heute"</string>
@@ -30,7 +30,7 @@
     <string name="l_0231ebddd908" formatted="false">"Noch nichts gespeichert. Du musst nichts hinzufügen: Hermes fragt nach einem Login, wenn es zum ersten Mal eines braucht. Mit Hinzufügen kannst du eines vorab eintragen."</string>
     <string name="l_023726754e0b" formatted="false">"Mit deinem Sprachserver verbunden."</string>
     <string name="l_02375ffd52f6" formatted="false">"Der geplante Job konnte nicht ausgeführt werden: %s"</string>
-    <string name="l_0254237e0466" formatted="false">"Aktualisiere das Conduit-Plugin auf deinem Hermes-Host, um Ereignisse zu protokollieren. Dieses wurde auf dem Telefon behalten und wird nach dem Update gesendet."</string>
+    <string name="l_0254237e0466" formatted="false">"Aktualisiere das CollaborativeIA-Plugin auf deinem Hermes-Host, um Ereignisse zu protokollieren. Dieses wurde auf dem Telefon behalten und wird nach dem Update gesendet."</string>
     <string name="l_027cc15a004b" formatted="false">"Dieser Gruppenchat konnte nicht geladen werden: %s"</string>
     <string name="l_029d918e8922" formatted="false">"Standard (%s)"</string>
     <string name="l_02ad59e77cd2" formatted="false">"Neues Profil"</string>
@@ -54,10 +54,10 @@
     <string name="l_042982932fdc" formatted="false">"ankommen oder verlassen"</string>
     <string name="l_042c862e4467" formatted="false">"Erneut versuchen"</string>
     <string name="l_044b852f30b6" formatted="false">"Passwort einblenden"</string>
-    <string name="l_04512cb42b3e" formatted="false">"%s verfolgt, was jeder Workstream herausfindet und ändert. Wirkt sich einer auf einen anderen aus, sagt dir der Bot, was er empfiehlt, und fragt, bevor er Arbeit startet, stoppt oder umlenkt."</string>
+    <string name="l_04512cb42b3e" formatted="false">"%s verfolgt, was jeder Workstream herausfindet und ändert. Wirkt sich einer auf einen anderen aus, sagt dir der Agent, was er empfiehlt, und fragt, bevor er Arbeit startet, stoppt oder umlenkt."</string>
     <string name="l_04ab6eeeb865" formatted="false">"Keine passenden Skills"</string>
     <string name="l_04b7b26c8ca2" formatted="false">"Kritisch"</string>
-    <string name="l_04cb0c292504" formatted="false">"Bildschirm des Bots"</string>
+    <string name="l_04cb0c292504" formatted="false">"Bildschirm des Agents"</string>
     <string name="l_04e4cb1a9207" formatted="false">"%s hat eine Frage an dich."</string>
     <string name="l_04fcd2bfb790" formatted="false">"Auf Anfrage"</string>
     <string name="l_054ef65d763c" formatted="false">"Nächster Lauf %s"</string>
@@ -79,7 +79,7 @@
     <string name="l_06d96d6f189a" formatted="false">"Eine mit dir verknüpfte Person"</string>
     <string name="l_072e6e195a1e" formatted="false">"Hermes konnte die Regeln deiner Organisation gerade nicht lesen und kann daher noch nicht sagen, ob %s erlaubt ist."</string>
     <string name="l_073b7423f6db" formatted="false">"Dieses Hermes hat keinen Posteingang."</string>
-    <string name="l_073e1f32be8e" formatted="false">"Ein Bericht, den eine geplante Aufgabe in einem Bot-Chat zeigt, ist auf seine ersten Zeilen eingeklappt, bis du ihn öffnest. Schalte dies ein, um jeden Bericht vollständig zu zeigen; Weniger anzeigen klappt einen trotzdem ein."</string>
+    <string name="l_073e1f32be8e" formatted="false">"Ein Bericht, den eine geplante Aufgabe in einem Agent-Chat zeigt, ist auf seine ersten Zeilen eingeklappt, bis du ihn öffnest. Schalte dies ein, um jeden Bericht vollständig zu zeigen; Weniger anzeigen klappt einen trotzdem ein."</string>
     <string name="l_07573e5791ec" formatted="false">"Eine Datei im Skriptordner von Hermes. Ihre Ausgabe wird dem Prompt hinzugefügt oder als Nachricht gesendet, wenn kein Agent läuft."</string>
     <string name="l_075dd030d831" formatted="false">"Die Leitung"</string>
     <string name="l_079bfa9b9ea9" formatted="false">"%s sagt, es hat das nicht mehr"</string>
@@ -99,8 +99,8 @@
     <string name="l_08a139a9bf51" formatted="false">"Ohne Nachfrage ausführen"</string>
     <string name="l_08cdfcd5e675" formatted="false">"Ruft dich an"</string>
     <string name="l_08de98d81472" formatted="false">"Mikrofon pausiert"</string>
-    <string name="l_08e86860d654" formatted="false">"Conduit-Vorschläge"</string>
-    <string name="l_08ec71b3c46c" formatted="false">"Conduit konnte den Anruf nicht starten. Versuch es noch einmal."</string>
+    <string name="l_08e86860d654" formatted="false">"CollaborativeIA-Vorschläge"</string>
+    <string name="l_08ec71b3c46c" formatted="false">"CollaborativeIA konnte den Anruf nicht starten. Versuch es noch einmal."</string>
     <string name="l_090ec5f560fc" formatted="false">"Aufgaben"</string>
     <string name="l_0911cce79bf0" formatted="false">"Als erledigt markieren"</string>
     <string name="l_091bd72f5876" formatted="false">"Fristen"</string>
@@ -109,7 +109,7 @@
     <string name="l_094f6a59348a" formatted="false">"E-Mail oder Benutzername"</string>
     <string name="l_096417816eb0" formatted="false">"Hermes oder der Proxy davor hat das abgelehnt. Prüfe das Token und den Authorization-Header unter „Zusätzliche Header“."</string>
     <string name="l_0998613233b9" formatted="false">"Hermes ist auf dieser Anmeldeseite und hat keine Anmeldung dafür. Sie wird verschlüsselt dort gespeichert, wo Hermes läuft, und in die Seite eingetragen; das Modell sieht das Passwort nie."</string>
-    <string name="l_09b781f2fe03" formatted="false">"Wer findet, was deine Bots haben"</string>
+    <string name="l_09b781f2fe03" formatted="false">"Wer findet, was deine Agents haben"</string>
     <string name="l_09c1caa32452" formatted="false">"Trotzdem verwenden"</string>
     <string name="l_09ca55ca52d2" formatted="false">"Teilen"</string>
     <string name="l_09e871c98fef" formatted="false">"Bilder"</string>
@@ -130,10 +130,10 @@
     <string name="l_0aa1dddfe22c" formatted="false">"Ausgabe des letzten Laufs verwenden"</string>
     <string name="l_0aa701170603" formatted="false">"Deine vorhandene HTTPS-Domain verwenden"</string>
     <string name="l_0b09326eddde" formatted="false">"Ein Anruf läuft, daher ist der Screenshot in diesem Profil und nicht in dem, das der Kurzbefehl wollte."</string>
-    <string name="l_0b1580469d34" formatted="false">"Conduit hatte keine Zeit mehr, das zu senden. Es wurde nichts gesendet; versuch es noch einmal."</string>
+    <string name="l_0b1580469d34" formatted="false">"CollaborativeIA hatte keine Zeit mehr, das zu senden. Es wurde nichts gesendet; versuch es noch einmal."</string>
     <string name="l_0b1d6c0b1a56" formatted="false">"Wird vorbereitet …"</string>
     <string name="l_0b58a99403fd" formatted="false">"Benachrichtigungen aus"</string>
-    <string name="l_0b5c2e93ebcf" formatted="false">"Workstreams fragen nach Freigaben wie die Chats dieses Bots in Hermes."</string>
+    <string name="l_0b5c2e93ebcf" formatted="false">"Workstreams fragen nach Freigaben wie die Chats dieses Agents in Hermes."</string>
     <string name="l_0bb18642b70b" formatted="false">"Nutzung"</string>
     <string name="l_0bb209424bf5" formatted="false">"Hermes hat eine Kalenderänderung"</string>
     <string name="l_0bb5b961acbf" formatted="false">"Schlafenszeit und Zeit im Bett, Schlafphasen"</string>
@@ -144,7 +144,7 @@
     <string name="l_0c22eab2908b" formatted="false">"%s Min."</string>
     <string name="l_0c2a93009914" formatted="false">"Profile"</string>
     <string name="l_0c2b8a08d205" formatted="false">"Füge auf deinem Hermes-Server einen Gemini-API-Schlüssel hinzu."</string>
-    <string name="l_0c474fd24fbf" formatted="false">"Braucht dich auf dem Bildschirm des Bots"</string>
+    <string name="l_0c474fd24fbf" formatted="false">"Braucht dich auf dem Bildschirm des Agents"</string>
     <string name="l_0c6b2dc04008" formatted="false">"Anmeldung im Browser erforderlich"</string>
     <string name="l_0cb9572fce90" formatted="false">"Für sie zurückgeben"</string>
     <string name="l_0cbcc93e03ab" formatted="false">"Zahlungskarte"</string>
@@ -154,7 +154,7 @@
     <string name="l_0d54b8391cd9" formatted="false">"Zeitlimit für Komprimierung"</string>
     <string name="l_0d5970601d13" formatted="false">"%s installieren"</string>
     <string name="l_0d9d0df1102b" formatted="false">"Braucht dich"</string>
-    <string name="l_0db80c25cc40" formatted="false">"Conduit hat den Server erreicht, aber sein TLS-Zertifikat ist nicht für diese Adresse ausgestellt. Verbinde dich mit einem Namen oder einer IP-Adresse aus dem Zertifikat oder nimm diese Adresse ins Zertifikat auf."</string>
+    <string name="l_0db80c25cc40" formatted="false">"CollaborativeIA hat den Server erreicht, aber sein TLS-Zertifikat ist nicht für diese Adresse ausgestellt. Verbinde dich mit einem Namen oder einer IP-Adresse aus dem Zertifikat oder nimm diese Adresse ins Zertifikat auf."</string>
     <string name="l_0dc3807292e2" formatted="false">"Alle Live-Seiten"</string>
     <string name="l_0dd1383a0b6d" formatted="false">"Dadurch wird %s aus Hermes entfernt. Ordner, Dateien und Unterhaltungen bleiben erhalten."</string>
     <string name="l_0ddc476fd94b" formatted="false">"Die Anrufeinstellungen von Hermes konnten nicht gelesen werden."</string>
@@ -172,17 +172,17 @@
     <string name="l_0f0973483d91" formatted="false">"Stumm"</string>
     <string name="l_0f12d53a010b" formatted="false">"Skills, Tools oder MCP-Server konnten nicht geladen werden."</string>
     <string name="l_0f14985f9579" formatted="false">"%s könnte %s betreffen"</string>
-    <string name="l_0f2716302863" formatted="false">"Live-Seiten brauchen ein neueres Conduit-Plugin auf deinem Hermes-Host."</string>
+    <string name="l_0f2716302863" formatted="false">"Live-Seiten brauchen ein neueres CollaborativeIA-Plugin auf deinem Hermes-Host."</string>
     <string name="l_0f2bd6372af1" formatted="false">"Seit %1$s · %2$s"</string>
-    <string name="l_0f3799e4f23d" formatted="false">"Pausiert: Melde dich erneut bei diesem Dashboard an. Das Teilen holt alles nach, wenn du Conduit öffnest."</string>
+    <string name="l_0f3799e4f23d" formatted="false">"Pausiert: Melde dich erneut bei diesem Dashboard an. Das Teilen holt alles nach, wenn du CollaborativeIA öffnest."</string>
     <string name="l_0f509c8bc4f6" formatted="false">"Hermes braucht dein OK, um weiterzumachen: %s. Sag Ja, um es einmal zu erlauben, oder Nein."</string>
     <string name="l_0f53911eaa4e" formatted="false">"Wusste ich schon"</string>
     <string name="l_0f6afd173e88" formatted="false">"Ergänzt die Details einer neuen Kanban-Aufgabe."</string>
     <string name="l_0f7169e8aa96" formatted="false">"Hermes konnte die Anmeldeseite nicht öffnen. Versuch es noch einmal."</string>
     <string name="l_0f729c8a388f" formatted="false">"Fokus und iPhone-Status"</string>
     <string name="l_0f90fc62a582" formatted="false">"In Chats anzeigen"</string>
-    <string name="l_10038ecb1efc" formatted="false">"Alles außer Karten, Landkarten, Mitteilungen, Erinnerungen und seinen Fragen an dich läuft im Hintergrund, damit der Bot-Chat immer frei zum Reden bleibt."</string>
-    <string name="l_101f5a419317" formatted="false">"Der Monitor läuft zuerst, und der Bot läuft nur, wenn sich seine Ausgabe ändert."</string>
+    <string name="l_10038ecb1efc" formatted="false">"Alles außer Karten, Landkarten, Mitteilungen, Erinnerungen und seinen Fragen an dich läuft im Hintergrund, damit der Agent-Chat immer frei zum Reden bleibt."</string>
+    <string name="l_101f5a419317" formatted="false">"Der Monitor läuft zuerst, und der Agent läuft nur, wenn sich seine Ausgabe ändert."</string>
     <string name="l_1020f7cd1339" formatted="false">"Neues Foto ausgewählt"</string>
     <string name="l_1025c4fa2e0e" formatted="false">"Optional, für einen Server mit Anmeldung"</string>
     <string name="l_105272f6633d" formatted="false">"Hauptprofil"</string>
@@ -197,7 +197,7 @@
     <string name="l_10e0ab4c7b68" formatted="false">"· braucht Freigabe"</string>
     <string name="l_10e144b35710" formatted="false">"Schleife stoppen"</string>
     <string name="l_10eeedd1ae22" formatted="false">"Das kam in meinem Chat „%1$s“ auf (Sitzung %2$s). Schau dort nach, wenn du mehr davon brauchst, was gesagt wurde."</string>
-    <string name="l_10f19ca8e968" formatted="false">"Conduit konnte diesen Chat auf Hermes nicht bestätigen, daher wurde nichts gesendet. Versuche es erneut."</string>
+    <string name="l_10f19ca8e968" formatted="false">"CollaborativeIA konnte diesen Chat auf Hermes nicht bestätigen, daher wurde nichts gesendet. Versuche es erneut."</string>
     <string name="l_1105f64ce0f5" formatted="false">"Andere Dashboards"</string>
     <string name="l_114f63780c16" formatted="false">"Geparkt (läuft nicht)"</string>
     <string name="l_1153a58d5762" formatted="false">"Die Chats hier sind unter Filter &gt; Quellen &gt; In Chats anzeigen ausgeblendet. Setze dort wieder ein Häkchen, um sie anzuzeigen."</string>
@@ -224,14 +224,14 @@
     <string name="l_1360785dad8f" formatted="false">"Der Lesestatus konnte nicht aktualisiert werden."</string>
     <string name="l_1381dda8fa96" formatted="false">"Dringlich"</string>
     <string name="l_138e6f651929" formatted="false">"%s schreibt ihm nicht und stoppt es nicht. Du kannst es weiterhin."</string>
-    <string name="l_1397328f6c44" formatted="false">"Ausgewählte Bots …"</string>
+    <string name="l_1397328f6c44" formatted="false">"Ausgewählte Agents …"</string>
     <string name="l_13a2a0cff678" formatted="false">"Branch %s"</string>
     <string name="l_13b7bfcac438" formatted="false">"Arbeitet …"</string>
     <string name="l_13c070d9c1de" formatted="false">"Daytona-Image"</string>
     <string name="l_13d11abaa7f2" formatted="false">"Du kannst dich beim Hermes-Dashboard anmelden."</string>
     <string name="l_13eb268f942a" formatted="false">"Pulse vergisst die Fristen, die es aus deinem Kurzbefehle-Eingang behalten hat."</string>
     <string name="l_13ff188c9be1" formatted="false">"Hermes antwortet"</string>
-    <string name="l_1405ef01d206" formatted="false">"Was %s im Bot-Verzeichnis angegeben hat, dass es hat, pflegt oder besorgen kann, damit deine anderen Bots wissen, dass sie es fragen können. Nur Titel, kurze Beschreibungen und Orte, nie Inhalte."</string>
+    <string name="l_1405ef01d206" formatted="false">"Was %s im Agent-Verzeichnis angegeben hat, dass es hat, pflegt oder besorgen kann, damit deine anderen Agents wissen, dass sie es fragen können. Nur Titel, kurze Beschreibungen und Orte, nie Inhalte."</string>
     <string name="l_142c6b7d32ef" formatted="false">"Alle Kriterien entfernen?"</string>
     <string name="l_143184228984" formatted="false">"Hermes konnte die Regeln gerade nicht lesen, daher lassen sich diese Schalter nicht ändern."</string>
     <string name="l_1434a0bbe82f" formatted="false">"Konnte es nicht entfernen. Versuch es noch einmal."</string>
@@ -307,7 +307,7 @@
     <string name="l_19adc47be34b" formatted="false">"Ordner"</string>
     <string name="l_19b941598861" formatted="false">"Stündlich zur Minute %s"</string>
     <string name="l_19bd8b599a9d" formatted="false">"Der Code dieser Karte wurde angehalten, daher wird sie so angezeigt, wie sie kam."</string>
-    <string name="l_19c9afeb4907" formatted="false">"Nutzt du Conduit zu Hause im selben Netzwerk wie den Hermes-Rechner? Wähle „Ich bin im selben Netzwerk wie Hermes“."</string>
+    <string name="l_19c9afeb4907" formatted="false">"Nutzt du CollaborativeIA zu Hause im selben Netzwerk wie den Hermes-Rechner? Wähle „Ich bin im selben Netzwerk wie Hermes“."</string>
     <string name="l_19cce7d86ab3" formatted="false">"Diese App bringt keine Werkzeuge mit."</string>
     <string name="l_19d568426860" formatted="false">"%s: Keine Mitteilungen am Abend"</string>
     <string name="l_19da0059b988" formatted="false">"Standortdaten auf %s löschen"</string>
@@ -354,7 +354,7 @@
     <string name="l_1d9e9f4bfd77" formatted="false">"Wie seine Kategorie"</string>
     <string name="l_1dd6a17cb403" formatted="false">"So funktioniert’s"</string>
     <string name="l_1e52c6aa2b18" formatted="false">"Schleife fortsetzen"</string>
-    <string name="l_1e5c10ab599c" formatted="false">"Bitte mach die Web-App von Hermes für Conduit bereit. Wenn das Gateway von Hermes bereits seine Web-App bereitstellt (webapp.enabled in config.yaml), nutze diese. Wenn bereits ein eigenständiges `hermes dashboard` läuft, nutze weiter dieses. Andernfalls schalte die Web-App im Gateway ein, statt ein separates `hermes dashboard` zu starten. Stelle sicher, dass sie eine Authentifizierung erfordert, und sag mir, welchen Port sie verwendet, sobald sie bereit ist. Deaktiviere die Authentifizierung nicht."</string>
+    <string name="l_1e5c10ab599c" formatted="false">"Bitte mach die Web-App von Hermes für CollaborativeIA bereit. Wenn das Gateway von Hermes bereits seine Web-App bereitstellt (webapp.enabled in config.yaml), nutze diese. Wenn bereits ein eigenständiges `hermes dashboard` läuft, nutze weiter dieses. Andernfalls schalte die Web-App im Gateway ein, statt ein separates `hermes dashboard` zu starten. Stelle sicher, dass sie eine Authentifizierung erfordert, und sag mir, welchen Port sie verwendet, sobald sie bereit ist. Deaktiviere die Authentifizierung nicht."</string>
     <string name="l_1ebb58147e38" formatted="false">"Aufgabe abgeschlossen"</string>
     <string name="l_1edcc940f9a3" formatted="false">"%s gefragt"</string>
     <string name="l_1edd0e01f355_one" formatted="false">"%s weitere wartet"</string>
@@ -387,7 +387,7 @@
     <string name="l_20677f93a0b9" formatted="false">"Qwen Live-Anfrage fehlgeschlagen. Modell, Arbeitsbereich und Kontingent prüfen."</string>
     <string name="l_2067ad74d3e0" formatted="false">"Der Slug muss aus 1–64 Kleinbuchstaben oder Ziffern bestehen, mit Binde- oder Unterstrichen nach dem ersten Zeichen."</string>
     <string name="l_20716e9262a7" formatted="false">"In Verwendung"</string>
-    <string name="l_207330c5b99d" formatted="false">"Pausiert: Melde dich erneut bei diesem Dashboard an. Der Standort wird wieder gesendet, sobald du Conduit öffnest."</string>
+    <string name="l_207330c5b99d" formatted="false">"Pausiert: Melde dich erneut bei diesem Dashboard an. Der Standort wird wieder gesendet, sobald du CollaborativeIA öffnest."</string>
     <string name="l_207f8ed67257" formatted="false">"Wenn du einen Anruf ablehnst oder verpasst, erfährt Hermes es, sobald du das nächste Mal in diesem Chat schreibst."</string>
     <string name="l_20c0143ac2ee" formatted="false">"Grok Live ist auf diesem Hermes-Server nicht verfügbar."</string>
     <string name="l_20c7c5522fc2" formatted="false">"Bereit"</string>
@@ -397,7 +397,7 @@
     <string name="l_2181f599443f" formatted="false">"Schlägt fehl"</string>
     <string name="l_21850300fb85" formatted="false">"Automatisch annehmen"</string>
     <string name="l_218b76b78ede" formatted="false">"Skills &amp; Erweiterungen"</string>
-    <string name="l_21923cbe6568" formatted="false">"Hier ist nichts, was Conduit einem Chat hinzufügen kann."</string>
+    <string name="l_21923cbe6568" formatted="false">"Hier ist nichts, was CollaborativeIA einem Chat hinzufügen kann."</string>
     <string name="l_219f3bcc3900" formatted="false">"Nach %s verschieben"</string>
     <string name="l_2210cbe5913b" formatted="false">"Täglich um %s"</string>
     <string name="l_221ca63005ea" formatted="false">"Synchronisieren …"</string>
@@ -412,7 +412,7 @@
     <string name="l_22cbded621a1" formatted="false">"Dieses Ereignis ist älter als die 30 Tage, die Hermes behält, daher wurde es nicht protokolliert."</string>
     <string name="l_22e02947d7be" formatted="false">"Dashboard-Zugangsdaten"</string>
     <string name="l_2302763846d4" formatted="false">"iPhone bei Sprachunterhaltungen wach halten"</string>
-    <string name="l_230f2c76d893" formatted="false">"Wird angezeigt, bis der Bot ein Bild hat. Seine Farbe ist die Farbe des Bots in Conduit."</string>
+    <string name="l_230f2c76d893" formatted="false">"Wird angezeigt, bis der Agent ein Bild hat. Seine Farbe ist die Farbe des Agents in CollaborativeIA."</string>
     <string name="l_23337a30c041" formatted="false">"Verbinde dich mit deinem Hermes-Dashboard, um zu sehen, was protokolliert wurde."</string>
     <string name="l_233840374b17" formatted="false">"Der Tag hat sich geändert"</string>
     <string name="l_236a2cabd072" formatted="false">"Meine Dashboards"</string>
@@ -450,7 +450,7 @@
     <string name="l_2745debaa64a" formatted="false">"Gegend"</string>
     <string name="l_27550c4e6dac" formatted="false">"Ziel pausieren"</string>
     <string name="l_27a01d477203" formatted="false">"Bernstein"</string>
-    <string name="l_27b42150e42a" formatted="false">"Wähle die Sprache der Benutzeroberfläche von Conduit. Spracheinstellungen für Sprachausgabe, Transkription und Anbieter sind davon nicht betroffen."</string>
+    <string name="l_27b42150e42a" formatted="false">"Wähle die Sprache der Benutzeroberfläche von CollaborativeIA. Spracheinstellungen für Sprachausgabe, Transkription und Anbieter sind davon nicht betroffen."</string>
     <string name="l_27bed13a88c6" formatted="false">"Signal"</string>
     <string name="l_280576578484" formatted="false">"Wieder mit Hermes verbunden."</string>
     <string name="l_283aec408bab" formatted="false">"Starte ihn mit zwei Pipelines, damit er gleichzeitig zuhören und sprechen kann."</string>
@@ -474,7 +474,7 @@
     <string name="l_29a10ae9cad4" formatted="false">"Bei Hermes ist auf dem Server ein Problem aufgetreten. Prüfe die Hermes-Logs und versuche es dann erneut."</string>
     <string name="l_29c5ff60169d" formatted="false">"Ort hinzufügen"</string>
     <string name="l_29cd078c8acb" formatted="false">"Hermes arbeitet in diesem Chat noch an deinen früheren Anfragen. Frag erneut, sobald sie fertig sind."</string>
-    <string name="l_29fbf39c8c62" formatted="false">"Hermes Conduit verbindet sich mit einem Hermes-Dashboard, das du (oder dein Assistent) selbst betreibst. Das Dashboard muss laufen, bevor Conduit es erreichen kann."</string>
+    <string name="l_29fbf39c8c62" formatted="false">"Hermes CollaborativeIA verbindet sich mit einem Hermes-Dashboard, das du (oder dein Assistent) selbst betreibst. Das Dashboard muss laufen, bevor CollaborativeIA es erreichen kann."</string>
     <string name="l_2a20c7503389" formatted="false">"Unterhaltung"</string>
     <string name="l_2a343badeac3" formatted="false">"Fortlaufende Unterhaltung"</string>
     <string name="l_2a37335eebda" formatted="false">"Herz"</string>
@@ -499,13 +499,13 @@
     <string name="l_2b83a6d4a0b2" formatted="false">"Agent mit vorausgeführtem Skript"</string>
     <string name="l_2b884e0d61b4" formatted="false">"Ich bin im selben Netzwerk wie Hermes"</string>
     <string name="l_2b9006411831" formatted="false">"Frag Hermes nach dem Fingerabdruck des Zertifikats"</string>
-    <string name="l_2bac3dd7a263" formatted="false">"Antwortvorschläge und Entwurfsvorschläge in Conduit, wenn Predictive das schnelle Modell nutzt."</string>
+    <string name="l_2bac3dd7a263" formatted="false">"Antwortvorschläge und Entwurfsvorschläge in CollaborativeIA, wenn Predictive das schnelle Modell nutzt."</string>
     <string name="l_2bcd86ebcdb0" formatted="false">"Zeitlimit für Fragen"</string>
     <string name="l_2bce55299a07" formatted="false">"Wartet: Die Daten gehen nur an das Dashboard, für das das Teilen eingeschaltet wurde. Wechsle zurück zu diesem Dashboard, um zu synchronisieren."</string>
     <string name="l_2bd382248ebe" formatted="false">"%s erstellt, eine vollständige Kopie von %s, aber das Aussehen wurde nicht übernommen."</string>
     <string name="l_2bd9d932d7b4" formatted="false">"Füll aus, was du weißt, und lass den Rest leer."</string>
     <string name="l_2c3cafa4db3f" formatted="false">"Datei"</string>
-    <string name="l_2c3d680a580b" formatted="false">"Conduit"</string>
+    <string name="l_2c3d680a580b" formatted="false">"CollaborativeIA"</string>
     <string name="l_2c52af856ad5" formatted="false">"Sekunden, die gemeinsam gestartete Delegierte auf die erste Antwort warten, damit sie deren zwischengespeicherten Prompt teilen. 0 bedeutet aus."</string>
     <string name="l_2c68736c5d8e" formatted="false">"Eine andere Kanban-Änderung wird noch gespeichert."</string>
     <string name="l_2c924e308820" formatted="false">"Hinweis"</string>
@@ -537,7 +537,7 @@
     <string name="l_2eb56be3c2d9" formatted="false">"Quellen"</string>
     <string name="l_2eb67a6d3ffe" formatted="false">"Keine Mitteilungen morgens"</string>
     <string name="l_2eba6a03b89a" formatted="false">"Lösen"</string>
-    <string name="l_2edf5461af4b" formatted="false">"Hermes hat GPT-Live nicht über das ChatGPT-Abo gestartet, daher hat Conduit keine Verbindung hergestellt."</string>
+    <string name="l_2edf5461af4b" formatted="false">"Hermes hat GPT-Live nicht über das ChatGPT-Abo gestartet, daher hat CollaborativeIA keine Verbindung hergestellt."</string>
     <string name="l_2f077421dd1f" formatted="false">"Live-Seite"</string>
     <string name="l_2f282dabaa38" formatted="false">"Fakten, die jedes Mitglied im Kopf behalten soll"</string>
     <string name="l_2f2e89d6027c" formatted="false">"Aktualisiere Hermes, um Skills aus dem Hub zu durchsuchen und zu installieren."</string>
@@ -556,7 +556,7 @@
     <string name="l_301386bd1708_one" formatted="false">"%s Version"</string>
     <string name="l_301386bd1708_other" formatted="false">"%s Versionen"</string>
     <string name="l_302190228652" formatted="false">"Kleiner"</string>
-    <string name="l_3023052e77fe" formatted="false">"Bot-Verzeichnis"</string>
+    <string name="l_3023052e77fe" formatted="false">"Agent-Verzeichnis"</string>
     <string name="l_304a27041d47" formatted="false">"Ruhezeiten"</string>
     <string name="l_30744b88fd55" formatted="false">"das Web"</string>
     <string name="l_3082bbc66d17" formatted="false">"Pulse kann deinen Standort noch nicht lesen: Schalte unter Einstellungen &gt; Standort „Im Hintergrund teilen“ ein oder tippe auf „Freigabe fortsetzen“, falls die Freigabe pausiert ist."</string>
@@ -585,7 +585,7 @@
     <string name="l_3293ee238a0e" formatted="false">"Gib eine gültige Dashboard-URL ein."</string>
     <string name="l_329ebb03f51b" formatted="false">"%s hat deine Agenten entfernt"</string>
     <string name="l_32b8d54a489f" formatted="false">"Der Host hat keinen Schlüssel zurückgegeben."</string>
-    <string name="l_32c83a5cf104" formatted="false">"Verwende mindestens zwei Wörter, zum Beispiel „%s“. Füge eine zweite Schreibweise hinzu, wenn Conduit einen Namen falsch versteht."</string>
+    <string name="l_32c83a5cf104" formatted="false">"Verwende mindestens zwei Wörter, zum Beispiel „%s“. Füge eine zweite Schreibweise hinzu, wenn CollaborativeIA einen Namen falsch versteht."</string>
     <string name="l_32c996ba80ec" formatted="false">"Für 1 Stunde"</string>
     <string name="l_32d7fe4cc820" formatted="false">"Gruppenchat öffnen"</string>
     <string name="l_32e973b03be0" formatted="false">"Hermes fügt ein Ereignis hinzu"</string>
@@ -621,7 +621,7 @@
     <string name="l_3585cd0a0266" formatted="false">"Er startet, wenn du ihn hier startest, und stoppt, wenn ihn eine Weile niemand nutzt."</string>
     <string name="l_3587fb25480c" formatted="false">"Feed löschen …"</string>
     <string name="l_35c56cb4c1ee" formatted="false">"%s hat dich eingeladen, antworte bis %s"</string>
-    <string name="l_35d83eb13d42" formatted="false">"Melde dich bei Conduit auf deinem Windows-PC oder Mac an, ohne etwas einzutippen. Öffne dort Conduit, wähle „Mit deinem iPhone koppeln“ und scanne den angezeigten Code."</string>
+    <string name="l_35d83eb13d42" formatted="false">"Melde dich bei CollaborativeIA auf deinem Windows-PC oder Mac an, ohne etwas einzutippen. Öffne dort CollaborativeIA, wähle „Mit deinem iPhone koppeln“ und scanne den angezeigten Code."</string>
     <string name="l_35f49dcfbfb2" formatted="false">"Gesendet"</string>
     <string name="l_35fbb7ab67f7" formatted="false">"Anmeldung erforderlich"</string>
     <string name="l_3606d0275a9e" formatted="false">"Hermes möchte eine Erinnerung hinzufügen"</string>
@@ -655,7 +655,7 @@
     <string name="l_388ce4b3e87c" formatted="false">"Anmeldung wird abgeschlossen"</string>
     <string name="l_389554673091" formatted="false">"Kanban"</string>
     <string name="l_389d413d6697" formatted="false">"Nur diesem Host"</string>
-    <string name="l_38cbef4f71fa" formatted="false">"Mitteilungen nennen den Chat, das Projekt, den geplanten Job oder den Arbeitsstrang, aus dem sie kommen, und den Bot, ohne das, was Hermes gesagt hat."</string>
+    <string name="l_38cbef4f71fa" formatted="false">"Mitteilungen nennen den Chat, das Projekt, den geplanten Job oder den Arbeitsstrang, aus dem sie kommen, und den Agent, ohne das, was Hermes gesagt hat."</string>
     <string name="l_38ff9cf646f7" formatted="false">"Ordner nicht verfügbar"</string>
     <string name="l_393c1060d556" formatted="false">"Neue Kategorie …"</string>
     <string name="l_395ad9d64828" formatted="false">"Zertifikat dieses Servers prüfen"</string>
@@ -669,7 +669,7 @@
     <string name="l_3a7224fab757" formatted="false">"Tool-Karten öffnen"</string>
     <string name="l_3a80af72bd0a" formatted="false">"Diese Karte kann nicht alles zeigen. Genehmige es im Chat oder lehne es hier ab."</string>
     <string name="l_3ab0d73100de" formatted="false">"Wird aktualisiert …"</string>
-    <string name="l_3ab0feb707a1" formatted="false">"Dieselben Chats und Bots unter Windows, Mac oder Linux. Nach der Installation koppelst du ihn in wenigen Sekunden in den Einstellungen."</string>
+    <string name="l_3ab0feb707a1" formatted="false">"Dieselben Chats und Agents unter Windows, Mac oder Linux. Nach der Installation koppelst du ihn in wenigen Sekunden in den Einstellungen."</string>
     <string name="l_3ab70534d0b7" formatted="false">"Hermes spricht"</string>
     <string name="l_3ac2826f1733" formatted="false">"Webhook"</string>
     <string name="l_3ac4be0003a4" formatted="false">"Sichere Arbeit fortsetzen"</string>
@@ -680,7 +680,7 @@
     <string name="l_3b2eb5131055" formatted="false">"Jeden Tag"</string>
     <string name="l_3b3b27278273" formatted="false">"Beliebte Skills aus dem Hermes Index. Hermes prüft jeden Skill vor der Installation."</string>
     <string name="l_3b4b291f0122" formatted="false">"Arbeit koordinieren"</string>
-    <string name="l_3b4d34ecd061" formatted="false">"Dieser Chat ist auf einem anderen Hermes-Dashboard. Wechsle zuerst in Conduit dorthin und führe dies dann erneut aus."</string>
+    <string name="l_3b4d34ecd061" formatted="false">"Dieser Chat ist auf einem anderen Hermes-Dashboard. Wechsle zuerst in CollaborativeIA dorthin und führe dies dann erneut aus."</string>
     <string name="l_3b4dfc971393" formatted="false">"In Arbeit"</string>
     <string name="l_3bb6c0b4b0d7" formatted="false">"Die Spracheinstellungen konnten nicht geladen werden, um diese Änderung zu speichern."</string>
     <string name="l_3c12d8b2eee5" formatted="false">"Heartbeat pausieren"</string>
@@ -707,7 +707,7 @@
     <string name="l_3db64d73bf4e" formatted="false">"Hermes konnte das nicht transkribieren: %s"</string>
     <string name="l_3db85cf60035" formatted="false">"Hermes hat eine Frage an dich."</string>
     <string name="l_3dcbecf2519e" formatted="false">"Morgenbriefing"</string>
-    <string name="l_3de95d8028a4" formatted="false">"Conduit konnte den Eingang auf deinem Hermes-Host nicht erreichen. Versuche es gleich noch einmal."</string>
+    <string name="l_3de95d8028a4" formatted="false">"CollaborativeIA konnte den Eingang auf deinem Hermes-Host nicht erreichen. Versuche es gleich noch einmal."</string>
     <string name="l_3e0113493e87" formatted="false">"Zyklusprotokoll"</string>
     <string name="l_3e0d4b36fa8c" formatted="false">"Aus behält die Anmeldung, blendet aber die Werkzeuge der App aus."</string>
     <string name="l_3e22e58258a5" formatted="false">"Adressen im privaten Netzwerk in einem lokalen Browser öffnen, auch wenn ein Cloud-Browser eingerichtet ist."</string>
@@ -728,11 +728,11 @@
     <string name="l_3fdb400de05c" formatted="false">"Anmeldung im Browser erforderlich"</string>
     <string name="l_3fdfdede01f7" formatted="false">"Ordner dieses Chats"</string>
     <string name="l_3fea948b49f8" formatted="false">"Geplante Jobs"</string>
-    <string name="l_3fec8f491f88" formatted="false">"Hermes hat eine Kanban-Antwort gesendet, die Conduit nicht verstanden hat. Meist hilft es, Hermes und Conduit zu aktualisieren."</string>
+    <string name="l_3fec8f491f88" formatted="false">"Hermes hat eine Kanban-Antwort gesendet, die CollaborativeIA nicht verstanden hat. Meist hilft es, Hermes und CollaborativeIA zu aktualisieren."</string>
     <string name="l_4029703e9194" formatted="false">"Pausiert: %s"</string>
     <string name="l_402a93d1164b" formatted="false">"Squircle"</string>
     <string name="l_40343dab3a33" formatted="false">"Behalten"</string>
-    <string name="l_4046f3bc0ca5" formatted="false">"Conduit konnte keine sichere Verbindung zum Dashboard herstellen. Das TLS-Zertifikat des Servers ist möglicherweise falsch konfiguriert."</string>
+    <string name="l_4046f3bc0ca5" formatted="false">"CollaborativeIA konnte keine sichere Verbindung zum Dashboard herstellen. Das TLS-Zertifikat des Servers ist möglicherweise falsch konfiguriert."</string>
     <string name="l_408620e7bf04" formatted="false">"Hermes braucht deine Antwort, um weiterzumachen."</string>
     <string name="l_40ab5f0b0879" formatted="false">"Nichts hat geklingelt: Das Relay kennt die Geräte dieses Profils nicht mehr. Kopple dieses Profil unter Einstellungen &gt; Mitteilungen erneut."</string>
     <string name="l_40bef7570dd2" formatted="false">"Leer lassen"</string>
@@ -758,7 +758,7 @@
     <string name="l_43182644bba4" formatted="false">"Zu %s aufgefallen"</string>
     <string name="l_4321629840a1" formatted="false">"Als erledigt markiert"</string>
     <string name="l_434dddc1ba0e" formatted="false">"Gesunken von %s, besser"</string>
-    <string name="l_436b02bc9900" formatted="false">"Wähle, wie Conduit dein selbst gehostetes Hermes-Dashboard erreichen soll. Du kannst das später ändern."</string>
+    <string name="l_436b02bc9900" formatted="false">"Wähle, wie CollaborativeIA dein selbst gehostetes Hermes-Dashboard erreichen soll. Du kannst das später ändern."</string>
     <string name="l_437736fdb5bb" formatted="false">"Jobs"</string>
     <string name="l_438071b39990" formatted="false">"Hermes möchte eine Erinnerung ändern"</string>
     <string name="l_4399afd8bf1e" formatted="false">"Die Unterhaltung hat ihr Limit an Durchgängen erreicht."</string>
@@ -795,16 +795,16 @@
     <string name="l_45e36dd93e0f" formatted="false">"Hilfsbereit"</string>
     <string name="l_465f236cd387" formatted="false">"Du hast %s gesagt"</string>
     <string name="l_468011883f77" formatted="false">"Aus deinem Kalender entfernt"</string>
-    <string name="l_468231b16e82" formatted="false">"Conduit konnte dieses Bild nicht lesen. Versuche, es erneut zu kopieren."</string>
+    <string name="l_468231b16e82" formatted="false">"CollaborativeIA konnte dieses Bild nicht lesen. Versuche, es erneut zu kopieren."</string>
     <string name="l_4683c21fd204" formatted="false">"Ersetzen"</string>
-    <string name="l_4692078ca087" formatted="false">"Auf „Bots“ steht der Bot unter dieser Überschrift."</string>
-    <string name="l_469601856d28" formatted="false">"Conduit konnte Hermes nicht erreichen. Öffne Conduit und prüfe die Verbindung."</string>
+    <string name="l_4692078ca087" formatted="false">"Auf „Agents“ steht der Agent unter dieser Überschrift."</string>
+    <string name="l_469601856d28" formatted="false">"CollaborativeIA konnte Hermes nicht erreichen. Öffne CollaborativeIA und prüfe die Verbindung."</string>
     <string name="l_46a6668888b8" formatted="false">"Längere Zeilen werden auf so viele Zeichen gekürzt."</string>
     <string name="l_46abe2961fed" formatted="false">"Arbeit des Hintergrundagenten abgeschlossen"</string>
     <string name="l_46b885d1d712" formatted="false">"Smart"</string>
     <string name="l_46ca53705adb" formatted="false">"Workstreams führen Befehle ohne Freigabe aus. Befehle, die Hermes nie ausführt, bleiben gesperrt."</string>
     <string name="l_46cae64062c8" formatted="false">"Datenverarbeitung"</string>
-    <string name="l_46d04ed40756" formatted="false">"Ausgeblendete Bots: %s"</string>
+    <string name="l_46d04ed40756" formatted="false">"Ausgeblendete Agents: %s"</string>
     <string name="l_476489cf57c7" formatted="false">"Ausführungsverlauf"</string>
     <string name="l_4778a2e5249d" formatted="false">"Pirat"</string>
     <string name="l_4780c862458e" formatted="false">"Pulse speichert seine Berichte in einem eigenen Chat im Profil, in dem es läuft: %s. Er erscheint nicht bei deinen Chats."</string>
@@ -821,7 +821,7 @@
     <string name="l_48103ea908c9" formatted="false">"Nutzt einen Connector"</string>
     <string name="l_4813b678b8c8" formatted="false">"SSH-Backend: exportierte Variablen zwischen Befehlen behalten. Das Arbeitsverzeichnis bleibt immer erhalten."</string>
     <string name="l_48755adafe81" formatted="false">"Shakespeare"</string>
-    <string name="l_48cbea558455" formatted="false">"Hermes arbeitet noch daran. Die Antwort steht dann im Chat in Conduit."</string>
+    <string name="l_48cbea558455" formatted="false">"Hermes arbeitet noch daran. Die Antwort steht dann im Chat in CollaborativeIA."</string>
     <string name="l_48e324256331" formatted="false">"Arbeitet mit Bildern"</string>
     <string name="l_48e601a6ec20" formatted="false">"Anrufe pro Stunde: %s"</string>
     <string name="l_48f34421916b" formatted="false">"Zu Beginn jedes Schritts"</string>
@@ -831,11 +831,11 @@
     <string name="l_4908f008e96b_one" formatted="false">"%s Hintergrundprozess"</string>
     <string name="l_4908f008e96b_other" formatted="false">"%s Hintergrundprozesse"</string>
     <string name="l_490fd462becf" formatted="false">"Wähle eine"</string>
-    <string name="l_492c90509272" formatted="false">"Freigaben sind für diesen Bot in Hermes aus, daher kommt keine Freigabekarte. Seine Workstreams sollen vor einem Schritt, der sich nicht rückgängig machen lässt, auf dein eigenes Okay warten."</string>
+    <string name="l_492c90509272" formatted="false">"Freigaben sind für diesen Agent in Hermes aus, daher kommt keine Freigabekarte. Seine Workstreams sollen vor einem Schritt, der sich nicht rückgängig machen lässt, auf dein eigenes Okay warten."</string>
     <string name="l_4932342a1de4" formatted="false">"%s hat den Raum beendet"</string>
     <string name="l_4946792d2016" formatted="false">"Nicht mehr warten"</string>
     <string name="l_4965587ae567" formatted="false">"Kurzbefehle-Eingang"</string>
-    <string name="l_49a5ef12fd4e" formatted="false">"%s erledigt alles im Bot-Chat und lässt Arbeit nur im Hintergrund laufen, wenn du darum bittest oder sie eindeutig lange dauert. Während es arbeitet, ist der Chat beschäftigt."</string>
+    <string name="l_49a5ef12fd4e" formatted="false">"%s erledigt alles im Agent-Chat und lässt Arbeit nur im Hintergrund laufen, wenn du darum bittest oder sie eindeutig lange dauert. Während es arbeitet, ist der Chat beschäftigt."</string>
     <string name="l_49ea3bc96399" formatted="false">"Eingabe zeigen"</string>
     <string name="l_4a22732e7f45" formatted="false">"Nebenfrage"</string>
     <string name="l_4a83c683afdd" formatted="false">"Keine Mitteilungen abends"</string>
@@ -859,19 +859,19 @@
     <string name="l_4bed336194a9" formatted="false">"Ausgabe"</string>
     <string name="l_4bf18e376494" formatted="false">"ANTWORT WIRD GESENDET"</string>
     <string name="l_4bf2cc96cb54" formatted="false">"Dateien hochladen"</string>
-    <string name="l_4bf64225ada5" formatted="false">"Verbinde eine App einmal, und Hermes kann in jedem Chat für dich darin lesen und handeln. Du meldest dich auf der Seite der App an; Hermes und Nous Portal behalten die Anmeldung, nie Conduit."</string>
+    <string name="l_4bf64225ada5" formatted="false">"Verbinde eine App einmal, und Hermes kann in jedem Chat für dich darin lesen und handeln. Du meldest dich auf der Seite der App an; Hermes und Nous Portal behalten die Anmeldung, nie CollaborativeIA."</string>
     <string name="l_4c078126d382" formatted="false">"Keine passenden Plugins"</string>
     <string name="l_4c1accf2c5bd" formatted="false">"Pulse hat das angesprochen: %s\n\nErzähl mir mehr dazu."</string>
-    <string name="l_4c21f75bc670" formatted="false">"Der Bot konnte nicht erstellt werden: %s"</string>
+    <string name="l_4c21f75bc670" formatted="false">"Der Agent konnte nicht erstellt werden: %s"</string>
     <string name="l_4c4a2e80cc87" formatted="false">"Haftungsausschluss"</string>
     <string name="l_4c4c1f7e0f11" formatted="false">"Angemeldet über Nous Portal. Hermes behält die Anmeldungen; Änderungen gelten für neue Chats."</string>
     <string name="l_4c852b26d1b7" formatted="false">"Weniger anzeigen"</string>
     <string name="l_4ca0a75c2b7f" formatted="false">"Arbeitsbereich"</string>
     <string name="l_4ca78dd874d7" formatted="false">"Läuft am"</string>
-    <string name="l_4ca88ea465a9" formatted="false">"Bots"</string>
+    <string name="l_4ca88ea465a9" formatted="false">"Agents"</string>
     <string name="l_4ca981da138c" formatted="false">"Umgebungsvariablen durchreichen"</string>
     <string name="l_4cbcb8afed8a" formatted="false">"Mit %s chatten"</string>
-    <string name="l_4ccbf1846297" formatted="false">"Conduit für den Computer wurde schon mit diesem Hermes verwendet."</string>
+    <string name="l_4ccbf1846297" formatted="false">"CollaborativeIA für den Computer wurde schon mit diesem Hermes verwendet."</string>
     <string name="l_4ccd7517f50f" formatted="false">"Hermes konnte keinen Chat für das Bildschirmfoto starten. Es bleibt erhalten und wird angehängt, sobald Hermes bereit ist."</string>
     <string name="l_4cd5be38c664" formatted="false">"Anmeldung"</string>
     <string name="l_4cead28b31d2" formatted="false">"Hermes liest Ereignisse der letzten Woche und des gewählten Zeitraums, kann aber keine hinzufügen, ändern oder löschen. Gut für Kalender, die du mit anderen teilst."</string>
@@ -950,7 +950,7 @@
     <string name="l_52904ea45b35" formatted="false">"Keine – Anmeldung im Browser"</string>
     <string name="l_52c5a82d4687" formatted="false">"Von %1$s zu %2$s"</string>
     <string name="l_52f4420f5708" formatted="false">"Dieses Gerät ist im selben erreichbaren Netzwerk."</string>
-    <string name="l_53004e70d3ee" formatted="false">"Zeigt am Anfang der Zeile jeder Antwort, wie schnell sie geschrieben wurde, in Token pro Sekunde. Das Conduit-Plugin misst das anhand der Token-Zahlen deines Anbieters und der Zeit, die das Modell mit Schreiben verbracht hat. Antworten von vor Plugin 0.204.0 zeigen daher keinen Wert."</string>
+    <string name="l_53004e70d3ee" formatted="false">"Zeigt am Anfang der Zeile jeder Antwort, wie schnell sie geschrieben wurde, in Token pro Sekunde. Das CollaborativeIA-Plugin misst das anhand der Token-Zahlen deines Anbieters und der Zeit, die das Modell mit Schreiben verbracht hat. Antworten von vor Plugin 0.204.0 zeigen daher keinen Wert."</string>
     <string name="l_5301648dcf6b" formatted="false">"Bearbeiten"</string>
     <string name="l_53274d3a05de" formatted="false">"Dieses Projekt hat noch keine Unterhaltungen."</string>
     <string name="l_532c67fe1b5a" formatted="false">"Desktop"</string>
@@ -961,8 +961,8 @@
     <string name="l_538e35d4dfcb" formatted="false">"Tailscale bietet dir sicheren Zugriff von überall, einschließlich des empfohlenen Wegs über Tailscale Serve:"</string>
     <string name="l_5397e0583f14" formatted="false">"Ja"</string>
     <string name="l_539bf0a01b61" formatted="false">"Gib einen gültigen Host oder eine gültige IP-Adresse ein."</string>
-    <string name="l_53aad7526c6d" formatted="false">"Conduit konnte Hermes nicht erreichen, daher wurde dies nicht behalten. Öffne Conduit einmal und versuche es dann erneut."</string>
-    <string name="l_53c9544eb946" formatted="false">"Conduit konnte nicht aus der Mitteilung antworten. Tippe, um im Chat zu antworten."</string>
+    <string name="l_53aad7526c6d" formatted="false">"CollaborativeIA konnte Hermes nicht erreichen, daher wurde dies nicht behalten. Öffne CollaborativeIA einmal und versuche es dann erneut."</string>
+    <string name="l_53c9544eb946" formatted="false">"CollaborativeIA konnte nicht aus der Mitteilung antworten. Tippe, um im Chat zu antworten."</string>
     <string name="l_53cc6d1c0d9e" formatted="false">"Absender mit dem alten Token werden abgewiesen, sobald er nicht mehr gilt."</string>
     <string name="l_53e890d5f0ff" formatted="false">"Projekte"</string>
     <string name="l_54076359fdc7" formatted="false">"Pink"</string>
@@ -975,7 +975,7 @@
     <string name="l_54908ce9e498" formatted="false">"Dinge nachschlagen"</string>
     <string name="l_54a2cf5e634d" formatted="false">"Browser"</string>
     <string name="l_54ac8eb3adf4" formatted="false">"Tabs zurücksetzen"</string>
-    <string name="l_54b50c708cc3" formatted="false">"Conduit fragt einmal pro Anbieter. Du kannst es unter „Einstellungen“ &gt; „Sprachmodus“ zurücknehmen."</string>
+    <string name="l_54b50c708cc3" formatted="false">"CollaborativeIA fragt einmal pro Anbieter. Du kannst es unter „Einstellungen“ &gt; „Sprachmodus“ zurücknehmen."</string>
     <string name="l_54c45c033f5e" formatted="false">"Blockiert"</string>
     <string name="l_54ec03f5849c" formatted="false">"Keine passenden Einstellungen für „%s“"</string>
     <string name="l_54eebea3536f" formatted="false">"Live-Seiten durchsuchen"</string>
@@ -996,7 +996,7 @@
     <string name="l_567a04e87e02" formatted="false">"Protokolliert"</string>
     <string name="l_568c7279d9c3" formatted="false">"Konto hinzufügen"</string>
     <string name="l_568de7e1c3a4" formatted="false">"Unbenanntes Projekt"</string>
-    <string name="l_569e7263a58a" formatted="false">"Die Sandbox des Bots braucht das Desktop-Image"</string>
+    <string name="l_569e7263a58a" formatted="false">"Die Sandbox des Agents braucht das Desktop-Image"</string>
     <string name="l_56a2285c5b11" formatted="false">"Wird gespeichert …"</string>
     <string name="l_56b71e89fb10" formatted="false">"Videos"</string>
     <string name="l_56d09ffccda0" formatted="false">"Braucht dich · %s"</string>
@@ -1035,16 +1035,16 @@
     <string name="l_5a4988bf345b" formatted="false">"%s hat berichtet"</string>
     <string name="l_5a723b0fa07d" formatted="false">"Antwortgeschwindigkeit anzeigen"</string>
     <string name="l_5a7834eab78f" formatted="false">"%s entfernen"</string>
-    <string name="l_5aba73ef0c37" formatted="false">"Conduit speichert deine Chat-Listen, letzten Unterhaltungen und das, was jeder Bildschirm zuletzt gezeigt hat, auf diesem Gerät, damit sie beim Verbinden sofort da sind. Jedes Dashboard behält seine eigenen, bis du dich davon abmeldest oder es entfernst."</string>
+    <string name="l_5aba73ef0c37" formatted="false">"CollaborativeIA speichert deine Chat-Listen, letzten Unterhaltungen und das, was jeder Bildschirm zuletzt gezeigt hat, auf diesem Gerät, damit sie beim Verbinden sofort da sind. Jedes Dashboard behält seine eigenen, bis du dich davon abmeldest oder es entfernst."</string>
     <string name="l_5ad07a022c15" formatted="false">"Was in der halben Stunde davor auf der Übersicht von %s stand."</string>
     <string name="l_5ad0cd68ae2d" formatted="false">"GESENDET"</string>
     <string name="l_5aff0e6b6979" formatted="false">"Aus deinen Erinnerungen entfernt"</string>
     <string name="l_5b0821a484df" formatted="false">"Skill-Hub durchsuchen"</string>
-    <string name="l_5b3c65b3e539" formatted="false">"Aus dem Bot-Chat gesendet"</string>
+    <string name="l_5b3c65b3e539" formatted="false">"Aus dem Agent-Chat gesendet"</string>
     <string name="l_5b524389015a" formatted="false">"%s klingelt. Anrufe dieses Profils gehen an dieses Gerät."</string>
     <string name="l_5b75f8a6b2c5" formatted="false">"Zeitlimit pro Anruf"</string>
     <string name="l_5b9999758913" formatted="false">"Übernehmen"</string>
-    <string name="l_5bb7829901d4" formatted="false">"Meine Bots"</string>
+    <string name="l_5bb7829901d4" formatted="false">"Meine Agents"</string>
     <string name="l_5bbd3488aab7" formatted="false">"Vorlesen der Antwort fortsetzen"</string>
     <string name="l_5bbe3ddff5d1" formatted="false">"Hinter den Kulissen"</string>
     <string name="l_5bcd602254f3" formatted="false">"Transkript"</string>
@@ -1064,18 +1064,18 @@
     <string name="l_5d7a94699a2a" formatted="false">"Dein Hermes-Server hat die Stimme %s statt %s verwendet."</string>
     <string name="l_5d7ee768bed5" formatted="false">"Dateien, die Hermes sendet oder schreibt, Seiten, die es zeichnet, Dateien, die du anhängst, und Links erscheinen hier."</string>
     <string name="l_5dafb1879add" formatted="false">"Das Ziel bleibt; nur seine zusätzlichen Kriterien fallen weg."</string>
-    <string name="l_5dc80069a64b" formatted="false">"Wenn aktiviert, hört Conduit nach jeder Antwort automatisch wieder zu und hört auch bei längerer Stille weiter, bis du das Mikrofon pausierst. Wenn deaktiviert, bleibt die Sitzung geöffnet und du startest das nächste Zuhören manuell. Dies ändert nichts an „Mikrofon pausieren“, „Unterbrechen“, „Schließen“ oder den Einstellungen für Aktivierungswörter."</string>
+    <string name="l_5dc80069a64b" formatted="false">"Wenn aktiviert, hört CollaborativeIA nach jeder Antwort automatisch wieder zu und hört auch bei längerer Stille weiter, bis du das Mikrofon pausierst. Wenn deaktiviert, bleibt die Sitzung geöffnet und du startest das nächste Zuhören manuell. Dies ändert nichts an „Mikrofon pausieren“, „Unterbrechen“, „Schließen“ oder den Einstellungen für Aktivierungswörter."</string>
     <string name="l_5dcbf4948caa" formatted="false">"Vollbild beenden"</string>
     <string name="l_5df275689fa6" formatted="false">"Diese Hermes-Version kann Projekte nicht umbenennen oder löschen."</string>
     <string name="l_5df638ca13b6" formatted="false">"Link an deinen Computer senden"</string>
     <string name="l_5e080b23571b" formatted="false">"%s braucht deine Antwort, um weiterzumachen."</string>
     <string name="l_5e29a6ad1ad5" formatted="false">"Hermes möchte diese Einstellungen ändern. Nichts ändert sich, bis du es übernimmst."</string>
-    <string name="l_5e5bbf1923ff" formatted="false">"Die Anmeldung wurde nicht abgeschlossen. Du kannst zu Conduit zurückkehren."</string>
+    <string name="l_5e5bbf1923ff" formatted="false">"Die Anmeldung wurde nicht abgeschlossen. Du kannst zu CollaborativeIA zurückkehren."</string>
     <string name="l_5e70ebefb3ad" formatted="false">"Hermes darf Wecker und Timer stellen"</string>
-    <string name="l_5eb007611152" formatted="false">"Der Bot konnte nicht dupliziert werden: %s"</string>
+    <string name="l_5eb007611152" formatted="false">"Der Agent konnte nicht dupliziert werden: %s"</string>
     <string name="l_5edc9ea7d3f7" formatted="false">"Jemand hat dich zu %s eingeladen"</string>
     <string name="l_5ef41300d2c8" formatted="false">"Du hast die Kontrolle"</string>
-    <string name="l_5ef52d0c75bb" formatted="false">"Conduit für den Computer"</string>
+    <string name="l_5ef52d0c75bb" formatted="false">"CollaborativeIA für den Computer"</string>
     <string name="l_5f0f97714f31" formatted="false">"Projekte sortieren"</string>
     <string name="l_5f2d0adb5e00" formatted="false">"%s beantwortet"</string>
     <string name="l_5f5f8758f5f2" formatted="false">"fehlgeschlagen"</string>
@@ -1085,7 +1085,7 @@
     <string name="l_5fcebbab81d5" formatted="false">"Erkannte Zugangsdaten nach Möglichkeit in Tool-Ausgaben ausblenden."</string>
     <string name="l_5fcebeefad3c" formatted="false">"Grundlagen"</string>
     <string name="l_5fd7559407c4" formatted="false">"Wer antwortet"</string>
-    <string name="l_5fddfc2cbc86" formatted="false">"Hermes hat GPT-Live nicht über den API-Schlüssel gestartet, daher hat Conduit keine Verbindung hergestellt. Aktualisiere das Hermes-Notifier-Plug-in."</string>
+    <string name="l_5fddfc2cbc86" formatted="false">"Hermes hat GPT-Live nicht über den API-Schlüssel gestartet, daher hat CollaborativeIA keine Verbindung hergestellt. Aktualisiere das Hermes-Notifier-Plug-in."</string>
     <string name="l_600584c2d5cc" formatted="false">"Seiten"</string>
     <string name="l_601dcc1c87c3" formatted="false">"Nur lesen"</string>
     <string name="l_603508d5bc4f" formatted="false">"Keine Textdatei"</string>
@@ -1098,10 +1098,10 @@
     <string name="l_60c152d92dff" formatted="false">"Bildschirmfoto"</string>
     <string name="l_60c6319ba596" formatted="false">"Namen und Chats durchsuchen"</string>
     <string name="l_610a8c46f488" formatted="false">"Erzeugt Audio"</string>
-    <string name="l_611a74dfa63a" formatted="false">"Bots werden geladen …"</string>
+    <string name="l_611a74dfa63a" formatted="false">"Agents werden geladen …"</string>
     <string name="l_612e12d29278" formatted="false">"Ergebnisse"</string>
     <string name="l_614171f9c3dd" formatted="false">"Was Hermes jedes Mal tun soll"</string>
-    <string name="l_614be2968a5b" formatted="false">"Der Bot konnte nicht gespeichert werden: %s"</string>
+    <string name="l_614be2968a5b" formatted="false">"Der Agent konnte nicht gespeichert werden: %s"</string>
     <string name="l_61852524b8f8" formatted="false">"Bild"</string>
     <string name="l_61b85e533cbe" formatted="false">"Wird bei Push-to-Talk nicht verwendet: Jeder Beitrag beginnt, wenn du die Taste gedrückt hältst."</string>
     <string name="l_61cc55aa0453" formatted="false">"Hinzufügen"</string>
@@ -1115,7 +1115,7 @@
     <string name="l_62214f9147b0" formatted="false">"Das Dashboard-Zertifikat ist abgelaufen oder noch nicht gültig. Prüfe die Zertifikatsdaten sowie Datum und Uhrzeit dieses Geräts."</string>
     <string name="l_62256a20aecf" formatted="false">"Maximale Anzahl von Unteragenten, die gleichzeitig arbeiten können."</string>
     <string name="l_624eff69f51a" formatted="false">"Auf dem Host installieren"</string>
-    <string name="l_628eea4682a0" formatted="false">"Bitte stelle sicher, dass das Hermes-Dashboard von anderen Geräten in meinem lokalen Netzwerk erreichbar ist, und sag mir dann die lokale IP-Adresse des Rechners und den Dashboard-Port, die ich mit Hermes Conduit verwenden soll. Lass die Dashboard-Authentifizierung aktiviert."</string>
+    <string name="l_628eea4682a0" formatted="false">"Bitte stelle sicher, dass das Hermes-Dashboard von anderen Geräten in meinem lokalen Netzwerk erreichbar ist, und sag mir dann die lokale IP-Adresse des Rechners und den Dashboard-Port, die ich mit Hermes CollaborativeIA verwenden soll. Lass die Dashboard-Authentifizierung aktiviert."</string>
     <string name="l_6290c66216c7" formatted="false">"Entspannt"</string>
     <string name="l_62cd1b05ab6c" formatted="false">"ChatGPT-Abo"</string>
     <string name="l_62ddaf7e7e90" formatted="false">"Sprachantworten"</string>
@@ -1127,8 +1127,8 @@
     <string name="l_635bf2cb801f" formatted="false">"Zurück zum Anruf"</string>
     <string name="l_636dcca964fb" formatted="false">"Was dahinterstand"</string>
     <string name="l_6395d82a9c63" formatted="false">"Codex-Komprimierung automatisch anheben"</string>
-    <string name="l_63aa17c2aa0a" formatted="false">"Der Bot erhält ein eigenes Hermes-Profil mit eigenem Chat, Gedächtnis und eigenen Skills."</string>
-    <string name="l_63ca140610a3" formatted="false">"Wie %s Aufgaben an Workstreams gibt und sie im Bot-Chat im Blick behält."</string>
+    <string name="l_63aa17c2aa0a" formatted="false">"Der Agent erhält ein eigenes Hermes-Profil mit eigenem Chat, Gedächtnis und eigenen Skills."</string>
+    <string name="l_63ca140610a3" formatted="false">"Wie %s Aufgaben an Workstreams gibt und sie im Agent-Chat im Blick behält."</string>
     <string name="l_63e8ac4fce29" formatted="false">"Dieser Code wurde ersetzt oder ist abgelaufen. Erstelle am Computer einen neuen und scanne ihn erneut."</string>
     <string name="l_63f34dd21172" formatted="false">"Älter"</string>
     <string name="l_6403f2b7eb2a" formatted="false">"Neu"</string>
@@ -1186,10 +1186,10 @@
     <string name="l_6988b16a8fd2" formatted="false">"Neu verbinden"</string>
     <string name="l_6988ce5021b0" formatted="false">"Wird auf dem Host installiert…"</string>
     <string name="l_699f6800d4fa" formatted="false">"Zugangsdaten bearbeiten"</string>
-    <string name="l_69bbb6aa2742" formatted="false">"Conduit konnte das vom Kurzbefehl angeforderte Profil nicht öffnen, daher ist das Bildschirmfoto in diesem."</string>
+    <string name="l_69bbb6aa2742" formatted="false">"CollaborativeIA konnte das vom Kurzbefehl angeforderte Profil nicht öffnen, daher ist das Bildschirmfoto in diesem."</string>
     <string name="l_6a1cb9bc67a5" formatted="false">"Der Kurzbefehl wurde mit einem Fehler beendet: %s"</string>
     <string name="l_6a598ceaaabf" formatted="false">"Grenze %s"</string>
-    <string name="l_6a6fee240369" formatted="false">"Die Antwort des Hosts konnte nicht gelesen werden. Aktualisiere das Conduit-Plugin und versuche es erneut."</string>
+    <string name="l_6a6fee240369" formatted="false">"Die Antwort des Hosts konnte nicht gelesen werden. Aktualisiere das CollaborativeIA-Plugin und versuche es erneut."</string>
     <string name="l_6a72085653e4" formatted="false">"Alle"</string>
     <string name="l_6a76cd5e945e" formatted="false">"Jede Stunde"</string>
     <string name="l_6a978bb57a60" formatted="false">"Dein Job ist beendet."</string>
@@ -1244,7 +1244,7 @@
     <string name="l_6e8355b16f68" formatted="false">"deine Kontakte"</string>
     <string name="l_6ecb01fe1da8" formatted="false">"Beschreibe, was ein Skill tun soll. Hermes durchsucht %s."</string>
     <string name="l_6eef6648406c" formatted="false">"Keine"</string>
-    <string name="l_6f0c96ae5c68" formatted="false">"Die Persönlichkeit dieses Bots konnte nicht geladen werden."</string>
+    <string name="l_6f0c96ae5c68" formatted="false">"Die Persönlichkeit dieses Agents konnte nicht geladen werden."</string>
     <string name="l_6f2a543f2fa5" formatted="false">"Keine Skills installiert."</string>
     <string name="l_6f3562ec4dac" formatted="false">"Bewegter Hintergrund"</string>
     <string name="l_6f5024443635" formatted="false">"· hat geantwortet"</string>
@@ -1255,17 +1255,17 @@
     <string name="l_6f7882548358" formatted="false">"Hört nur zu"</string>
     <string name="l_6f8474abce6a" formatted="false">"Nur Daumen runter"</string>
     <string name="l_6fad7f3181b9" formatted="false">"Keine passenden Projekte"</string>
-    <string name="l_6fb8fd7d3003" formatted="false">"Conduit entsperren"</string>
+    <string name="l_6fb8fd7d3003" formatted="false">"CollaborativeIA entsperren"</string>
     <string name="l_6fcad72ef0e2" formatted="false">"Anrufeinstellungen werden geladen…"</string>
     <string name="l_6fe05e838ea9" formatted="false">"Hermes braucht deine Antwort im Chat, bevor es weitergeht."</string>
     <string name="l_700600f73710" formatted="false">"Hermes möchte einen Wecker löschen"</string>
     <string name="l_701c483f813c" formatted="false">"Raster"</string>
     <string name="l_7044c3104095" formatted="false">"Stumm aus"</string>
-    <string name="l_7046ff705b7b" formatted="false">"Nur der Bot, der es eingetragen hat, und du."</string>
-    <string name="l_707268248b24" formatted="false">"Conduit verwaltet diesen Header selbst, daher kann er hier nicht festgelegt werden."</string>
+    <string name="l_7046ff705b7b" formatted="false">"Nur der Agent, der es eingetragen hat, und du."</string>
+    <string name="l_707268248b24" formatted="false">"CollaborativeIA verwaltet diesen Header selbst, daher kann er hier nicht festgelegt werden."</string>
     <string name="l_708d37e62c27" formatted="false">"Wenn gefragt"</string>
     <string name="l_709a23220f2c" formatted="false">"Name"</string>
-    <string name="l_70a1dc490cac" formatted="false">"Hermes hat diese Anfrage nicht angenommen. Meist hilft es, Hermes und Conduit zu aktualisieren."</string>
+    <string name="l_70a1dc490cac" formatted="false">"Hermes hat diese Anfrage nicht angenommen. Meist hilft es, Hermes und CollaborativeIA zu aktualisieren."</string>
     <string name="l_70afe9eff3f2" formatted="false">"Schließen"</string>
     <string name="l_70c0f5ac7a14" formatted="false">"Unterbrochener Durchgang fortgesetzt"</string>
     <string name="l_70dc41d7bc7c" formatted="false">"Geld und Finanzen"</string>
@@ -1290,7 +1290,7 @@
     <string name="l_72f1537d06f1" formatted="false">"%s konnte nicht zum Hochladen vorbereitet werden."</string>
     <string name="l_72f74fbb0aa8" formatted="false">"Schleife · %s"</string>
     <string name="l_72f8349128f9" formatted="false">"Neue Workstreams starten mit diesem Modell. Nennen deine Worte an %s für eine Aufgabe ein anderes Modell, läuft dieser eine Workstream damit, und seine Karte zeigt es. Laufende Arbeit behält ihr eigenes."</string>
-    <string name="l_72f93a51a47e" formatted="false">"Die offenen Fenster des Bots werden geschlossen. Er startet wieder, wenn er das nächste Mal gebraucht wird."</string>
+    <string name="l_72f93a51a47e" formatted="false">"Die offenen Fenster des Agents werden geschlossen. Er startet wieder, wenn er das nächste Mal gebraucht wird."</string>
     <string name="l_73798216544f" formatted="false">"Zeilen umbrechen"</string>
     <string name="l_7397ac097b99" formatted="false">"Mit Weiter macht Hermes ohne das weiter, was noch nicht verbunden ist."</string>
     <string name="l_73989d9c5926" formatted="false">"Läuft"</string>
@@ -1311,7 +1311,7 @@
     <string name="l_751a3e9771aa" formatted="false">"Qwen Live ist auf diesem Hermes-Server nicht verfügbar."</string>
     <string name="l_753634ab5bce" formatted="false">"Kann es besorgen"</string>
     <string name="l_753a22b2eb61" formatted="false">"Mitteilungen"</string>
-    <string name="l_756b506608ff" formatted="false">"Geplante Aufgaben mit Ziel Posteingang erscheinen hier, damit der Bot-Chat übersichtlich bleibt."</string>
+    <string name="l_756b506608ff" formatted="false">"Geplante Aufgaben mit Ziel Posteingang erscheinen hier, damit der Agent-Chat übersichtlich bleibt."</string>
     <string name="l_757805f3aa3d" formatted="false">"Nicht wieder anzeigen"</string>
     <string name="l_7583804384af" formatted="false">"Wird mit %1$s auf %2$s geteilt"</string>
     <string name="l_75bf9111d427" formatted="false">"Macht mit"</string>
@@ -1361,21 +1361,21 @@
     <string name="l_79ba5e1b3f99" formatted="false">"Nachher"</string>
     <string name="l_79c29ea850cb_one" formatted="false">"%s weitere anzeigen"</string>
     <string name="l_79c29ea850cb_other" formatted="false">"%s weitere anzeigen"</string>
-    <string name="l_79d8089224d7" formatted="false">"Conduit für den Computer wurde mit diesem Hermes noch nicht verwendet."</string>
+    <string name="l_79d8089224d7" formatted="false">"CollaborativeIA für den Computer wurde mit diesem Hermes noch nicht verwendet."</string>
     <string name="l_79fa249860fb" formatted="false">"Dieses Modell verwenden?"</string>
     <string name="l_7a0dca10d7ed" formatted="false">"Authenticator-Schlüssel (optional)"</string>
     <string name="l_7a14c093169b" formatted="false">"Das dauerhafte Ziel dieser Sitzung verwalten"</string>
     <string name="l_7ad294253716" formatted="false">"Ersatzmodelle"</string>
     <string name="l_7ad3bf2f44b2" formatted="false">"Der klassische Sprachmodus spricht auch mit dieser Stimme."</string>
     <string name="l_7b2c7f146aba" formatted="false">"Freigeben"</string>
-    <string name="l_7b36e6ce7aab" formatted="false">"%s erledigt bis zu %s Schritte einer Aufgabe im Bot-Chat. Braucht eine Aufgabe mehr, läuft sie im Hintergrund weiter."</string>
+    <string name="l_7b36e6ce7aab" formatted="false">"%s erledigt bis zu %s Schritte einer Aufgabe im Agent-Chat. Braucht eine Aufgabe mehr, läuft sie im Hintergrund weiter."</string>
     <string name="l_7b38cd40bd0e" formatted="false">"„%s“ ist fertig."</string>
     <string name="l_7b6aa4f83c07" formatted="false">"Hermes entfernt die Seite, jede Version davon und was sie gespeichert hat."</string>
     <string name="l_7b6d8276984e" formatted="false">"Hermes hat das Entfernen nicht gestartet."</string>
     <string name="l_7b70d6b295c4" formatted="false">"Audios"</string>
     <string name="l_7b8d9acb8d90" formatted="false">"Fristen aus Kurzbefehlen ausschalten?"</string>
     <string name="l_7b92a40cd1c0" formatted="false">"Keine Zeilen geändert."</string>
-    <string name="l_7b93b86dd7a6" formatted="false">"Für das Profil %s. Bitte Hermes, sich bei einer Website anzumelden: Es fragt dich einmal direkt nach dem Login und meldet sich danach selbst an. Passwörter bleiben verschlüsselt auf dem Hermes-Computer und gehen direkt in die Seite: Das Modell sieht sie nie, und Conduit zeigt sie nie."</string>
+    <string name="l_7b93b86dd7a6" formatted="false">"Für das Profil %s. Bitte Hermes, sich bei einer Website anzumelden: Es fragt dich einmal direkt nach dem Login und meldet sich danach selbst an. Passwörter bleiben verschlüsselt auf dem Hermes-Computer und gehen direkt in die Seite: Das Modell sieht sie nie, und CollaborativeIA zeigt sie nie."</string>
     <string name="l_7bb4405cdfc9" formatted="false">"Installiert"</string>
     <string name="l_7bcbf9376a2d" formatted="false">"Für heute Morgen zurückgehalten: %s"</string>
     <string name="l_7bcc0159564e" formatted="false">"Diese Mitteilung gehört zu einem Dashboard, das dieses Gerät nicht kennt. Füge das Dashboard erneut hinzu, um fortzufahren."</string>
@@ -1432,9 +1432,9 @@
     <string name="l_80e5b63db804" formatted="false">"Gesundheitsdaten für Hermes"</string>
     <string name="l_80f2f2980f48" formatted="false">"Bestätigungscode"</string>
     <string name="l_80ff2ee99a22" formatted="false">"Grok Live hat die Verbindung abgelehnt: %s"</string>
-    <string name="l_8109e6b03ffd" formatted="false">"Wenn das an ist, wartet Hermes länger mit dem Anruf, bis zu 10 Minuten, während du mit ihm in Hermes Desktop, im Dashboard oder in einem Terminal sprichst oder den Chat in Conduit geöffnet hast, und eine fehlgeschlagene Anfrage sendet dort nur eine Mitteilung."</string>
+    <string name="l_8109e6b03ffd" formatted="false">"Wenn das an ist, wartet Hermes länger mit dem Anruf, bis zu 10 Minuten, während du mit ihm in Hermes Desktop, im Dashboard oder in einem Terminal sprichst oder den Chat in CollaborativeIA geöffnet hast, und eine fehlgeschlagene Anfrage sendet dort nur eine Mitteilung."</string>
     <string name="l_8137f9f0343b" formatted="false">"Schreibt die Beschreibung eines Profils."</string>
-    <string name="l_8159857db65a" formatted="false">"Aktualisiere das Conduit-Plugin auf deinem Hermes-Host, um Ereignisse zu protokollieren. Dieses wurde nicht behalten."</string>
+    <string name="l_8159857db65a" formatted="false">"Aktualisiere das CollaborativeIA-Plugin auf deinem Hermes-Host, um Ereignisse zu protokollieren. Dieses wurde nicht behalten."</string>
     <string name="l_815c113487a7" formatted="false">"Hermes installiert diesen Skill nicht"</string>
     <string name="l_816c52fd2bdd" formatted="false">"Nein"</string>
     <string name="l_817165feea39" formatted="false">"Deine Spracheingabe wird an Hermes gesendet."</string>
@@ -1460,21 +1460,21 @@
     <string name="l_83024eb858bf" formatted="false">"Bemerkt"</string>
     <string name="l_8324f3399655" formatted="false">"Du sagtest: falscher Zeitpunkt"</string>
     <string name="l_8345d3848c9e" formatted="false">"Hermes hat nicht mehr darauf gewartet. Tippe, um den Chat zu öffnen."</string>
-    <string name="l_834b52625b1e" formatted="false">"Dieser Weg ist nur für HTTPS-Infrastruktur, die du bereits betreibst – Conduit führt dich nicht durch deren Einrichtung."</string>
+    <string name="l_834b52625b1e" formatted="false">"Dieser Weg ist nur für HTTPS-Infrastruktur, die du bereits betreibst – CollaborativeIA führt dich nicht durch deren Einrichtung."</string>
     <string name="l_834e52878428" formatted="false">"Was er selbst macht"</string>
-    <string name="l_838decec9174" formatted="false">"Deine Bots tragen ein, was sie haben, pflegen oder besorgen können, damit die anderen wissen, wen sie fragen. Das Verzeichnis enthält Titel, kurze Beschreibungen und Orte, nie Inhalte, und ein gefundener Eintrag gibt einem Bot nichts: Er muss trotzdem den Bot fragen, der es hat. Ein Bot kann einen seiner Einträge privater machen; öffnen kannst nur du, hier oder im Bestand eines Bots."</string>
+    <string name="l_838decec9174" formatted="false">"Deine Agents tragen ein, was sie haben, pflegen oder besorgen können, damit die anderen wissen, wen sie fragen. Das Verzeichnis enthält Titel, kurze Beschreibungen und Orte, nie Inhalte, und ein gefundener Eintrag gibt einem Agent nichts: Er muss trotzdem den Agent fragen, der es hat. Ein Agent kann einen seiner Einträge privater machen; öffnen kannst nur du, hier oder im Bestand eines Agents."</string>
     <string name="l_83a829e03200" formatted="false">"Selbstsicher"</string>
-    <string name="l_83e86e926459" formatted="false">"Hermes führt /%s für Conduit-Chats nicht aus."</string>
+    <string name="l_83e86e926459" formatted="false">"Hermes führt /%s für CollaborativeIA-Chats nicht aus."</string>
     <string name="l_843e315bb42f" formatted="false">"Einordnen"</string>
     <string name="l_84658f6793c5" formatted="false">"Gestiegen von %s"</string>
     <string name="l_846b7091c9a3" formatted="false">"Zurück später heute"</string>
     <string name="l_847427f517e1" formatted="false">"Dein Job ist fehlgeschlagen."</string>
-    <string name="l_847e1da190f4" formatted="false">"Hermes braucht deine Antwort. Öffne den Chat in Conduit."</string>
+    <string name="l_847e1da190f4" formatted="false">"Hermes braucht deine Antwort. Öffne den Chat in CollaborativeIA."</string>
     <string name="l_84add5b29527" formatted="false">"E-Mail"</string>
     <string name="l_84c29015de33" formatted="false">"Benutzername"</string>
     <string name="l_84c5e4d90b39" formatted="false">"Wird komprimiert …"</string>
     <string name="l_84ed58754c87" formatted="false">"Größer"</string>
-    <string name="l_84f43b7cd795" formatted="false">"Verbinde dich mit Hermes, um Bots zu verwalten."</string>
+    <string name="l_84f43b7cd795" formatted="false">"Verbinde dich mit Hermes, um Agents zu verwalten."</string>
     <string name="l_84f8f73721f7" formatted="false">"Mitteilungen sagen nur, was passiert ist, etwa „Antwort bereit“."</string>
     <string name="l_84fc9f53e5a2" formatted="false">"Port (optional)"</string>
     <string name="l_850dcde2acf3" formatted="false">"Private URLs im Browser"</string>
@@ -1499,13 +1499,13 @@
     <string name="l_8665aed3624f" formatted="false">"Offen"</string>
     <string name="l_866be12cd814" formatted="false">"Hermes konnte das gerade nicht annehmen."</string>
     <string name="l_868c46689c39" formatted="false">"Dein Computer sollte dieselben vier Wörter zeigen. Wenn ja, wähle dort die Dashboards und klicke auf „Stimmen überein, senden“."</string>
-    <string name="l_869044846d3e" formatted="false">"Das Teilen ist aus. Der Host war nicht erreichbar, daher löscht Conduit die Daten dort, sobald es sich das nächste Mal verbindet."</string>
+    <string name="l_869044846d3e" formatted="false">"Das Teilen ist aus. Der Host war nicht erreichbar, daher löscht CollaborativeIA die Daten dort, sobald es sich das nächste Mal verbindet."</string>
     <string name="l_8696e4a6a355" formatted="false">"GIF oder Video auswählen"</string>
     <string name="l_87044d520094" formatted="false">"Datei vorhanden %s"</string>
-    <string name="l_87291b2404ae" formatted="false">"Dieselben Chats, Bots und Anrufe auf deinem Windows-PC, Mac oder Linux-Computer, mit einem Arbeitsbereich zum Programmieren."</string>
+    <string name="l_87291b2404ae" formatted="false">"Dieselben Chats, Agents und Anrufe auf deinem Windows-PC, Mac oder Linux-Computer, mit einem Arbeitsbereich zum Programmieren."</string>
     <string name="l_87417380dc65" formatted="false">"Installierte Skills neu einlesen"</string>
     <string name="l_874dafee9c7a" formatted="false">"Es gibt nichts zu protokollieren. Gib „In Hermes protokollieren“ ein paar Details."</string>
-    <string name="l_8791fc4ffbc4" formatted="false">"Freigaben sind für diesen Bot in Hermes aus, daher laufen seine Chats und Workstreams ohne Nachfrage."</string>
+    <string name="l_8791fc4ffbc4" formatted="false">"Freigaben sind für diesen Agent in Hermes aus, daher laufen seine Chats und Workstreams ohne Nachfrage."</string>
     <string name="l_879451e08d71" formatted="false">"Sieht sich einen Chat alle paar Züge noch einmal an und entscheidet, was ins Gedächtnis kommt und welche Skills verbessert werden. Das Nachdenken gilt nur mit einem eigenen Modell, das ohne den Prompt-Cache des Chats beginnt."</string>
     <string name="l_879e32326c52" formatted="false">"Jahr"</string>
     <string name="l_87c3324dc481" formatted="false">"Knapp"</string>
@@ -1522,12 +1522,12 @@
     <string name="l_88bc3fe3dadd" formatted="false">"Berichte"</string>
     <string name="l_88cc0c1fb754" formatted="false">"Gib die Adresse der Website ein, etwa github.com."</string>
     <string name="l_88d0369ee827" formatted="false">"Rechnet über den OpenAI-API-Schlüssel deines Hermes-Servers pro Gesprächsminute ab, getrennt von jedem ChatGPT-Abo. Der Anrufbildschirm zeigt, worüber ein Anruf läuft."</string>
-    <string name="l_88d8294ba01a" formatted="false">"Alle deine Bots auf diesem Hermes."</string>
+    <string name="l_88d8294ba01a" formatted="false">"Alle deine Agents auf diesem Hermes."</string>
     <string name="l_891ebccd5baa" formatted="false">"Sperren"</string>
     <string name="l_892f4660c17d" formatted="false">"Rechnet über das ChatGPT-Abo ab, mit dem dein Hermes-Server angemeldet ist. Ein Anruf wechselt nie von selbst zum API-Schlüssel."</string>
     <string name="l_893321ce2c6f" formatted="false">"Aktuelles Image behalten"</string>
     <string name="l_897ac855f273" formatted="false">"Der Slug ist nach dem Erstellen unveränderlich."</string>
-    <string name="l_898770871c9b" formatted="false">"Auf diesem Server antwortet Hermes, dort ist also nichts einzurichten. Das Conduit-Plugin führt jede Runde aus und lässt den Server die Antwort vorlesen."</string>
+    <string name="l_898770871c9b" formatted="false">"Auf diesem Server antwortet Hermes, dort ist also nichts einzurichten. Das CollaborativeIA-Plugin führt jede Runde aus und lässt den Server die Antwort vorlesen."</string>
     <string name="l_89b86ab0e66f" formatted="false">"Sprache"</string>
     <string name="l_89c4d5ec5e72" formatted="false">"Hermes liest Ereignisse der letzten Woche und des von dir gewählten Zeitraums und kann anfragen, Ereignisse hinzuzufügen oder zu ändern."</string>
     <string name="l_89c8a2851d17" formatted="false">"Gedächtnis"</string>
@@ -1541,21 +1541,21 @@
     <string name="l_8ad26ecef693" formatted="false">"Seite nicht mehr auf dem Host"</string>
     <string name="l_8ad2b7db7a08" formatted="false">"Gerade nutzt ihn niemand. Zuletzt genutzt von %s, %s."</string>
     <string name="l_8b02f3de3906" formatted="false">"Nicht verbunden"</string>
-    <string name="l_8b2fcbe2fd94" formatted="false">"%s beantwortet und erledigt Schnelles im Bot-Chat. Alles, was länger dauert, läuft im Hintergrund, und du erfährst dort, wenn es fertig ist."</string>
+    <string name="l_8b2fcbe2fd94" formatted="false">"%s beantwortet und erledigt Schnelles im Agent-Chat. Alles, was länger dauert, läuft im Hintergrund, und du erfährst dort, wenn es fertig ist."</string>
     <string name="l_8b748ee8da3a" formatted="false">"Ein Empfänger auf dem Hermes-Host nimmt die Berichte aller Feeds an. Nur der Besitzer des Hosts kann ihn ändern."</string>
     <string name="l_8b7bff3cc959" formatted="false">"Dein Kalender, deine Erinnerungen oder ein geplanter Job decken es ab"</string>
     <string name="l_8b9ac89dc0a1" formatted="false">"Wert einblenden"</string>
     <string name="l_8bac9125019b" formatted="false">"Dem Netzwerk"</string>
-    <string name="l_8be16584ee76" formatted="false">"Conduit-Arbeitsbeobachtung"</string>
+    <string name="l_8be16584ee76" formatted="false">"CollaborativeIA-Arbeitsbeobachtung"</string>
     <string name="l_8be3c943b160" formatted="false">"Passwort"</string>
-    <string name="l_8be5cc2c5ba0" formatted="false">"Diese Bots können es im Verzeichnis finden. Das gibt ihnen nicht den Inhalt: Sie müssen trotzdem fragen."</string>
+    <string name="l_8be5cc2c5ba0" formatted="false">"Diese Agents können es im Verzeichnis finden. Das gibt ihnen nicht den Inhalt: Sie müssen trotzdem fragen."</string>
     <string name="l_8bfcdf73c54d" formatted="false">"Wie das Dashboard"</string>
     <string name="l_8c1064193d8b" formatted="false">"Foto entfernen"</string>
     <string name="l_8c1c8f63a2d5" formatted="false">"Der Home-Ordner deines Hermes-Hosts enthält keine Ordner. Gib stattdessen den Pfad eines Ordners ein."</string>
     <string name="l_8c479a97f06a" formatted="false">"Nicht abgelehnt"</string>
     <string name="l_8c484472950f" formatted="false">"Singularity-Image"</string>
     <string name="l_8c4cd1ca2a7f" formatted="false">"Nicht markiert"</string>
-    <string name="l_8c785c854a15" formatted="false">"Conduit konnte Hermes nicht erreichen, daher wurde dies auf dem Telefon behalten. Es wird mit dem nächsten Ereignis gesendet, oder öffne Conduit."</string>
+    <string name="l_8c785c854a15" formatted="false">"CollaborativeIA konnte Hermes nicht erreichen, daher wurde dies auf dem Telefon behalten. Es wird mit dem nächsten Ereignis gesendet, oder öffne CollaborativeIA."</string>
     <string name="l_8cd9373697bb" formatted="false">"Symptome"</string>
     <string name="l_8cf63898826c" formatted="false">"Deine Anmeldung für %s speichern?"</string>
     <string name="l_8d029cd15e79" formatted="false">"Pulse hat das angesprochen: %s\n\nSchauen wir uns das an."</string>
@@ -1594,7 +1594,7 @@
     <string name="l_8f937028824a" formatted="false">"Grok Live ist auf diesem Hermes-Server nicht verfügbar: %s"</string>
     <string name="l_8f9e2614e124" formatted="false">"Dieses Gerät kann keine Codes scannen."</string>
     <string name="l_8fe4468cfeca" formatted="false">"⚠️ Alias-Ziel fehlgeschlagen: %s"</string>
-    <string name="l_9001ac2d5ce1" formatted="false">"Conduit für den Computer holen"</string>
+    <string name="l_9001ac2d5ce1" formatted="false">"CollaborativeIA für den Computer holen"</string>
     <string name="l_90104a2d3d6c" formatted="false">"Hermes hat diese Antwort nicht erhalten."</string>
     <string name="l_905cb326c779" formatted="false">"Du"</string>
     <string name="l_9062621a7a2a" formatted="false">"· fehlgeschlagen"</string>
@@ -1611,41 +1611,41 @@
     <string name="l_90fcc2b86411" formatted="false">"Testbefehl kopieren"</string>
     <string name="l_910911508a22" formatted="false">"1. Dein Sprachserver"</string>
     <string name="l_914685de938e" formatted="false">"Hermes möchte ein Ereignis entfernen"</string>
-    <string name="l_91631e57e21f" formatted="false">"Bots neu anordnen"</string>
+    <string name="l_91631e57e21f" formatted="false">"Agents neu anordnen"</string>
     <string name="l_918164b4c79f" formatted="false">"Tippe auf „Unterbrechen“, um zu sprechen."</string>
     <string name="l_918b889aa347" formatted="false">"Über Lautsprecher starten"</string>
     <string name="l_91b4d41bc732" formatted="false">"Jedes fragt, bevor es sich anmeldet. Nichts wird gespeichert, bis die Anmeldung klappt."</string>
     <string name="l_91b8396d82c1" formatted="false">"Cache-Lesevorgänge"</string>
-    <string name="l_91e490478662" formatted="false">"Alle Bots"</string>
+    <string name="l_91e490478662" formatted="false">"Alle Agents"</string>
     <string name="l_92020dc477cd" formatted="false">"Nutzt den Browser"</string>
-    <string name="l_92038f97bef5" formatted="false">"Dein Sprachserver hat selbst geantwortet, statt die Antwort vorzulesen. Stelle seine Modelladresse auf die aus den Spracheinstellungen von Conduit ein."</string>
+    <string name="l_92038f97bef5" formatted="false">"Dein Sprachserver hat selbst geantwortet, statt die Antwort vorzulesen. Stelle seine Modelladresse auf die aus den Spracheinstellungen von CollaborativeIA ein."</string>
     <string name="l_9204ef26ef47" formatted="false">"Nur hinzufügen"</string>
     <string name="l_920dd742c46f" formatted="false">"Möglicherweise nicht benachrichtigt"</string>
     <string name="l_92185dc52f71" formatted="false">"Fehlt"</string>
     <string name="l_922f2408f356" formatted="false">"Zeilenlängenlimit"</string>
-    <string name="l_923cc60d8a42" formatted="false">"Wartet auf den Bildschirm des Bots"</string>
+    <string name="l_923cc60d8a42" formatted="false">"Wartet auf den Bildschirm des Agents"</string>
     <string name="l_9259b200ecdf" formatted="false">"Zeitlimit für Befehle"</string>
     <string name="l_9283bfdfbd11" formatted="false">"Hub-Skills sind auf dem neuesten Stand."</string>
     <string name="l_92bfa50b567e" formatted="false">"Diese Adresse funktioniert nur auf dem Computer, auf dem Hermes läuft."</string>
     <string name="l_92d4154323b2" formatted="false">"Benennt neue Chats."</string>
     <string name="l_92e8c1f1f3d4" formatted="false">"Private URLs erlauben"</string>
     <string name="l_92fa2a3c6878" formatted="false">"Persönlichkeit geändert"</string>
-    <string name="l_92fed52b3ad8" formatted="false">"Gib dem Bot einen Namen mit mindestens einem Buchstaben oder einer Zahl."</string>
+    <string name="l_92fed52b3ad8" formatted="false">"Gib dem Agent einen Namen mit mindestens einem Buchstaben oder einer Zahl."</string>
     <string name="l_930194a4548e" formatted="false">"Noch kein Zeitplan."</string>
     <string name="l_93039e609d94" formatted="false">"Nicht gesetzt"</string>
     <string name="l_933bf21afdd5" formatted="false">"Grün"</string>
     <string name="l_93518ad78350" formatted="false">"Hermes über Tailscale erreichen"</string>
     <string name="l_939fb0d09c72" formatted="false">"Gleiches Netzwerk"</string>
-    <string name="l_93bb199745fd" formatted="false">"Conduit hat diesen Chat bei Hermes nicht gefunden, daher wurde nichts gesendet. Wähle einen anderen Chat."</string>
+    <string name="l_93bb199745fd" formatted="false">"CollaborativeIA hat diesen Chat bei Hermes nicht gefunden, daher wurde nichts gesendet. Wähle einen anderen Chat."</string>
     <string name="l_93c2b8ab1cd4" formatted="false">"Hermes-Sprachstream fehlgeschlagen."</string>
     <string name="l_93d73d16fa6f" formatted="false">"Diese Standards gelten für neue Sitzungen in diesem Profil."</string>
-    <string name="l_93eafca5466f" formatted="false">"Ausgewählte Bots"</string>
+    <string name="l_93eafca5466f" formatted="false">"Ausgewählte Agents"</string>
     <string name="l_93f18d8746a0" formatted="false">"Die letzte Nutzernachricht erneut senden"</string>
     <string name="l_93f3f5d78cee" formatted="false">"Monatlich am %s. um %s"</string>
     <string name="l_941999cfd7f1_one" formatted="false">"%s App"</string>
     <string name="l_941999cfd7f1_other" formatted="false">"%s Apps"</string>
     <string name="l_942a564d1698" formatted="false">"Notizen von Hermes"</string>
-    <string name="l_942aed887e19" formatted="false">"Das Bot-Verzeichnis konnte nicht gelesen werden."</string>
+    <string name="l_942aed887e19" formatted="false">"Das Agent-Verzeichnis konnte nicht gelesen werden."</string>
     <string name="l_943d2be86c2f" formatted="false">"Nur reden"</string>
     <string name="l_9457bb82a8b5" formatted="false">"Kurzbefehl: %s"</string>
     <string name="l_945e0cbf924b" formatted="false">"Wert ausblenden"</string>
@@ -1658,28 +1658,28 @@
     <string name="l_94e9278d73e1" formatted="false">"Deine Stimme an %s senden?"</string>
     <string name="l_952f375412e8" formatted="false">"Starten"</string>
     <string name="l_956bfe263fad" formatted="false">"Das Modell, mit dem Hermes dir in einer Sprachunterhaltung antwortet. Reasoning ist standardmäßig aus, damit Antworten schneller beginnen; getippte Nachrichten behalten das Modell des Chats. Hermes Desktop nutzt diese Einstellung ebenfalls."</string>
-    <string name="l_9586ee780fc2" formatted="false">"Aktualisiere das Conduit-Plugin auf deinem Hermes-Host, um Local Live zu nutzen."</string>
+    <string name="l_9586ee780fc2" formatted="false">"Aktualisiere das CollaborativeIA-Plugin auf deinem Hermes-Host, um Local Live zu nutzen."</string>
     <string name="l_95a1092eac6f" formatted="false">"Ganzen Bildschirm zeigen"</string>
     <string name="l_95a50fffa4c0" formatted="false">"Kontinuität"</string>
     <string name="l_95a6d018cd69" formatted="false">"Pausiert, nachdem du „Nicht jetzt“ gesagt hast"</string>
     <string name="l_95c4564a945f" formatted="false">"Wird getestet…"</string>
     <string name="l_95ca52899177" formatted="false">"Nutze Kleinbuchstaben, Ziffern und Bindestriche, bis zu 32, beginnend mit einem Buchstaben oder einer Ziffer."</string>
-    <string name="l_95e21e9bf01c" formatted="false">"Conduit kann nur Ereignisse hinzufügen und daher keine vorhandenen finden."</string>
-    <string name="l_9622c995367a" formatted="false">"Mitteilungen nennen den Chat, das Projekt, den geplanten Job oder den Arbeitsstrang, aus dem sie kommen, und den Bot, und zeigen, was Hermes gesagt hat. Eine Freigabe zeigt ihren Befehl, sodass du sie direkt in der Mitteilung genehmigen kannst."</string>
+    <string name="l_95e21e9bf01c" formatted="false">"CollaborativeIA kann nur Ereignisse hinzufügen und daher keine vorhandenen finden."</string>
+    <string name="l_9622c995367a" formatted="false">"Mitteilungen nennen den Chat, das Projekt, den geplanten Job oder den Arbeitsstrang, aus dem sie kommen, und den Agent, und zeigen, was Hermes gesagt hat. Eine Freigabe zeigt ihren Befehl, sodass du sie direkt in der Mitteilung genehmigen kannst."</string>
     <string name="l_9631af52c66f" formatted="false">"Zustellung"</string>
     <string name="l_965069197d66" formatted="false">"%s konnte nicht aktualisiert werden."</string>
     <string name="l_965902973205" formatted="false">"Entwurf verwerfen"</string>
     <string name="l_965d24c21bf2" formatted="false">"Hermes vergisst „%s“. Das lässt sich nicht rückgängig machen."</string>
     <string name="l_966144309e30" formatted="false">"Gruppeneinstellungen"</string>
     <string name="l_96675163bff7" formatted="false">"Komprimierungsziel"</string>
-    <string name="l_96aa3c949efc" formatted="false">"Wähle die Form von Bot- und Profilbildern und Gruppenchat-Symbolen. Bilder von Personen bleiben rund."</string>
+    <string name="l_96aa3c949efc" formatted="false">"Wähle die Form von Agent- und Profilbildern und Gruppenchat-Symbolen. Bilder von Personen bleiben rund."</string>
     <string name="l_96ad53f13938" formatted="false">"Diktieren beenden"</string>
     <string name="l_96d52dac6c3f" formatted="false">"Trotzdem zeigen"</string>
     <string name="l_96d9e027ee25" formatted="false">"Im Blick"</string>
     <string name="l_96e57917745f" formatted="false">"Du hast stattdessen eine Nachricht geschrieben, daher wartet Hermes nicht mehr auf diese Fragen."</string>
     <string name="l_970f06eea756" formatted="false">"Löscht"</string>
     <string name="l_972d57379db3" formatted="false">"Duplizieren"</string>
-    <string name="l_973146b3acf7" formatted="false">"Deine Stimme wird von einem Server erkannt, den du selbst betreibst, etwa Hugging Face speech-to-speech oder dem, den Hermes Live Voice startet. Hermes verbindet sich für Conduit damit, daher kann er auf einem anderen Gerät in deinem Netzwerk laufen."</string>
+    <string name="l_973146b3acf7" formatted="false">"Deine Stimme wird von einem Server erkannt, den du selbst betreibst, etwa Hugging Face speech-to-speech oder dem, den Hermes Live Voice startet. Hermes verbindet sich für CollaborativeIA damit, daher kann er auf einem anderen Gerät in deinem Netzwerk laufen."</string>
     <string name="l_97379502368d" formatted="false">"So nutzt du Anrufe"</string>
     <string name="l_976d8457a79e" formatted="false">"Phrasen aus nur einem Wort werden ignoriert."</string>
     <string name="l_97876b8380ad" formatted="false">"Wird geprüft"</string>
@@ -1699,7 +1699,7 @@
     <string name="l_9869e506c38f" formatted="false">"Erweitern"</string>
     <string name="l_98954a18e69a" formatted="false">"Wann Hermes dich anrufen darf"</string>
     <string name="l_989cbcc768ef" formatted="false">"Teile deinen Standort mit Hermes"</string>
-    <string name="l_989feea01990" formatted="false">"%s startet für längere Aufgaben einen eigenen Chat, arbeitet im Hintergrund daran und sagt dir im Bot-Chat, wenn sie fertig sind."</string>
+    <string name="l_989feea01990" formatted="false">"%s startet für längere Aufgaben einen eigenen Chat, arbeitet im Hintergrund daran und sagt dir im Agent-Chat, wenn sie fertig sind."</string>
     <string name="l_98f2445ad3d4" formatted="false">"Neuen Token erstellen?"</string>
     <string name="l_992039ae89c7" formatted="false">"Verpasster Anruf von Hermes"</string>
     <string name="l_9920ca2fa6ec" formatted="false">"Zu spät"</string>
@@ -1762,12 +1762,12 @@
     <string name="l_9d3ce6ff976b_one" formatted="false">"%s Dashboard"</string>
     <string name="l_9d3ce6ff976b_other" formatted="false">"%s Dashboards"</string>
     <string name="l_9d43505e8ce8" formatted="false">"Effektives Verzeichnis"</string>
-    <string name="l_9d464a01aaab" formatted="false">"Conduit konnte das Foto nicht speichern. Versuch es noch einmal."</string>
-    <string name="l_9d4caa014be8" formatted="false">"Aktualisiere das Conduit-Plugin auf deinem Hermes-Host, um Protokolliertes zu sehen und zu löschen."</string>
+    <string name="l_9d464a01aaab" formatted="false">"CollaborativeIA konnte das Foto nicht speichern. Versuch es noch einmal."</string>
+    <string name="l_9d4caa014be8" formatted="false">"Aktualisiere das CollaborativeIA-Plugin auf deinem Hermes-Host, um Protokolliertes zu sehen und zu löschen."</string>
     <string name="l_9d4fa861b857" formatted="false">"Kleine Änderungen ohne Nachfrage"</string>
-    <string name="l_9d6f96f4eeda" formatted="false">"Für einen Server mit eigenem Modell, etwa ein gehostetes Echtzeitmodell: Er hört dann nur zu und liest die Antworten von Hermes vor. Lass es aus für einen Server, den du auf Conduit richtest, etwa speech-to-speech."</string>
+    <string name="l_9d6f96f4eeda" formatted="false">"Für einen Server mit eigenem Modell, etwa ein gehostetes Echtzeitmodell: Er hört dann nur zu und liest die Antworten von Hermes vor. Lass es aus für einen Server, den du auf CollaborativeIA richtest, etwa speech-to-speech."</string>
     <string name="l_9d7163be7057" formatted="false">"In diesem Chat ist noch nichts gelaufen."</string>
-    <string name="l_9d8376ecda47" formatted="false">"Conduit sendet deinen Standort in der gewählten Genauigkeit an das Profil %s auf %s, Ende-zu-Ende verschlüsselt. Er geht nie über Conduits Mitteilungs-Relay, und Conduits Entwickler kann ihn nicht sehen."</string>
+    <string name="l_9d8376ecda47" formatted="false">"CollaborativeIA sendet deinen Standort in der gewählten Genauigkeit an das Profil %s auf %s, Ende-zu-Ende verschlüsselt. Er geht nie über CollaborativeIAs Mitteilungs-Relay, und CollaborativeIAs Entwickler kann ihn nicht sehen."</string>
     <string name="l_9d8778367013" formatted="false">"Verfügbar (%s, Stimme %s)"</string>
     <string name="l_9d8e401790cb" formatted="false">"Diese Datei konnte nicht geöffnet werden."</string>
     <string name="l_9d9cec22f36f" formatted="false">"Timer"</string>
@@ -1784,7 +1784,7 @@
     <string name="l_9e7dc4117128" formatted="false">"Empfohlen für Fernzugriff"</string>
     <string name="l_9ecde8751aca" formatted="false">"Mehr laden"</string>
     <string name="l_9ed67beadf30" formatted="false">"%s von %s Tokens"</string>
-    <string name="l_9ef4f4419822" formatted="false">"Wofür dieser Bot da ist"</string>
+    <string name="l_9ef4f4419822" formatted="false">"Wofür dieser Agent da ist"</string>
     <string name="l_9ef937556efe" formatted="false">"Empfohlen"</string>
     <string name="l_9f0d69d17887" formatted="false">"Ratenbegrenzt"</string>
     <string name="l_9f2cdb4478ee" formatted="false">"Du bist gegangen"</string>
@@ -1815,7 +1815,7 @@
     <string name="l_a1e73952d420" formatted="false">"Hermes braucht dein OK."</string>
     <string name="l_a1f52cdcb3f2" formatted="false">"Terminal"</string>
     <string name="l_a1fffaaafb7c" formatted="false">"Liste"</string>
-    <string name="l_a212d061afd7" formatted="false">"Conduit verbindet sich mit dem Dashboard und Gateway, die du konfigurierst. Unterhaltungen und Anhänge werden von dieser Hermes-Installation verarbeitet."</string>
+    <string name="l_a212d061afd7" formatted="false">"CollaborativeIA verbindet sich mit dem Dashboard und Gateway, die du konfigurierst. Unterhaltungen und Anhänge werden von dieser Hermes-Installation verarbeitet."</string>
     <string name="l_a233f21d8cae" formatted="false">"Hermes möchte einen Kontakt hinzufügen"</string>
     <string name="l_a23a66018240" formatted="false">"%1$s ist bereits der Ordner von %2$s."</string>
     <string name="l_a2615ee91240" formatted="false">"Dein Hermes-Host hat keinen Schlüssel gesendet."</string>
@@ -1843,12 +1843,12 @@
     <string name="l_a4af3b2ceab3" formatted="false">"Wie in Chats"</string>
     <string name="l_a4e29452eacd" formatted="false">"Nichts hat geklingelt: Etwas vor dem Push-Relay, etwa eine Firewall oder Sperrliste, hat deinen Hermes-Host abgewiesen."</string>
     <string name="l_a4eb7cdda5cc" formatted="false">"Neuer Token …"</string>
-    <string name="l_a5034a6be7d2" formatted="false">"Kombinierte Dashboards verbinden sich, wenn Conduit öffnet, bis zu vier gleichzeitig, und bleiben verbunden, während du ein anderes nutzt, sodass der Wechsel zwischen ihnen schnell geht. Eines, bei dem du dich anmelden musst, wartet, bis du es öffnest. Schalte zwei oder mehr ein."</string>
+    <string name="l_a5034a6be7d2" formatted="false">"Kombinierte Dashboards verbinden sich, wenn CollaborativeIA öffnet, bis zu vier gleichzeitig, und bleiben verbunden, während du ein anderes nutzt, sodass der Wechsel zwischen ihnen schnell geht. Eines, bei dem du dich anmelden musst, wartet, bis du es öffnest. Schalte zwei oder mehr ein."</string>
     <string name="l_a52c203d8fee" formatted="false">"Hermes möchte %s ändern"</string>
     <string name="l_a56516589a39" formatted="false">"Nicht hinzugefügt"</string>
     <string name="l_a56961d6ca74" formatted="false">"· gestoppt"</string>
     <string name="l_a56ac0171b8c" formatted="false">"Mit einer Kopie des Standard-Chromium-Browserprofils des Hosts surfen, einschließlich seiner Anmeldungen."</string>
-    <string name="l_a588d9225187" formatted="false">"Erlaube Mikrofon und Spracherkennung für Conduit in den Einstellungen, um eine Aktivierungsphrase zu nutzen."</string>
+    <string name="l_a588d9225187" formatted="false">"Erlaube Mikrofon und Spracherkennung für CollaborativeIA in den Einstellungen, um eine Aktivierungsphrase zu nutzen."</string>
     <string name="l_a58ddf50c5ea" formatted="false">"Breite"</string>
     <string name="l_a58ffb48a6cf" formatted="false">"Der Bericht hat es übergangen"</string>
     <string name="l_a5aa418e2e7d" formatted="false">"Einschalten"</string>
@@ -1861,12 +1861,12 @@
     <string name="l_a615f3415335" formatted="false">"In deinem Tarif enthalten"</string>
     <string name="l_a628cc9a8fe4" formatted="false">"%s verlässt sich auf"</string>
     <string name="l_a62da9010119" formatted="false">"Live-Vorschau"</string>
-    <string name="l_a6863cd951d1" formatted="false">"Keine Antwort von der Arbeit dieses Bots. Sein Chat zeigt, ob es angekommen ist."</string>
+    <string name="l_a6863cd951d1" formatted="false">"Keine Antwort von der Arbeit dieses Agents. Sein Chat zeigt, ob es angekommen ist."</string>
     <string name="l_a689a999a5e6" formatted="false">"Abgelaufen"</string>
     <string name="l_a68ba60896fb" formatted="false">"Brauchst du Zugriff von unterwegs, ohne bereits einen Fernzugriff zu haben? Wähle Tailscale – die einfachste sichere Option."</string>
     <string name="l_a69fcdcb8891" formatted="false">"Gedächtnis &amp; Agenten"</string>
     <string name="l_a6af5376d76d" formatted="false">"Gedächtnisanbieter"</string>
-    <string name="l_a6b377bc1ba9" formatted="false">"Verschlüsselt auf dem Hermes-Computer gespeichert. Conduit behält nichts davon und zeigt es nie wieder."</string>
+    <string name="l_a6b377bc1ba9" formatted="false">"Verschlüsselt auf dem Hermes-Computer gespeichert. CollaborativeIA behält nichts davon und zeigt es nie wieder."</string>
     <string name="l_a6d5ef8021f7" formatted="false">"Dieser Raum wurde aufgelöst."</string>
     <string name="l_a6e0858cbd5b" formatted="false">"Artefakte einblenden"</string>
     <string name="l_a6f66c0adfa9" formatted="false">"Diesen Gruppenchat löschen?"</string>
@@ -1883,7 +1883,7 @@
     <string name="l_a797e30923ac" formatted="false">"Design"</string>
     <string name="l_a798882f1c31" formatted="false">"Gesperrt"</string>
     <string name="l_a79d5c6b190f" formatted="false">"%s sagt, es ist umgezogen"</string>
-    <string name="l_a7adf565f5d7" formatted="false">"Zum Diktieren braucht Conduit Zugriff auf das Mikrofon. Du kannst ihn in den Einstellungen erlauben."</string>
+    <string name="l_a7adf565f5d7" formatted="false">"Zum Diktieren braucht CollaborativeIA Zugriff auf das Mikrofon. Du kannst ihn in den Einstellungen erlauben."</string>
     <string name="l_a7e76fb964fd" formatted="false">"Verbindung fehlgeschlagen"</string>
     <string name="l_a817d7eb8e0f" formatted="false">"Prompt"</string>
     <string name="l_a866cbd01a75_one" formatted="false">"%s Werkzeug aus"</string>
@@ -1901,16 +1901,16 @@
     <string name="l_a97952ee4fce" formatted="false">"Gib einen Port zwischen 1 und 65535 ein."</string>
     <string name="l_a9a9871eb3db" formatted="false">"Nachricht an den Raum"</string>
     <string name="l_a9b59783a976" formatted="false">"Sprachunterhaltung"</string>
-    <string name="l_a9f8e4fd0a2c" formatted="false">"Wie die anderen Bots"</string>
+    <string name="l_a9f8e4fd0a2c" formatted="false">"Wie die anderen Agents"</string>
     <string name="l_aa0fa943e814" formatted="false">"Kein gekoppeltes Gerät"</string>
     <string name="l_aa1f58e3a845" formatted="false">"Zeitüberschreitung beim Hermes-Sprachstreaming."</string>
     <string name="l_aa635ccc5316" formatted="false">"Ein nativer Client für dein Hermes-Gateway, gemacht für Touch."</string>
     <string name="l_aa7efffd67c6" formatted="false">"Mittlere Wirkung"</string>
-    <string name="l_aa8d2a2f1770" formatted="false">"Hermes kann Conduits Einstellungen erklären, aber nicht ändern."</string>
+    <string name="l_aa8d2a2f1770" formatted="false">"Hermes kann CollaborativeIAs Einstellungen erklären, aber nicht ändern."</string>
     <string name="l_aa9d2e30ab02" formatted="false">"Hermes darf mich anrufen"</string>
     <string name="l_aa9de34f83f5" formatted="false">"%s kann ihm wieder schreiben oder es stoppen."</string>
     <string name="l_aaab6c32ad7d" formatted="false">"Liest Bilder und Screenshots für ein Chatmodell, das sie nicht sehen kann."</string>
-    <string name="l_aab6042454d8" formatted="false">"Hermes hat so geantwortet, dass diese Version von Conduit es nicht versteht. Aktualisiere Conduit und versuche es noch einmal."</string>
+    <string name="l_aab6042454d8" formatted="false">"Hermes hat so geantwortet, dass diese Version von CollaborativeIA es nicht versteht. Aktualisiere CollaborativeIA und versuche es noch einmal."</string>
     <string name="l_aacc7f59e36f" formatted="false">"dein Kalender"</string>
     <string name="l_aad068b57785" formatted="false">"Konten und Zugänge"</string>
     <string name="l_aae59f9dbbc0" formatted="false">"Fitness"</string>
@@ -1947,10 +1947,10 @@
     <string name="l_ad1ff800a4c4" formatted="false">"Gleichzeitige delegierte Agenten"</string>
     <string name="l_ad388d2df132" formatted="false">"Schnellmodus"</string>
     <string name="l_ad38fd0a55b1" formatted="false">"Ein Titel ist erforderlich."</string>
-    <string name="l_ad3f2459d670" formatted="false">"Die Arbeit dieses Bots ist gerade nicht erreichbar. Versuch es gleich noch einmal."</string>
+    <string name="l_ad3f2459d670" formatted="false">"Die Arbeit dieses Agents ist gerade nicht erreichbar. Versuch es gleich noch einmal."</string>
     <string name="l_ad6fc50b6dec" formatted="false">"Modellstandards sichern"</string>
     <string name="l_ad7afb07f2d7" formatted="false">"Installiere oder aktualisiere das Hermes-Notifier-Plug-in auf deinem Hermes-Server."</string>
-    <string name="l_ad803b2051f8" formatted="false">"Bot bearbeiten"</string>
+    <string name="l_ad803b2051f8" formatted="false">"Agent bearbeiten"</string>
     <string name="l_ad8b2150fb08" formatted="false">"Intelligente Freigaben"</string>
     <string name="l_ada2e9e96fa9" formatted="false">"Anmelden"</string>
     <string name="l_adab5090ac6a" formatted="false">"Kalender"</string>
@@ -1961,7 +1961,7 @@
     <string name="l_adfd86d26444" formatted="false">"Höchstzahl an Datei-Snapshots, die zum Zurücksetzen aufbewahrt werden."</string>
     <string name="l_ae087d69d189" formatted="false">"Zugangsdaten eingeben"</string>
     <string name="l_ae1ef0143294" formatted="false">"Dunkel"</string>
-    <string name="l_ae2264f82aa8" formatted="false">"Der Bot wurde erstellt, aber sein Bild oder Erscheinungsbild wurde nicht gespeichert. Bearbeite den Bot, um es erneut zu versuchen."</string>
+    <string name="l_ae2264f82aa8" formatted="false">"Der Agent wurde erstellt, aber sein Bild oder Erscheinungsbild wurde nicht gespeichert. Bearbeite den Agent, um es erneut zu versuchen."</string>
     <string name="l_ae2f98a099fe" formatted="false">"Vorhaben"</string>
     <string name="l_ae300a672aa3" formatted="false">"Version %s, schreibgeschützt"</string>
     <string name="l_ae31ad5d6f76" formatted="false">"Empfohlen"</string>
@@ -1972,7 +1972,7 @@
     <string name="l_ae8c3939382f" formatted="false">"Erinnerungen"</string>
     <string name="l_ae9460a3beba" formatted="false">"Wechselt zu %s, sobald diese Antwort fertig ist."</string>
     <string name="l_aeb28cecad29" formatted="false">"Dashboard-Adresse"</string>
-    <string name="l_aeb2b4e1a55f" formatted="false">"Bots durchsuchen"</string>
+    <string name="l_aeb2b4e1a55f" formatted="false">"Agents durchsuchen"</string>
     <string name="l_aec19c083fd8" formatted="false">"Wann Hermes deinen Standort gelesen hat"</string>
     <string name="l_aed3b8c6a7c0" formatted="false">"Verifiziert"</string>
     <string name="l_aefb6ae775fd" formatted="false">"ein anderer Chat"</string>
@@ -1988,8 +1988,8 @@
     <string name="l_afea59a3523b" formatted="false">"Hintergrundprozess abgeschlossen"</string>
     <string name="l_b013d0796330_one" formatted="false">"%s Agent läuft"</string>
     <string name="l_b013d0796330_other" formatted="false">"%s Agenten laufen"</string>
-    <string name="l_b0180962e790" formatted="false">"Hermes Conduit ist ein unabhängiger Client, der weder mit Nous Research verbunden ist noch von Nous Research unterstützt wird. © 2026 Hermes Conduit."</string>
-    <string name="l_b0555bc229ec" formatted="false">"Das brauchst du, um Conduit über dein lokales Netzwerk zu verbinden:"</string>
+    <string name="l_b0180962e790" formatted="false">"Hermes CollaborativeIA ist ein unabhängiger Client, der weder mit Nous Research verbunden ist noch von Nous Research unterstützt wird. © 2026 Hermes CollaborativeIA."</string>
+    <string name="l_b0555bc229ec" formatted="false">"Das brauchst du, um CollaborativeIA über dein lokales Netzwerk zu verbinden:"</string>
     <string name="l_b06792894d44" formatted="false">"Serveradresse"</string>
     <string name="l_b09bc0a0243c" formatted="false">"Was deine Automationen für Hermes protokolliert haben"</string>
     <string name="l_b0ae61778d5c" formatted="false">"Diese Dateien sind größer als die %1$s MB, die ein Raum mit Agenten anderer Personen mit ihnen teilen kann: %2$s."</string>
@@ -2000,7 +2000,7 @@
     <string name="l_b136d30708cf" formatted="false">"Beendet"</string>
     <string name="l_b1429a72540c" formatted="false">"Plant einen Termin"</string>
     <string name="l_b15a12fed329" formatted="false">"Euphorisch"</string>
-    <string name="l_b162a974b97a" formatted="false">"Deine anderen Bots finden „%1$s“ nicht mehr. %2$s behält es; es kann es wieder eintragen."</string>
+    <string name="l_b162a974b97a" formatted="false">"Deine anderen Agents finden „%1$s“ nicht mehr. %2$s behält es; es kann es wieder eintragen."</string>
     <string name="l_b18b2ece95c7" formatted="false">"Grok Live hat die Verbindung abgelehnt."</string>
     <string name="l_b1a1aebb7a5e" formatted="false">"Apps, die Hermes für dich nutzen kann"</string>
     <string name="l_b1a5954a483f" formatted="false">"Hoch"</string>
@@ -2030,12 +2030,12 @@
     <string name="l_b3cc660b9187" formatted="false">"Pulse"</string>
     <string name="l_b3da70258296" formatted="false">"Entsperrt"</string>
     <string name="l_b3f85420876d" formatted="false">"Alle anzeigen"</string>
-    <string name="l_b419ca65a423" formatted="false">"Aktualisiere das Conduit-Plug-in auf deinem Hermes-Host, um deinen eigenen Sprachserver zu verwenden."</string>
-    <string name="l_b42dee244598" formatted="false">"Wähle die Farbe deiner eigenen Nachrichten und der Hervorhebungen in Conduit."</string>
+    <string name="l_b419ca65a423" formatted="false">"Aktualisiere das CollaborativeIA-Plug-in auf deinem Hermes-Host, um deinen eigenen Sprachserver zu verwenden."</string>
+    <string name="l_b42dee244598" formatted="false">"Wähle die Farbe deiner eigenen Nachrichten und der Hervorhebungen in CollaborativeIA."</string>
     <string name="l_b43624f6f46c" formatted="false">"Während ich mit Hermes spreche"</string>
     <string name="l_b4477a754717" formatted="false">"Diese Unterhaltung in einen neuen Chat abzweigen"</string>
     <string name="l_b45410999343" formatted="false">"Straße"</string>
-    <string name="l_b459bfbb9d79" formatted="false">"Keine Bots gefunden"</string>
+    <string name="l_b459bfbb9d79" formatted="false">"Keine Agents gefunden"</string>
     <string name="l_b4a1b782d619" formatted="false">"Arbeit und Karriere"</string>
     <string name="l_b4ddc39ce36d" formatted="false">"Die Verbindung zum Bildschirm ist abgebrochen."</string>
     <string name="l_b4f57cd0cd5c" formatted="false">"Nach oben"</string>
@@ -2063,18 +2063,18 @@
     <string name="l_b71314adf1d5" formatted="false">"Ein ausgeschaltetes Werkzeug kann Hermes nicht nutzen."</string>
     <string name="l_b7132a7ae678" formatted="false">"Auf dem Bildschirm tippen"</string>
     <string name="l_b71c421a710c" formatted="false">"Postanschrift"</string>
-    <string name="l_b7372871c73a" formatted="false">"Wähle, wie Conduit auf diesem Gerät aussieht."</string>
+    <string name="l_b7372871c73a" formatted="false">"Wähle, wie CollaborativeIA auf diesem Gerät aussieht."</string>
     <string name="l_b74c7f2dabb6" formatted="false">"Geplanten Job löschen?"</string>
     <string name="l_b76151e6b3b2" formatted="false">"Eingabetaste sendet"</string>
     <string name="l_b77044236620" formatted="false">"Ohne Nachfrage hinzufügen"</string>
-    <string name="l_b77a751c451b" formatted="false">"Aktualisiere das Conduit-Plugin auf diesem Host, um die Tokens und Kosten dieses Chats zu sehen."</string>
+    <string name="l_b77a751c451b" formatted="false">"Aktualisiere das CollaborativeIA-Plugin auf diesem Host, um die Tokens und Kosten dieses Chats zu sehen."</string>
     <string name="l_b77e3eeab7be" formatted="false">"Gemini Live ist auf diesem Hermes-Server nicht verfügbar: %s"</string>
     <string name="l_b791ea672338" formatted="false">"Hermes wartet auf deine Freigabe."</string>
     <string name="l_b7b01a856b23" formatted="false">"Hat es"</string>
     <string name="l_b7ba994b98a0" formatted="false">"Verwerfen"</string>
     <string name="l_b7caebb3a0d2" formatted="false">"Kein Foto"</string>
     <string name="l_b7fcc14eaf84" formatted="false">"Erledigt, weitermachen"</string>
-    <string name="l_b826e3401c95" formatted="false">"Conduit konnte Hermes nicht erreichen. Dein Bildschirmfoto bleibt erhalten und wird an einen Chat angehängt, sobald Hermes wieder da ist."</string>
+    <string name="l_b826e3401c95" formatted="false">"CollaborativeIA konnte Hermes nicht erreichen. Dein Bildschirmfoto bleibt erhalten und wird an einen Chat angehängt, sobald Hermes wieder da ist."</string>
     <string name="l_b83031b76e0a" formatted="false">"· hat ausgesetzt"</string>
     <string name="l_b8499d467d11" formatted="false">"Sprachanruf"</string>
     <string name="l_b871b58dad5e" formatted="false">"Fasst einen langen Chat zusammen, damit er weiter in den Kontext des Modells passt."</string>
@@ -2082,13 +2082,13 @@
     <string name="l_b885f32fa728" formatted="false">"Hermes hat nicht geantwortet. Zum Aktualisieren nach unten ziehen oder erneut versuchen."</string>
     <string name="l_b88cd8a24201" formatted="false">"Antworten vorlesen"</string>
     <string name="l_b88ef825a060" formatted="false">"Arbeit von %1$s · %2$s · %3$s"</string>
-    <string name="l_b8a0bdb38678" formatted="false">"Conduit konnte Hermes nicht erreichen, daher wurde nicht gelöscht, was Hermes behält. Versuche es erneut, sobald du verbunden bist."</string>
+    <string name="l_b8a0bdb38678" formatted="false">"CollaborativeIA konnte Hermes nicht erreichen, daher wurde nicht gelöscht, was Hermes behält. Versuche es erneut, sobald du verbunden bist."</string>
     <string name="l_b8b33a9c2f6f" formatted="false">"Hintergrundaufgabe abgeschlossen"</string>
     <string name="l_b8be089f214e" formatted="false">"Der Host war nicht erreichbar."</string>
-    <string name="l_b8cf23fad51c" formatted="false">"Pausiert: Aktualisiere das Conduit-Plugin auf diesem Host, um deinen Standort zu teilen."</string>
+    <string name="l_b8cf23fad51c" formatted="false">"Pausiert: Aktualisiere das CollaborativeIA-Plugin auf diesem Host, um deinen Standort zu teilen."</string>
     <string name="l_b8d012c2004f" formatted="false">"Freigabe erforderlich"</string>
     <string name="l_b8d7acaede1f" formatted="false">"Geschützte neueste Nachrichten"</string>
-    <string name="l_b8fc01f5df19" formatted="false">"Wähle 2 bis 6 Bots für einen Gruppenchat."</string>
+    <string name="l_b8fc01f5df19" formatted="false">"Wähle 2 bis 6 Agents für einen Gruppenchat."</string>
     <string name="l_b900f246fc47" formatted="false">"Die Verbindung zu Hermes ist abgebrochen, daher wurde die Anmeldung beendet. Versuche es erneut."</string>
     <string name="l_b90e486d6ac2" formatted="false">"Agenten und Hintergrundprozesse dieses Chats anzeigen"</string>
     <string name="l_b92d51bc9701" formatted="false">"GPT-Live ist auf diesem Hermes-Server nicht verfügbar: %s"</string>
@@ -2127,7 +2127,7 @@
     <string name="l_bc1cb68bf35f" formatted="false">"%s antworten…"</string>
     <string name="l_bc4359231d61" formatted="false">"Fitnessstudio"</string>
     <string name="l_bc7e56279678" formatted="false">"Der Bildschirm ist auf diesem Host noch nicht eingerichtet"</string>
-    <string name="l_bc857db07872" formatted="false">"Hermes nennt dir die Adresse, die du in Conduit eingibst."</string>
+    <string name="l_bc857db07872" formatted="false">"Hermes nennt dir die Adresse, die du in CollaborativeIA eingibst."</string>
     <string name="l_bce06414177f" formatted="false">"Suchen"</string>
     <string name="l_bcfc8dba0808" formatted="false">"Das ändert nicht, was Workstreams tun dürfen: Ihre Freigaben bleiben so, wie unter Sicherheit eingestellt."</string>
     <string name="l_bd7e5281a806" formatted="false">"Richte die Kamera auf den Code, den Hermes anzeigt. Eine als Text angezeigte Adresse tippst du an."</string>
@@ -2175,11 +2175,11 @@
     <string name="l_c242e28b953c" formatted="false">"Freigaben &amp; Schutz"</string>
     <string name="l_c27ab910edb6" formatted="false">"Hintergrundprüfung"</string>
     <string name="l_c27e0a87b152" formatted="false">"Updates konnten nicht geprüft werden: %s"</string>
-    <string name="l_c2a0e7219f5e" formatted="false">"Conduit öffnen"</string>
+    <string name="l_c2a0e7219f5e" formatted="false">"CollaborativeIA öffnen"</string>
     <string name="l_c2a6e3eaf7b9" formatted="false">"Stopp angefordert."</string>
     <string name="l_c2a70544be54" formatted="false">"Noch keine Kategorien."</string>
     <string name="l_c2c6abc1f6b0" formatted="false">"Das Bild wurde gespeichert, das Erscheinungsbild aber nicht."</string>
-    <string name="l_c2da9ec2ab45" formatted="false">"Damit werden die gespeicherten Chat-Listen, Kopien von Unterhaltungen, Bilder, Befehlsnotizen und das, was jeder Bildschirm zuletzt gezeigt hat, aller Dashboards gelöscht. Auf Hermes ändert sich nichts, und Conduit speichert sie bei der Nutzung erneut, außer den Befehlsnotizen, die Hermes nicht aufbewahrt."</string>
+    <string name="l_c2da9ec2ab45" formatted="false">"Damit werden die gespeicherten Chat-Listen, Kopien von Unterhaltungen, Bilder, Befehlsnotizen und das, was jeder Bildschirm zuletzt gezeigt hat, aller Dashboards gelöscht. Auf Hermes ändert sich nichts, und CollaborativeIA speichert sie bei der Nutzung erneut, außer den Befehlsnotizen, die Hermes nicht aufbewahrt."</string>
     <string name="l_c2de18b8621c" formatted="false">"Die Einladung ist abgelaufen"</string>
     <string name="l_c2f9b7b4897f" formatted="false">"Verbunden"</string>
     <string name="l_c30c6e4818e7" formatted="false">"Raumeinladung"</string>
@@ -2210,7 +2210,7 @@
     <string name="l_c551e6cf17a5" formatted="false">"Einmal erlauben"</string>
     <string name="l_c570dadef53d" formatted="false">"Hermes nach deinen Verbindungsdaten fragen"</string>
     <string name="l_c5847eed288a" formatted="false">"Ungültiger Board-Slug – verwende 1–64 Kleinbuchstaben oder Ziffern mit Binde- oder Unterstrichen."</string>
-    <string name="l_c5a6e005088e" formatted="false">"Zwei dieser Bots würden dasselbe @Handle beanspruchen. Ändere den Titel eines der Bots und versuche es dann erneut."</string>
+    <string name="l_c5a6e005088e" formatted="false">"Zwei dieser Agents würden dasselbe @Handle beanspruchen. Ändere den Titel eines der Agents und versuche es dann erneut."</string>
     <string name="l_c5aa340f7ece" formatted="false">"Abgerundet"</string>
     <string name="l_c5f6ecb89af0" formatted="false">"An %s gesendet"</string>
     <string name="l_c605a6e53978" formatted="false">"Berichte annehmen"</string>
@@ -2223,7 +2223,7 @@
     <string name="l_c6b084f600ab" formatted="false">"Noch keine Tools"</string>
     <string name="l_c6ce5de260bc" formatted="false">"Prompt kopieren"</string>
     <string name="l_c6f71d85aeaa" formatted="false">"Leitung"</string>
-    <string name="l_c70aae04fcaa" formatted="false">"der Bot-Chat"</string>
+    <string name="l_c70aae04fcaa" formatted="false">"der Agent-Chat"</string>
     <string name="l_c7223629677f" formatted="false">"Bei Hermes ist ein Problem aufgetreten: %s. Prüfe die Hermes-Logs und versuche es dann erneut."</string>
     <string name="l_c72770b89257" formatted="false">"Die Beschreibung oder Persönlichkeit wurde nicht gespeichert."</string>
     <string name="l_c74989991df8" formatted="false">"%s: Keine Mitteilungen zu dieser Tageszeit"</string>
@@ -2265,15 +2265,15 @@
     <string name="l_ca2414298ccb" formatted="false">"Ebenen delegierter Agenten, die eigene starten können. 1 bedeutet, Delegierte können es nicht."</string>
     <string name="l_ca3ce8f32f77" formatted="false">"Apps suchen"</string>
     <string name="l_ca4a7357765b" formatted="false">"Sprachmodus erfordert Aufmerksamkeit"</string>
-    <string name="l_ca4de936f623" formatted="false">"Conduit prüft die Dashboard-Adresse und wie die Anmeldung funktioniert, und testet Benutzername und Passwort nur, wenn du sie eingegeben hast. Nichts wird gespeichert, und Conduit verbindet sich noch nicht – du bestätigst alles auf dem Bildschirm „Überprüfung“."</string>
+    <string name="l_ca4de936f623" formatted="false">"CollaborativeIA prüft die Dashboard-Adresse und wie die Anmeldung funktioniert, und testet Benutzername und Passwort nur, wenn du sie eingegeben hast. Nichts wird gespeichert, und CollaborativeIA verbindet sich noch nicht – du bestätigst alles auf dem Bildschirm „Überprüfung“."</string>
     <string name="l_ca7dec8eec42" formatted="false">"Pulse hat etwas bemerkt"</string>
-    <string name="l_ca8618d65111" formatted="false">"Verwende dies, wenn Conduit und der Hermes-Rechner im selben Heim- oder lokalen Netzwerk sind."</string>
+    <string name="l_ca8618d65111" formatted="false">"Verwende dies, wenn CollaborativeIA und der Hermes-Rechner im selben Heim- oder lokalen Netzwerk sind."</string>
     <string name="l_caa17a601878" formatted="false">"Pausiert: Der Host hat den Upload abgelehnt (%s)."</string>
     <string name="l_caaf33e7992b" formatted="false">"Name auf der Karte (optional)"</string>
     <string name="l_cb0cb170d106" formatted="false">"Server"</string>
     <string name="l_cb0f2fa38e3c" formatted="false">"Ausgewählte Personen teilen"</string>
     <string name="l_cb4780f87455" formatted="false">"24 Stunden"</string>
-    <string name="l_cb4f84399548" formatted="false">"Wird als SOUL.md des Bots gespeichert."</string>
+    <string name="l_cb4f84399548" formatted="false">"Wird als SOUL.md des Agents gespeichert."</string>
     <string name="l_cb5e93128b7c" formatted="false">"Befehls-Positivliste"</string>
     <string name="l_cb68e3136f65" formatted="false">"Token-Nutzung dieser Sitzung anzeigen"</string>
     <string name="l_cb715b87a2a7" formatted="false">"Vollbild"</string>
@@ -2298,14 +2298,14 @@
     <string name="l_ccfd0406bc45" formatted="false">"Diesen Feed löschen?"</string>
     <string name="l_cd3e9b3e4476" formatted="false">"Wo du bist"</string>
     <string name="l_cd79df1a2ee0" formatted="false">"Den Chat benachrichtigen, wenn ein Hintergrundbefehl eines Delegierten fertig ist oder auf das Beobachtete trifft."</string>
-    <string name="l_cd9ed58faf5f" formatted="false">"Liest, was die Workstreams eines Bots während der Arbeit melden, und sagt seinem Bot Chat, wenn einer einen anderen betreffen könnte."</string>
+    <string name="l_cd9ed58faf5f" formatted="false">"Liest, was die Workstreams eines Agents während der Arbeit melden, und sagt seinem Agent Chat, wenn einer einen anderen betreffen könnte."</string>
     <string name="l_cdbbe5147945" formatted="false">"%1$s ist größer als die %2$s MB, die ein Raum mit Agenten anderer Personen mit ihnen teilen kann."</string>
     <string name="l_cdd7bb2816b7" formatted="false">"Einrichtung"</string>
     <string name="l_cde9afba0616" formatted="false">"Neuen Schlüssel erstellen"</string>
     <string name="l_ce012b3973aa" formatted="false">"%s hat die Einladung zurückgenommen"</string>
     <string name="l_ce96f49e6ed9" formatted="false">"Hermes fügt eine Erinnerung hinzu"</string>
     <string name="l_ceacaaf529a3" formatted="false">"Von Hermes"</string>
-    <string name="l_cec9e3725077" formatted="false">"Das ist kein Conduit-Kopplungscode."</string>
+    <string name="l_cec9e3725077" formatted="false">"Das ist kein CollaborativeIA-Kopplungscode."</string>
     <string name="l_ced7d4a794fd" formatted="false">"Weiter bearbeiten"</string>
     <string name="l_cedb394bea65" formatted="false">"Deine Farbe wird bei Bedarf angepasst, damit Text im hellen und dunklen Modus lesbar bleibt."</string>
     <string name="l_cef2fe093b68" formatted="false">"Erneut versuchen"</string>
@@ -2317,7 +2317,7 @@
     <string name="l_cf765512cc6d" formatted="false">"Wird gesendet …"</string>
     <string name="l_cf9b77061f7b" formatted="false">"Öffnen"</string>
     <string name="l_cfc853bf81c3" formatted="false">"Eine mit dir verknüpfte Person hat dich in einen Raum eingeladen."</string>
-    <string name="l_cfcde694072f" formatted="false">"Conduit hat den Server erreicht, aber er hat dieses Gerät abgewiesen. Wenn ein Proxy, eine Firewall oder eine Zugriffsliste nur bestimmte Netzwerke zulässt, verbinde dich über ein erlaubtes, etwa dein VPN, Tailscale oder dein WLAN zu Hause."</string>
+    <string name="l_cfcde694072f" formatted="false">"CollaborativeIA hat den Server erreicht, aber er hat dieses Gerät abgewiesen. Wenn ein Proxy, eine Firewall oder eine Zugriffsliste nur bestimmte Netzwerke zulässt, verbinde dich über ein erlaubtes, etwa dein VPN, Tailscale oder dein WLAN zu Hause."</string>
     <string name="l_cfe1ada89606" formatted="false">"Die Schalter wurden anderswo geändert. Sie zeigen jetzt den aktuellen Stand; versuch es noch einmal."</string>
     <string name="l_cfea419c3b4e" formatted="false">"Übernehmen"</string>
     <string name="l_cfece1a3ac07" formatted="false">"Noch keine Arbeit"</string>
@@ -2360,7 +2360,7 @@
     <string name="l_d2fc73ff49a6" formatted="false">"Leer lassen, um das Projektverzeichnis des Boards zu übernehmen."</string>
     <string name="l_d323c9b6ca37" formatted="false">"Wie ein Telefonanruf klingeln"</string>
     <string name="l_d325fcd91938" formatted="false">"Einreihen"</string>
-    <string name="l_d32f82b5edf7" formatted="false">"Wähle, ob Conduit Hermes folgt oder Wartungsupdates immer bzw. nie anzeigt."</string>
+    <string name="l_d32f82b5edf7" formatted="false">"Wähle, ob CollaborativeIA Hermes folgt oder Wartungsupdates immer bzw. nie anzeigt."</string>
     <string name="l_d346d1872ebb" formatted="false">"Antwort und Hintergrundprozesse stoppen"</string>
     <string name="l_d34cc732a84c" formatted="false">"Diese Freigabe wurde an anderer Stelle beantwortet."</string>
     <string name="l_d34d1bb4f934" formatted="false">"Dein Sprachserver hat noch nicht nach Text gefragt. Trage Adresse und Schlüssel dort ein und starte ihn neu."</string>
@@ -2370,7 +2370,7 @@
     <string name="l_d37b0132e882" formatted="false">"z. B. Skunkworks"</string>
     <string name="l_d3ba172374f9" formatted="false">"Modelle konnten nicht geladen werden."</string>
     <string name="l_d3f4cb898fbe" formatted="false">"Umbenennen"</string>
-    <string name="l_d3fac1457ad3" formatted="false">"Richte die Kamera auf den Code, den Conduit auf deinem Computer anzeigt."</string>
+    <string name="l_d3fac1457ad3" formatted="false">"Richte die Kamera auf den Code, den CollaborativeIA auf deinem Computer anzeigt."</string>
     <string name="l_d404968ea90b" formatted="false">"Mittel"</string>
     <string name="l_d405ff78527c" formatted="false">"Hermes erkennt einen auf seinem Computer installierten Passwortmanager. Es bittet dich ums Entsperren, wenn es zum ersten Mal ein Login daraus braucht; nur die Sitzung des Managers bleibt in Hermes' Speicher, nie dein Master-Passwort."</string>
     <string name="l_d420052d31cc" formatted="false">"Alle …"</string>
@@ -2410,7 +2410,7 @@
     <string name="l_d7432cda8e62" formatted="false">"Postleitzahl"</string>
     <string name="l_d74340399e2a" formatted="false">"Aktives Profil"</string>
     <string name="l_d76d93ecc5d7" formatted="false">"Gewitzt"</string>
-    <string name="l_d770442bc5c3" formatted="false">"Für diesen Bot ist noch kein Modell bereit, daher hat er sich nicht vorgestellt. Bearbeite den Bot und wähle ein Modell."</string>
+    <string name="l_d770442bc5c3" formatted="false">"Für diesen Agent ist noch kein Modell bereit, daher hat er sich nicht vorgestellt. Bearbeite den Agent und wähle ein Modell."</string>
     <string name="l_d77989c1e3c0" formatted="false">"Warum?"</string>
     <string name="l_d7916bdbafde" formatted="false">"Jeden %s um %s"</string>
     <string name="l_d7a94960e34e" formatted="false">"Delegationstiefe"</string>
@@ -2443,7 +2443,7 @@
     <string name="l_d9cd377026b0" formatted="false">"%s: %s"</string>
     <string name="l_d9fb64e46192" formatted="false">"Ablehnen nicht möglich: %s"</string>
     <string name="l_da15692ca2d5" formatted="false">"Stummschaltung aufheben"</string>
-    <string name="l_da166a112623" formatted="false">"Conduit gibt es auch für deinen Computer"</string>
+    <string name="l_da166a112623" formatted="false">"CollaborativeIA gibt es auch für deinen Computer"</string>
     <string name="l_da16e5ae58e1" formatted="false">"Lesen und hinzufügen"</string>
     <string name="l_da24830f1f70" formatted="false">"Gestern"</string>
     <string name="l_da33ddcb584a" formatted="false">"Lehrer"</string>
@@ -2483,7 +2483,7 @@
     <string name="l_dd4e998b70e8" formatted="false">"Cloudflare-Client-Secret"</string>
     <string name="l_dd7a517fe12c" formatted="false">"Zugangsdaten erforderlich"</string>
     <string name="l_dd8a4502f45d" formatted="false">"Wann „%s“-Karten dich benachrichtigen"</string>
-    <string name="l_dda067c949cb" formatted="false">"Wenn du Hermes bittest, eine Einstellung zu ändern, zeigt Conduit die Änderung und wartet auf deine Zustimmung."</string>
+    <string name="l_dda067c949cb" formatted="false">"Wenn du Hermes bittest, eine Einstellung zu ändern, zeigt CollaborativeIA die Änderung und wartet auf deine Zustimmung."</string>
     <string name="l_ddb64ed3b1df" formatted="false">"Wie Diktat"</string>
     <string name="l_de00d27f4bc5" formatted="false">"Ungültige Qwen Live-Zugangsdaten."</string>
     <string name="l_de1ac042ae63" formatted="false">"Frage bei Hermes nach…"</string>
@@ -2517,7 +2517,7 @@
     <string name="l_e04b3b7089b5" formatted="false">"Ausführungen geplanter Jobs konnten nicht geladen werden: %s"</string>
     <string name="l_e06a33d6a57b" formatted="false">"Nach unten springen"</string>
     <string name="l_e09212c7d3ea" formatted="false">"Skills"</string>
-    <string name="l_e0a5da8d7ac3" formatted="false">"Bei Live-Anrufen antwortet das eigene Modell dieses Servers, und bei allen anderen Anrufen führt das Conduit-Plugin die Runden darauf aus, dort ist also nichts einzurichten."</string>
+    <string name="l_e0a5da8d7ac3" formatted="false">"Bei Live-Anrufen antwortet das eigene Modell dieses Servers, und bei allen anderen Anrufen führt das CollaborativeIA-Plugin die Runden darauf aus, dort ist also nichts einzurichten."</string>
     <string name="l_e0aa7b10d29c" formatted="false">"Diese Anfrage ist nicht mehr aktiv."</string>
     <string name="l_e0aafffa028c" formatted="false">"Beantwortet"</string>
     <string name="l_e0bc10747e6a" formatted="false">"Pulse hat das angesprochen: %s\n\nHilf mir, mich darauf vorzubereiten."</string>
@@ -2533,14 +2533,14 @@
     <string name="l_e1bf80114125" formatted="false">"Alles davor Gelernte vergessen"</string>
     <string name="l_e214b8a29923" formatted="false">"Dokument"</string>
     <string name="l_e21602583ad0" formatted="false">"Befehlsmeldungen von Delegierten"</string>
-    <string name="l_e235cb45b663" formatted="false">"Conduit konnte diesen Chat nicht wieder öffnen, deshalb wurde nichts gesendet. Öffne ihn in Conduit und versuch es noch einmal."</string>
+    <string name="l_e235cb45b663" formatted="false">"CollaborativeIA konnte diesen Chat nicht wieder öffnen, deshalb wurde nichts gesendet. Öffne ihn in CollaborativeIA und versuch es noch einmal."</string>
     <string name="l_e245c1092721" formatted="false">"Berichte konnten nicht geladen werden"</string>
     <string name="l_e25c45d64396" formatted="false">"Fragt vor dem ersten Anruf"</string>
     <string name="l_e25d89fd0695" formatted="false">"Einen Prompt für den nächsten Durchgang einreihen"</string>
     <string name="l_e272c597fd1f" formatted="false">"Reasoning"</string>
     <string name="l_e274eeff768c" formatted="false">"arbeit"</string>
     <string name="l_e29a79fe0c34" formatted="false">"Überprüfung"</string>
-    <string name="l_e2a595c2a822" formatted="false">"Die Bots, die du auswählst."</string>
+    <string name="l_e2a595c2a822" formatted="false">"Die Agents, die du auswählst."</string>
     <string name="l_e2f0216e3387" formatted="false">"Die Verbindung zur Hermes-Sprachausgabe wurde unterbrochen."</string>
     <string name="l_e3170917c018" formatted="false">"Der Kurzbefehl wurde abgebrochen."</string>
     <string name="l_e33c3331ba3d" formatted="false">"Branch kopieren"</string>
@@ -2554,14 +2554,14 @@
     <string name="l_e3ac714ded3e" formatted="false">"Anmeldungen senden"</string>
     <string name="l_e3c4beffca69" formatted="false">"Das Relay kennt dieses Gerät nicht mehr. Kopple es erneut."</string>
     <string name="l_e3d7ee1bebf1" formatted="false">"Die Änderung konnte nicht gespeichert werden. Versuche es noch einmal."</string>
-    <string name="l_e3da29fe93d0" formatted="false">"%s stimmt seine Workstreams selbst aufeinander ab. Wirkt sich einer auf einen anderen aus, kann der Bot Arbeit starten, stoppen oder umlenken und sagt dir in einer Zeile, wenn er es getan hat."</string>
+    <string name="l_e3da29fe93d0" formatted="false">"%s stimmt seine Workstreams selbst aufeinander ab. Wirkt sich einer auf einen anderen aus, kann der Agent Arbeit starten, stoppen oder umlenken und sagt dir in einer Zeile, wenn er es getan hat."</string>
     <string name="l_e3de5ab0ca4c" formatted="false">"Aus"</string>
     <string name="l_e40123b4e787" formatted="false">"Passwort ausblenden"</string>
     <string name="l_e40eb38ee672" formatted="false">"Header bearbeiten"</string>
     <string name="l_e41b7d540e98" formatted="false">"Freigaben in Workstreams"</string>
     <string name="l_e443658e05f3" formatted="false">"Zwischen Workstreams"</string>
     <string name="l_e45714907316" formatted="false">"Nicht jetzt"</string>
-    <string name="l_e466a281d2be" formatted="false">"Ein neues Profil startet mit den mitgelieferten Skills und Standard-Tools von Hermes. Bearbeite den Bot danach, um sie zu ändern."</string>
+    <string name="l_e466a281d2be" formatted="false">"Ein neues Profil startet mit den mitgelieferten Skills und Standard-Tools von Hermes. Bearbeite den Agent danach, um sie zu ändern."</string>
     <string name="l_e468861bf786" formatted="false">"Aktualisieren der Hub-Skills fehlgeschlagen: %s"</string>
     <string name="l_e4728d1733fc" formatted="false">"Alle Quellen anzeigen"</string>
     <string name="l_e47658bc69c6" formatted="false">"Verbinde dich erneut mit Hermes, um diese Unterhaltung zu ändern."</string>
@@ -2632,15 +2632,15 @@
     <string name="l_ead19fb822ee" formatted="false">"Ultraschnell"</string>
     <string name="l_eafb556167bc" formatted="false">"Wird vorgelesen"</string>
     <string name="l_eb0c254ec917" formatted="false">"Dieser Host hat kein sudo. Führe den Installationsbefehl selbst auf dem Host aus."</string>
-    <string name="l_eb20ab3bfc04" formatted="false">"Conduit-Plugin aktualisieren"</string>
+    <string name="l_eb20ab3bfc04" formatted="false">"CollaborativeIA-Plugin aktualisieren"</string>
     <string name="l_eb28210f7a63" formatted="false">"Einfaches ws:// funktioniert für Adressen im Heimnetz und in Tailscale. Ein Server im Internet braucht wss://."</string>
     <string name="l_eb5c5fd780b9" formatted="false">"Dein Sprachserver hat geantwortet, ohne Hermes zu fragen. Prüfe, ob Modelladresse und Schlüssel mit „Einstellungen“ &gt; „Sprachmodus“ &gt; „Local Live“ übereinstimmen, und starte ihn dann neu."</string>
     <string name="l_eb9a4bc1c0c1" formatted="false">"Termin"</string>
-    <string name="l_eba4d104fa2a" formatted="false">"Conduit hat Hermes nicht rechtzeitig erreicht. Tippe, um im Chat zu antworten."</string>
+    <string name="l_eba4d104fa2a" formatted="false">"CollaborativeIA hat Hermes nicht rechtzeitig erreicht. Tippe, um im Chat zu antworten."</string>
     <string name="l_ebb560fedff4" formatted="false">"Für Reverse-Proxys wie Pangolin, Traefik oder nginx, die einen Header prüfen. Wird nur an diesen Server gesendet, über HTTPS."</string>
     <string name="l_ebb617f368dc" formatted="false">"%s entfernen?"</string>
     <string name="l_ebb7e14b1c9c" formatted="false">"Gruppenname"</string>
-    <string name="l_ebd767809c05" formatted="false">"Aktualisiere das Conduit-Plug-in auf deinem Hermes-Host, um Gesundheitsdaten zu teilen."</string>
+    <string name="l_ebd767809c05" formatted="false">"Aktualisiere das CollaborativeIA-Plug-in auf deinem Hermes-Host, um Gesundheitsdaten zu teilen."</string>
     <string name="l_ebe9e51ee7ca" formatted="false">"Zu viele Versuche. Warte eine Minute und versuche es erneut."</string>
     <string name="l_ebf9b78344e7" formatted="false">"Teilweise bewölkt"</string>
     <string name="l_ebff91eb0fc5" formatted="false">"Hermes verlangt eine Bestätigung, bevor dieses Modell verwendet wird."</string>
@@ -2665,7 +2665,7 @@
     <string name="l_ed642ee377f9" formatted="false">"Passwortmanager"</string>
     <string name="l_ed73a79fbd35" formatted="false">"Gib die Kartennummer ein."</string>
     <string name="l_ed7acbbe5b24" formatted="false">"Dieser Feed ist auf seinem Host nicht mehr vorhanden."</string>
-    <string name="l_ed89630c4cb5" formatted="false">"Conduit sendet die von dir gewählten Gesundheitsdaten Ende-zu-Ende-verschlüsselt an das Profil %1$s auf %2$s. Sie laufen nie über das Mitteilungs-Relay von Conduit, und der Entwickler von Conduit kann sie nicht sehen."</string>
+    <string name="l_ed89630c4cb5" formatted="false">"CollaborativeIA sendet die von dir gewählten Gesundheitsdaten Ende-zu-Ende-verschlüsselt an das Profil %1$s auf %2$s. Sie laufen nie über das Mitteilungs-Relay von CollaborativeIA, und der Entwickler von CollaborativeIA kann sie nicht sehen."</string>
     <string name="l_ed9b6e3eb7af" formatted="false">"Nach einem Neustart"</string>
     <string name="l_eda498e89212_one" formatted="false">"%s Zeile anzeigen"</string>
     <string name="l_eda498e89212_other" formatted="false">"Alle %s Zeilen anzeigen"</string>
@@ -2703,7 +2703,7 @@
     <string name="l_f0bfa63a41ed" formatted="false">"Verbinde dich mit Hermes, um seine Apps zu verwalten."</string>
     <string name="l_f0d34fcb855e" formatted="false">"Foto festgelegt"</string>
     <string name="l_f0d8b2adf36b" formatted="false">"Den letzten Austausch zwischen Nutzer und Assistent entfernen"</string>
-    <string name="l_f0e38fba35f3" formatted="false">"Conduit auf deinem Computer kann diesem Telefon seine Hermes-Anmeldungen senden, für dieses Telefon versiegelt, damit niemand dazwischen sie lesen kann."</string>
+    <string name="l_f0e38fba35f3" formatted="false">"CollaborativeIA auf deinem Computer kann diesem Telefon seine Hermes-Anmeldungen senden, für dieses Telefon versiegelt, damit niemand dazwischen sie lesen kann."</string>
     <string name="l_f0eb2b1f5ea4" formatted="false">"Aufgaben"</string>
     <string name="l_f1109d3dbc3c" formatted="false">"Zuletzt verwendet"</string>
     <string name="l_f154994af814" formatted="false">"Du hast sie ohne Antwort geschlossen"</string>
@@ -2712,10 +2712,10 @@
     <string name="l_f169a8ba960a" formatted="false">"Vorlagen"</string>
     <string name="l_f18d1683ef56" formatted="false">"Gesunken von %s"</string>
     <string name="l_f1bb84b40649" formatted="false">"Am wenigsten genutzt zuerst"</string>
-    <string name="l_f1de8beca8bc" formatted="false">"Conduit konnte dein Hermes-Dashboard nicht erreichen. Prüfe die Netzwerkverbindung dieses Geräts und ob das Dashboard läuft."</string>
+    <string name="l_f1de8beca8bc" formatted="false">"CollaborativeIA konnte dein Hermes-Dashboard nicht erreichen. Prüfe die Netzwerkverbindung dieses Geräts und ob das Dashboard läuft."</string>
     <string name="l_f2151bf6f4c1" formatted="false">"Gedächtnis, Komprimierung und Unteragenten"</string>
-    <string name="l_f226bef92420" formatted="false">"Tippe, um sie in Conduit anzusehen."</string>
-    <string name="l_f25178a76077" formatted="false">"Pausiert: Aktualisiere das Conduit-Plug-in auf diesem Host, um deinen Kalender und den iPhone-Status zu teilen."</string>
+    <string name="l_f226bef92420" formatted="false">"Tippe, um sie in CollaborativeIA anzusehen."</string>
+    <string name="l_f25178a76077" formatted="false">"Pausiert: Aktualisiere das CollaborativeIA-Plug-in auf diesem Host, um deinen Kalender und den iPhone-Status zu teilen."</string>
     <string name="l_f264604373df" formatted="false">"Im Hintergrund"</string>
     <string name="l_f27a59a10c21" formatted="false">"Es konnte nicht gewählt werden, wer antwortet, daher antworten alle."</string>
     <string name="l_f2aab6bb5bb7" formatted="false">"Dein Sprachserver konnte die Antwort nicht sprechen."</string>
@@ -2729,7 +2729,7 @@
     <string name="l_f341ad9a2b93" formatted="false">"Merken"</string>
     <string name="l_f3624da2d495" formatted="false">"Die Einstellungen des Raums haben sich geändert."</string>
     <string name="l_f3711784577f" formatted="false">"Wahl der Anmeldemethode"</string>
-    <string name="l_f386ee535d29" formatted="false">"Dieses Dashboard verwendet die Anmeldung im Browser. Conduit öffnet die Anmeldeseite, sobald du zum Anmeldebildschirm zurückkehrst."</string>
+    <string name="l_f386ee535d29" formatted="false">"Dieses Dashboard verwendet die Anmeldung im Browser. CollaborativeIA öffnet die Anmeldeseite, sobald du zum Anmeldebildschirm zurückkehrst."</string>
     <string name="l_f39333badc61" formatted="false">"Grenzen und Laufzeit-Standards für dieses Profil. Die meisten Profile müssen hier nie etwas ändern."</string>
     <string name="l_f39634c38877" formatted="false">"Du hast zugestimmt"</string>
     <string name="l_f397c331a5f1" formatted="false">"Der Job ist gespeichert, aber nicht seine erweiterten Einstellungen: %s"</string>
@@ -2743,7 +2743,7 @@
     <string name="l_f4847a7718a7" formatted="false">"In seinem Chat"</string>
     <string name="l_f48b22222c23" formatted="false">"Dieses Gerät kann keine Codes scannen. Gib die Adresse stattdessen ein oder füge sie ein."</string>
     <string name="l_f4c61aa67290" formatted="false">"Diktieren benötigt Zugriff auf Mikrofon und Spracherkennung. Du kannst ihn in den Einstellungen erlauben."</string>
-    <string name="l_f4d1e555da57" formatted="false">"Während eines %1$s-Anrufs sendet Conduit dein Mikrofon-Audio, das Transkript sowie den Kontext und die Tool-Ergebnisse, die Hermes hinzufügt, an %2$s. Es gelten deren Nutzungsbedingungen und Datenschutzrichtlinie."</string>
+    <string name="l_f4d1e555da57" formatted="false">"Während eines %1$s-Anrufs sendet CollaborativeIA dein Mikrofon-Audio, das Transkript sowie den Kontext und die Tool-Ergebnisse, die Hermes hinzufügt, an %2$s. Es gelten deren Nutzungsbedingungen und Datenschutzrichtlinie."</string>
     <string name="l_f4e2c47048f1" formatted="false">"Verbindung testen, Fehler beheben oder ändern"</string>
     <string name="l_f50ef880a65e" formatted="false">"Image für das Terminal-Backend Singularity."</string>
     <string name="l_f53cfc74c3e1" formatted="false">"Jedes Pfadpräfix, das dein Proxy nutzt."</string>
@@ -2752,10 +2752,10 @@
     <string name="l_f5a593827514" formatted="false">"Hermes gibt dein Master-Passwort an %s auf seinem Computer weiter und vergisst es. Es wird nie gespeichert, protokolliert oder dem Modell gezeigt."</string>
     <string name="l_f5add37aec7d" formatted="false">"Ich habe bereits eine Domain oder einen Reverse-Proxy"</string>
     <string name="l_f5b6dc8441e8" formatted="false">"Deine Organisation verwaltet diese Schalter."</string>
-    <string name="l_f5c00d81dc28" formatted="false">"Für Fotos und Videos braucht Conduit Zugriff auf die Kamera. Du kannst ihn in den Einstellungen erlauben."</string>
+    <string name="l_f5c00d81dc28" formatted="false">"Für Fotos und Videos braucht CollaborativeIA Zugriff auf die Kamera. Du kannst ihn in den Einstellungen erlauben."</string>
     <string name="l_f5c8d04f7345" formatted="false">"Lass einen delegierten Agenten eigene Delegierte starten und koordinieren, bis zur obigen Tiefe."</string>
     <string name="l_f5d332a557db" formatted="false">"„In jedem Chat zeigen“ zeigt das Denken von Hermes in jedem Chat. „Auf Anfrage“ blendet es aus, mit „Denkprozess anzeigen“ im Menü eines Durchlaufs und im ⋯ einer Antwort. „Aus“ blendet es überall aus."</string>
-    <string name="l_f5d8e220d146" formatted="false">"Conduit fordert dich nie auf, einen öffentlichen Port direkt freizugeben, Firewall-Regeln anzulegen oder Zertifikatsprüfungen zu umgehen."</string>
+    <string name="l_f5d8e220d146" formatted="false">"CollaborativeIA fordert dich nie auf, einen öffentlichen Port direkt freizugeben, Firewall-Regeln anzulegen oder Zertifikatsprüfungen zu umgehen."</string>
     <string name="l_f673e54ed40e" formatted="false">"Qwen Live hat die Verbindung abgelehnt: %s"</string>
     <string name="l_f6848cde484b" formatted="false">"Wartet auf dich. Zum Antworten den Chat öffnen."</string>
     <string name="l_f695225272e0" formatted="false">"Qwen Live ist auf diesem Hermes-Server nicht verfügbar: %s"</string>
@@ -2780,17 +2780,17 @@
     <string name="l_f8a97c7d230f" formatted="false">"des Fensters belegt"</string>
     <string name="l_f8ca9098aaeb" formatted="false">"Hermes möchte einen Kontakt ändern"</string>
     <string name="l_f8f8163dcf4b" formatted="false">"Aktuellen Sitzungsstatus anzeigen"</string>
-    <string name="l_f90ae3d712f7" formatted="false">"Conduit ist gerade nicht mit Hermes verbunden. Die Verbindung wird automatisch wiederhergestellt – versuche es gleich noch einmal."</string>
+    <string name="l_f90ae3d712f7" formatted="false">"CollaborativeIA ist gerade nicht mit Hermes verbunden. Die Verbindung wird automatisch wiederhergestellt – versuche es gleich noch einmal."</string>
     <string name="l_f9197b55df13" formatted="false">"Frage zu diesem Foto"</string>
     <string name="l_f922f483c919" formatted="false">"Dieses Konto trennen?"</string>
-    <string name="l_f92607d1cefd" formatted="false">"Conduit installiert oder konfiguriert Tailscale nie und geht von keiner Adresse und keinem Port aus – Hermes sagt dir, was du verwenden sollst."</string>
+    <string name="l_f92607d1cefd" formatted="false">"CollaborativeIA installiert oder konfiguriert Tailscale nie und geht von keiner Adresse und keinem Port aus – Hermes sagt dir, was du verwenden sollst."</string>
     <string name="l_f92e7fa78a7e" formatted="false">"Berichte vollständig öffnen"</string>
     <string name="l_f9312169efb2" formatted="false">"Angeheftet"</string>
     <string name="l_f94225dae379" formatted="false">"Ausweisdokumente"</string>
     <string name="l_f9442961fd8c" formatted="false">"Chats archivieren, die eine Weile niemand angefasst hat. Angeheftete Chats bleiben, und nichts wird gelöscht."</string>
-    <string name="l_f9504a1a3370" formatted="false">"Neuer Bot"</string>
-    <string name="l_f9765235a857" formatted="false">"Wie im Bot-Chat"</string>
-    <string name="l_f98f1e90a700" formatted="false">"Conduit konnte dieses Bild nicht lesen. „Hermes zum Bildschirm fragen“ benötigt ein Bildschirmfoto oder ein anderes Bild."</string>
+    <string name="l_f9504a1a3370" formatted="false">"Neuer Agent"</string>
+    <string name="l_f9765235a857" formatted="false">"Wie im Agent-Chat"</string>
+    <string name="l_f98f1e90a700" formatted="false">"CollaborativeIA konnte dieses Bild nicht lesen. „Hermes zum Bildschirm fragen“ benötigt ein Bildschirmfoto oder ein anderes Bild."</string>
     <string name="l_f9a0ebd4c8a8" formatted="false">"Keine Sitzungen"</string>
     <string name="l_f9cf0fb32204" formatted="false">"Hermes deine HTTPS-Adresse bestätigen lassen"</string>
     <string name="l_f9d504bc5c82" formatted="false">"Dateien, Seiten und Links aus diesem Chat erscheinen hier, sobald Hermes ihn gespeichert hat."</string>
@@ -2820,7 +2820,7 @@
     <string name="l_fbe3c91cce47_one" formatted="false">"Nach %s Mitteilung, die du liegen gelassen hast"</string>
     <string name="l_fbe3c91cce47_other" formatted="false">"Nach %s Mitteilungen, die du liegen gelassen hast"</string>
     <string name="l_fbff21361afe" formatted="false">"Außerdem: %s"</string>
-    <string name="l_fc14dc3255b8" formatted="false">"%s erledigt alles selbst im Bot-Chat. Arbeit, die schon läuft, geht weiter."</string>
+    <string name="l_fc14dc3255b8" formatted="false">"%s erledigt alles selbst im Agent-Chat. Arbeit, die schon läuft, geht weiter."</string>
     <string name="l_fc1526abf2f0" formatted="false">"Gemini Live ist auf diesem Hermes-Server nicht verfügbar."</string>
     <string name="l_fc25b103d7c5" formatted="false">"Keine passenden Konnektoren"</string>
     <string name="l_fc356cd01600" formatted="false">"Deine Unterhaltung geht auch im Chat weiter. „Schließen“ beendet diese Sprachsitzung."</string>
@@ -2852,8 +2852,8 @@
     <string name="l_feb5bead8e90_other" formatted="false">"Noch %s"</string>
     <string name="l_feb6253f94e6" formatted="false">"Du kennst den Dashboard-Port."</string>
     <string name="l_febf99538481" formatted="false">"%s hat herausgefunden"</string>
-    <string name="l_fef65d00fb30" formatted="false">"Eine Anmeldung über den Systembrowser verwendet den Authorization-Header selbst, daher fehlt dieser bei ihren Anfragen. Hinter einem Proxy, der diesen Header braucht, melde dich mit einem Passwort an oder setze HERMES_DASHBOARD_SESSION_TOKEN auf dem Hermes-Host, dann fragt Conduit stattdessen nach diesem Token."</string>
-    <string name="l_feff708248d9" formatted="false">"Bot anrufen"</string>
+    <string name="l_fef65d00fb30" formatted="false">"Eine Anmeldung über den Systembrowser verwendet den Authorization-Header selbst, daher fehlt dieser bei ihren Anfragen. Hinter einem Proxy, der diesen Header braucht, melde dich mit einem Passwort an oder setze HERMES_DASHBOARD_SESSION_TOKEN auf dem Hermes-Host, dann fragt CollaborativeIA stattdessen nach diesem Token."</string>
+    <string name="l_feff708248d9" formatted="false">"Agent anrufen"</string>
     <string name="l_ff1937b7c565" formatted="false">"Profil %s"</string>
     <string name="l_ff4fc0276e96" formatted="false">"Profil"</string>
     <string name="l_ff7613e54fc9" formatted="false">"Allgemein"</string>

@@ -432,8 +432,8 @@ class AssistantActivity : FragmentActivity() {
         unlocking = true
         lifecycleScope.launch {
             try {
-                val ok = AssistantActivityTestHooks.biometric?.invoke(this@AssistantActivity, tr("Unlock Conduit"))
-                    ?: BiometricAuth.authenticate(this@AssistantActivity, tr("Unlock Conduit"))
+                val ok = AssistantActivityTestHooks.biometric?.invoke(this@AssistantActivity, tr("Unlock CollaborativeIA"))
+                    ?: BiometricAuth.authenticate(this@AssistantActivity, tr("Unlock CollaborativeIA"))
                 if (ok) {
                     app?.let { c -> c.appLock.unlocked(); c.credentialStore.load()?.let { c.connection.resumeSaved(it); c.phoneSyncController.onAppOpened() } }
                     proceedAfterGate()
@@ -465,7 +465,7 @@ class AssistantActivity : FragmentActivity() {
                 throw e
             } catch (t: Throwable) {
                 loadingConversation = false
-                errorMessage = t.message ?: tr("Conduit couldn't open the assistant chat.")
+                errorMessage = t.message ?: tr("CollaborativeIA couldn't open the assistant chat.")
             }
         }
     }
@@ -537,7 +537,7 @@ class AssistantActivity : FragmentActivity() {
             val owned = AtomicReference<Attachment?>(null)
             try {
                 val shot = contextStore?.copyScreenshot(token.orEmpty())
-                if (shot == null) { errorMessage = tr("Conduit couldn't prepare that screenshot."); onError(); return@launch }
+                if (shot == null) { errorMessage = tr("CollaborativeIA couldn't prepare that screenshot."); onError(); return@launch }
                 val staged = try {
                     withContext(Dispatchers.IO) {
                         val result = stageScreenshot(shot)
@@ -566,7 +566,7 @@ class AssistantActivity : FragmentActivity() {
                 if (delivered.await()) {
                     onSent()
                 } else {
-                    errorMessage = current.chat.state.value.error ?: tr("Conduit couldn't prepare that screenshot.")
+                    errorMessage = current.chat.state.value.error ?: tr("CollaborativeIA couldn't prepare that screenshot.")
                     onError()
                 }
             } finally {
@@ -585,10 +585,10 @@ class AssistantActivity : FragmentActivity() {
         try {
             val out = ByteArrayOutputStream()
             if (scaled.compress(Bitmap.CompressFormat.JPEG, SCREENSHOT_QUALITY, out)) AttachmentStaging.stageScreenshot(applicationContext, out.toByteArray(), "assistant-screenshot.jpg")
-            else StageResult.Failed(tr("Conduit couldn't prepare that screenshot."))
+            else StageResult.Failed(tr("CollaborativeIA couldn't prepare that screenshot."))
         } finally { if (scaled !== bitmap) scaled.recycle() }
     } catch (_: Throwable) {
-        StageResult.Failed(tr("Conduit couldn't prepare that screenshot."))
+        StageResult.Failed(tr("CollaborativeIA couldn't prepare that screenshot."))
     }
 
     internal fun openInConduit() = openConduit(startVoiceCall = false)

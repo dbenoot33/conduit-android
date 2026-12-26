@@ -128,7 +128,7 @@ class SignInViewModelTest {
     fun `AccessDenied says the server refused this device`() {
         assertTrue(
             SignInViewModel.messageFor(AuthError.AccessDenied)
-                .startsWith("Conduit reached the server, but it refused this device."),
+                .startsWith("CollaborativeIA reached the server, but it refused this device."),
         )
     }
 
@@ -989,7 +989,7 @@ class SignInViewModelTest {
 
         assertNull(vm.state.value.edgeBrowserUrl)
         assertEquals(
-            "This dashboard asks for sign-in through its sign-in service, which Conduit cannot open yet.",
+            "This dashboard asks for sign-in through its sign-in service, which CollaborativeIA cannot open yet.",
             vm.state.value.error,
         )
     }
@@ -1046,7 +1046,7 @@ class SignInViewModelTest {
         val vm = SignInViewModel(conn, auth)
         vm.onUrlChange("https://dash.example"); vm.checkUrl(); advanceUntilIdle()
         assertEquals(SignInStep.Url, vm.state.value.step)
-        assertEquals("This dashboard offers no sign-in Conduit can use.", vm.state.value.error)
+        assertEquals("This dashboard offers no sign-in CollaborativeIA can use.", vm.state.value.error)
         assertEquals(0, conn.signInCalls)
     }
 

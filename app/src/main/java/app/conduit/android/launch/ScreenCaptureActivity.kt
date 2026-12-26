@@ -97,7 +97,7 @@ object AskScreenIntent {
     }
 
     internal fun unreadableImageMessage(): String =
-        tr("Conduit couldn't read that image. Ask Hermes About Screen needs a screenshot or another image.")
+        tr("CollaborativeIA couldn't read that image. Ask Hermes About Screen needs a screenshot or another image.")
 
     /** Copies an external `content://` image URI under the composer byte limit and stages it via [AttachmentStaging.stageScreenshot]. */
     internal fun stageContentUri(
@@ -204,7 +204,7 @@ class ScreenCaptureActivity : ComponentActivity() {
         val app = application as? ConduitApp
         val signedIn = signedInOverride ?: (app != null && (app.connection.savedCredentials() != null || app.credentialStore.load() != null))
         if (!signedIn) {
-            Toast.makeText(applicationContext, tr("Conduit isn't signed in. Sign in to Conduit first, then try again."), Toast.LENGTH_LONG).show()
+            Toast.makeText(applicationContext, tr("CollaborativeIA isn't signed in. Sign in to CollaborativeIA first, then try again."), Toast.LENGTH_LONG).show()
             return finishNoAnimation()
         }
 

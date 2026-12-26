@@ -44,7 +44,7 @@ data class SpeechServerStatus(
     companion object {
         /** iOS `SpeechServerStatus.pluginMissingReason`, verbatim. */
         val pluginMissingReason: String
-            get() = tr("Update the Conduit plugin on your Hermes host to use your own speech server.")
+            get() = tr("Update the CollaborativeIA plugin on your Hermes host to use your own speech server.")
 
         /** The plugin isn't on the host (iOS `SpeechServerStatus.pluginMissing`). */
         fun pluginMissing(): SpeechServerStatus = SpeechServerStatus(

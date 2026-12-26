@@ -249,7 +249,7 @@ fun HelpPrivacyScreen(
         subtitle = trf("v%s", version),
         onBack = onBack,
         anchorItemKeys = mapOf(
-            tr("Hermes Conduit") to "about-app",
+            tr("Hermes CollaborativeIA") to "about-app",
             tr("Data handling") to "data-handling",
             tr("Links") to "links",
             tr("Open source") to "open-source",
@@ -257,7 +257,7 @@ fun HelpPrivacyScreen(
         ),
     ) {
         item(key = "about-app") {
-            ConduitSectionHeader(title = tr("Hermes Conduit"), horizontalPadding = 0.dp)
+            ConduitSectionHeader(title = tr("Hermes CollaborativeIA"), horizontalPadding = 0.dp)
             ConduitSettingsCard(modifier = Modifier.fillMaxWidth()) {
                 Column(modifier = Modifier.fillMaxWidth()) {
                     Text(
@@ -283,8 +283,8 @@ fun HelpPrivacyScreen(
                         .padding(14.dp),
                     verticalArrangement = Arrangement.spacedBy(10.dp),
                 ) {
-                    Footnote(tr("Conduit connects to the dashboard and gateway you configure. Conversations and attachments are handled by that Hermes installation."))
-                    Footnote(tr("Conduit keeps your Chats lists, recent conversations and what each screen last showed on this device, so it opens straight to them while it connects. Each dashboard keeps its own until you sign out of it or remove it."))
+                    Footnote(tr("CollaborativeIA connects to the dashboard and gateway you configure. Conversations and attachments are handled by that Hermes installation."))
+                    Footnote(tr("CollaborativeIA keeps your Chats lists, recent conversations and what each screen last showed on this device, so it opens straight to them while it connects. Each dashboard keeps its own until you sign out of it or remove it."))
                     ConduitAccentButton(
                         label = if (deleted) tr("Saved Chats Deleted") else tr("Delete Saved Chats"),
                         icon = Icons.Rounded.DeleteOutline,
@@ -323,11 +323,11 @@ fun HelpPrivacyScreen(
                         .padding(14.dp),
                     verticalArrangement = Arrangement.spacedBy(10.dp),
                 ) {
-                    Footnote(tr("Conduit for Android is based on Hermes Conduit for iOS by kaishi00, © 2026 kaishi00, used under the MIT License. The permission notice must stay with copies of it, and it is printed in full in the notice page linked below."))
-                    Footnote(tr("The line icons follow the Lucide set (ISC License). Conduit also uses open-source libraries, including Jetpack Compose, OkHttp, Coil, Tink and Firebase Cloud Messaging, under the Apache License 2.0."))
+                    Footnote(tr("CollaborativeIA for Android is based on Hermes CollaborativeIA for iOS by kaishi00, © 2026 kaishi00, used under the MIT License. The permission notice must stay with copies of it, and it is printed in full in the notice page linked below."))
+                    Footnote(tr("The line icons follow the Lucide set (ISC License). CollaborativeIA also uses open-source libraries, including Jetpack Compose, OkHttp, Coil, Tink and Firebase Cloud Messaging, under the Apache License 2.0."))
                     LinkRow(tr("License notices"), NOTICE_URL)
                     ConduitHairlineDivider(insetStart = 4.dp, insetEnd = 4.dp)
-                    LinkRow(tr("Hermes Conduit for iOS"), IOS_GITHUB_URL)
+                    LinkRow(tr("Hermes CollaborativeIA for iOS"), IOS_GITHUB_URL)
                 }
             }
         }
@@ -340,7 +340,7 @@ fun HelpPrivacyScreen(
                         .fillMaxWidth()
                         .padding(14.dp),
                 ) {
-                    Footnote(tr("Hermes Conduit is an independent client and is not affiliated with or endorsed by Nous Research. © 2026 Hermes Conduit."))
+                    Footnote(tr("Hermes CollaborativeIA is an independent client and is not affiliated with or endorsed by Nous Research. © 2026 Hermes CollaborativeIA."))
                 }
             }
         }
@@ -349,7 +349,7 @@ fun HelpPrivacyScreen(
     if (confirming) {
         ConfirmationDialog(
             title = tr("Delete the chats saved on this device?"),
-            message = tr("This deletes the saved Chats lists, conversation copies, pictures, command notes and what each screen last showed, for every dashboard. Nothing changes on Hermes, and Conduit saves them again as you use it, except the command notes, which Hermes doesn't keep."),
+            message = tr("This deletes the saved Chats lists, conversation copies, pictures, command notes and what each screen last showed, for every dashboard. Nothing changes on Hermes, and CollaborativeIA saves them again as you use it, except the command notes, which Hermes doesn't keep."),
             confirmLabel = tr("Delete Saved Chats"),
             isDestructive = true,
             onConfirm = {
@@ -421,7 +421,7 @@ fun ConnectionSettingsScreen(
                 ConduitSettingsCard(modifier = Modifier.fillMaxWidth()) {
                     SettingsToggleRow(
                         title = tr("Use biometrics"),
-                        subtitle = tr("Your fingerprint, face or screen lock unlocks the saved sign-in when Conduit opens."),
+                        subtitle = tr("Your fingerprint, face or screen lock unlocks the saved sign-in when CollaborativeIA opens."),
                         icon = Icons.Rounded.Fingerprint,
                         iconTint = ConduitColors.Scheduled,
                         checked = useBiometrics,
@@ -466,7 +466,7 @@ fun ConnectionSettingsScreen(
                             onClick = onReconnect,
                             modifier = Modifier.fillMaxWidth(),
                         )
-                        Footnote(tr("Reconnect only reconnects Conduit."))
+                        Footnote(tr("Reconnect only reconnects CollaborativeIA."))
                     }
                 }
             }
@@ -476,7 +476,7 @@ fun ConnectionSettingsScreen(
             InfoSection(tr("Pair a Computer")) {
                 Footnote(pairComputerIntro())
                 ActionButton(tr("Pair a Computer"), ConduitColors.Accent, onClick = onPairComputer)
-                LinkRow(tr("Get Conduit for desktop"), DesktopOffer.DOWNLOAD_URL)
+                LinkRow(tr("Get CollaborativeIA for desktop"), DesktopOffer.DOWNLOAD_URL)
             }
         }
 
@@ -620,7 +620,7 @@ private fun CombineDashboardsCard(dashboards: List<SavedDashboardEntry>, onCombi
             }
         }
         Text(
-            text = tr("Combined dashboards connect when Conduit opens, up to four at a time, and stay connected while you use another one, so switching between them is quick. One that needs you to sign in waits until you open it. Switch on two or more."),
+            text = tr("Combined dashboards connect when CollaborativeIA opens, up to four at a time, and stay connected while you use another one, so switching between them is quick. One that needs you to sign in waits until you open it. Switch on two or more."),
             style = MaterialTheme.typography.bodySmall,
             color = ConduitColors.TextSecondary,
             modifier = Modifier.padding(horizontal = 4.dp),

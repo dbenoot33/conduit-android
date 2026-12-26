@@ -73,4 +73,4 @@ class HermesCallsApi(private val request: DashboardRequest) : CallsBackend {
 }
 
 /** The host answered in a way this build can't read (iOS `HermesCallsError.malformed`). */
-class HermesCallsMalformed : IOException(tr("Hermes answered in a way this version of Conduit doesn't understand. Update Conduit and try again."))
+class HermesCallsMalformed : IOException(tr("Hermes answered in a way this version of CollaborativeIA doesn't understand. Update CollaborativeIA and try again."))

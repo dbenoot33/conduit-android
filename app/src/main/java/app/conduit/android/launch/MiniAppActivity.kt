@@ -78,7 +78,7 @@ class MiniAppActivity : Activity() {
         // App Lock guards everything the agent wrote, checked against the
         // dashboard the app was saved on, not only the active one.
         if (raiseLockFor(record)) {
-            Toast.makeText(this, tr("Unlock Conduit, then open the app again"), Toast.LENGTH_LONG).show()
+            Toast.makeText(this, tr("Unlock CollaborativeIA, then open the app again"), Toast.LENGTH_LONG).show()
             startActivity(Intent(this, MainActivity::class.java).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK))
             finishAndRemoveTask()
             return

@@ -140,14 +140,14 @@ internal object LocationSettingsText {
     }
 
     fun pause(p: SyncPause): String = when (p) {
-        SyncPause.SignInRequired -> tr("Paused: sign in to this dashboard again. Location is sent again once you open Conduit.")
-        SyncPause.PluginMissing -> tr("Paused: update the Conduit plugin on this host to share your location.")
+        SyncPause.SignInRequired -> tr("Paused: sign in to this dashboard again. Location is sent again once you open CollaborativeIA.")
+        SyncPause.PluginMissing -> tr("Paused: update the CollaborativeIA plugin on this host to share your location.")
         is SyncPause.PluginOff -> trf("Paused: %s", p.remedy)
         is SyncPause.Refused -> trf("Paused: the host refused location data (%s).", p.detail)
     }
 
     fun consent(profile: String, host: String) =
-        trf("Conduit sends your location, at the detail you choose, to the %s profile on %s, sealed end to end. It never goes through Conduit's notification relay, and Conduit's developer can't see it.", profile, host)
+        trf("CollaborativeIA sends your location, at the detail you choose, to the %s profile on %s, sealed end to end. It never goes through CollaborativeIA's notification relay, and CollaborativeIA's developer can't see it.", profile, host)
 }
 
 /**
@@ -319,7 +319,7 @@ fun LocationSettingsScreen(onBack: () -> Unit) {
         if (ui.access == LocationFixProvider.Access.NONE && settings.isOn) {
             item(key = "loc-access-off") {
                 SettingsNoticeBanner(
-                    message = tr("Location is off for Conduit on this phone."),
+                    message = tr("Location is off for CollaborativeIA on this phone."),
                     isError = true,
                     trailing = {
                         ConduitAccentButton(
@@ -426,7 +426,7 @@ fun LocationSettingsScreen(onBack: () -> Unit) {
             ) {
                 SettingsToggleRow(
                     title = tr("In the background"),
-                    subtitle = tr("On Android this sends a position when you open Conduit. It doesn't follow you in the background or notice saved places yet; with location allowed all the time, Walking past can notice shops near you."),
+                    subtitle = tr("On Android this sends a position when you open CollaborativeIA. It doesn't follow you in the background or notice saved places yet; with location allowed all the time, Walking past can notice shops near you."),
                     checked = settings.background,
                     onCheckedChange = { on ->
                         if (on) requestLayer("background") else controller.setLayer(background = false)
@@ -439,7 +439,7 @@ fun LocationSettingsScreen(onBack: () -> Unit) {
                 }
                 if (settings.background && settings.backgroundPrecision == LocationPrecision.PRECISE && !ui.backgroundGranted) {
                     SettingsNoticeBanner(
-                        message = tr("Walking past notices shops near you only when Android lets Conduit use your location all the time. On the next screen, choose “Allow all the time” for location."),
+                        message = tr("Walking past notices shops near you only when Android lets CollaborativeIA use your location all the time. On the next screen, choose “Allow all the time” for location."),
                     )
                     ConduitAccentButton(
                         label = tr("Allow location all the time"),

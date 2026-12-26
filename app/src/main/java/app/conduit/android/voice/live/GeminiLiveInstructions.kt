@@ -66,7 +66,7 @@ object GeminiLiveInstructions {
             LiveSearch.None -> "You have no web search. A question that needs current information from the web (weather, news, prices) is work for Hermes: offer to ask it."
         }
         val base = """
-You are the voice of the user's Hermes agent, speaking with them through the Conduit Android app. This is speech, not text: talk naturally, in full spoken sentences.
+You are the voice of the user's Hermes agent, speaking with them through the CollaborativeIA Android app. This is speech, not text: talk naturally, in full spoken sentences.
 ${answerLength.instructions()}
 Never speak while the user is speaking. If they interrupt you, stop and listen. If you have nothing useful to add, stay silent rather than filling the pause.
 Answer quick questions yourself. $lookups $TOOL_RUN
@@ -121,7 +121,7 @@ When the user says goodbye to you, or asks to end, hang up or close the call, sa
     /** iOS `LiveVoiceLanguage.rule`: stated last, since a rule stated only before English text loses. */
     fun languageRule(languageName: String?): String {
         val follow = "If the user speaks to you in another language, or asks you to switch, use theirs from then on, for the rest of the call."
-        val hold = "This holds whatever language these instructions, the persona, Hermes' replies or Conduit's notes are in: put what they say into the call's language."
+        val hold = "This holds whatever language these instructions, the persona, Hermes' replies or CollaborativeIA's notes are in: put what they say into the call's language."
         return if (languageName.isNullOrEmpty()) "\nLanguage: answer in the language the user speaks to you. $follow $hold"
         else "\nLanguage: speak $languageName, the user's language, from your first words, the call's opening included. $follow $hold"
     }

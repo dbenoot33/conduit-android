@@ -239,7 +239,7 @@ data class BotScreenUse(
             if (of.isChat(openChat)) return tr("this chat")
             return when {
                 of.kind == "workstream" && of.ref.isNotEmpty() -> of.ref
-                of.kind == "bot_chat" -> tr("the Bot Chat")
+                of.kind == "bot_chat" -> tr("the Agent Chat")
                 else -> of.title.ifEmpty { tr("another chat") }
             }
         }

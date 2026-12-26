@@ -105,7 +105,7 @@ internal fun ImagePasteField(
         val images = clip?.run { (0 until itemCount).mapNotNull { getItemAt(it).uri } }.orEmpty()
             .filter { it.scheme == ContentResolver.SCHEME_CONTENT }
         if (images.isEmpty()) {
-            reportProblem(tr("Conduit couldn't read that image. Try copying it again."))
+            reportProblem(tr("CollaborativeIA couldn't read that image. Try copying it again."))
         } else {
             takeImages(images) {}
         }

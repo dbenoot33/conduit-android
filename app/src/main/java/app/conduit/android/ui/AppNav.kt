@@ -448,7 +448,7 @@ fun AppNav(
     var startingCallBot by remember { mutableStateOf(false) }
     fun showCallBotError(alreadyInCall: Boolean) {
         val msg = if (alreadyInCall) tr("There's already a call on. End it, then call again.")
-        else tr("Conduit couldn't start the call. Try again.")
+        else tr("CollaborativeIA couldn't start the call. Try again.")
         Toast.makeText(app, msg, Toast.LENGTH_SHORT).show()
     }
     LaunchedEffect(signedInRoute) {
@@ -668,7 +668,7 @@ fun AppNav(
                         false
                     }
                     if (ok) switchedProfile = true
-                    else toast(tr("Conduit could not open the profile the shortcut asked for, so the screenshot is in this one."))
+                    else toast(tr("CollaborativeIA could not open the profile the shortcut asked for, so the screenshot is in this one."))
                 }
             }
             if (!isStillValid()) {
@@ -824,7 +824,7 @@ fun AppNav(
             delay(ScreenQuestionPolicy.LAUNCH_WINDOW_MS - (System.currentTimeMillis() - waiting.request.enqueuedAtMs))
             if (connection.state.value == SocketState.Open) return@collectLatest
             screenshotNotice =
-                tr("Conduit couldn't reach Hermes. Your screenshot is kept and will be attached to a chat when Hermes is back.")
+                tr("CollaborativeIA couldn't reach Hermes. Your screenshot is kept and will be attached to a chat when Hermes is back.")
         }
     }
 
@@ -1472,7 +1472,7 @@ fun AppNav(
             val botProfile = entry.arguments?.getString(ARG_PROFILE).orEmpty()
             val ctx = LocalContext.current
             val botsVm: BotsViewModel = viewModel(
-                key = "bot-editor-$botProfile",
+                key = "agent-editor-$botProfile",
                 factory = viewModelFactory {
                     initializer {
                         at.far?.let { farBotsViewModel(app, it) } ?: BotsViewModel(
@@ -2326,10 +2326,10 @@ private const val ROUTE_WORKSPACE = "workspace?$ARG_PATH={$ARG_PATH}&$ARG_PROFIL
 private const val ROUTE_ARTIFACTS = "artifacts?$ARG_SESSIONS={$ARG_SESSIONS}&$ARG_FOLDER={$ARG_FOLDER}&$ARG_PROFILE={$ARG_PROFILE}"
 private const val ROUTE_HOSTED_APPS = "hosted-apps?$ARG_SUGGESTED={$ARG_SUGGESTED}&$ARG_PROFILE={$ARG_PROFILE}"
 private const val ROUTE_CHAT_IN_FOLDER = "project-chat?$ARG_CWD={$ARG_CWD}&$ARG_PROFILE={$ARG_PROFILE}"
-private const val ROUTE_BOT_EDITOR = "bot-editor/{$ARG_PROFILE}"
-private const val ROUTE_BOT_WORK_SETTINGS = "bot-work-settings/{$ARG_PROFILE}?$ARG_NAME={$ARG_NAME}"
-private const val ROUTE_WORK_WATCH_MODEL = "bot-work-watch-model/{$ARG_PROFILE}"
-private const val ROUTE_BOT_SCREEN = "bot-screen/{$ARG_PROFILE}"
+private const val ROUTE_BOT_EDITOR = "agent-editor/{$ARG_PROFILE}"
+private const val ROUTE_BOT_WORK_SETTINGS = "agent-work-settings/{$ARG_PROFILE}?$ARG_NAME={$ARG_NAME}"
+private const val ROUTE_WORK_WATCH_MODEL = "agent-work-watch-model/{$ARG_PROFILE}"
+private const val ROUTE_BOT_SCREEN = "agent-screen/{$ARG_PROFILE}"
 private fun chatViewModelFactory(create: () -> ChatViewModel) =
     viewModelFactory { initializer { create() } }
 

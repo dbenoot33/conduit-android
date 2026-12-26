@@ -118,14 +118,14 @@ internal object HealthSettingsText {
     }
 
     fun pause(p: SyncPause): String = when (p) {
-        SyncPause.SignInRequired -> tr("Paused: sign in to this dashboard again. Health data is sent again once you open Conduit.")
-        SyncPause.PluginMissing -> tr("Update the Conduit plugin on your Hermes host to share health data.")
+        SyncPause.SignInRequired -> tr("Paused: sign in to this dashboard again. Health data is sent again once you open CollaborativeIA.")
+        SyncPause.PluginMissing -> tr("Update the CollaborativeIA plugin on your Hermes host to share health data.")
         is SyncPause.PluginOff -> trf("Paused: %s", p.remedy)
         is SyncPause.Refused -> trf("Paused: the host refused health data (%s).", p.detail)
     }
 
     fun consent(profile: String, host: String) =
-        trf("Conduit sends the health data you chose to the %s profile on %s, sealed end to end. It never goes through Conduit's notification relay, and Conduit's developer can't see it.", profile, host)
+        trf("CollaborativeIA sends the health data you chose to the %s profile on %s, sealed end to end. It never goes through CollaborativeIA's notification relay, and CollaborativeIA's developer can't see it.", profile, host)
 }
 
 /**
@@ -363,7 +363,7 @@ fun HealthSettingsScreen(onBack: () -> Unit) {
                         descriptionOf = { HealthSettingsText.depth(it) },
                         onSelect = { controller.setHistory(it) },
                     )
-                    Footnote(tr("How far back Conduit sends. Older than 30 days needs Health Connect's history permission."))
+                    Footnote(tr("How far back CollaborativeIA sends. Older than 30 days needs Health Connect's history permission."))
                 }
             }
         }
@@ -405,7 +405,7 @@ fun HealthSettingsScreen(onBack: () -> Unit) {
                             modifier = Modifier.fillMaxWidth(),
                         )
                         if (ui.deletePending) {
-                            Footnote(tr("Sharing is off. The host couldn't be reached, so Conduit deletes the data there the next time it connects."))
+                            Footnote(tr("Sharing is off. The host couldn't be reached, so CollaborativeIA deletes the data there the next time it connects."))
                         } else {
                             Footnote(tr("Sharing is off."))
                         }
@@ -469,7 +469,7 @@ fun HealthSettingsScreen(onBack: () -> Unit) {
             },
             text = {
                 Text(
-                    text = tr("Conduit stops sending health data. Delete what the host already has too?"),
+                    text = tr("CollaborativeIA stops sending health data. Delete what the host already has too?"),
                     style = MaterialTheme.typography.bodySmall,
                     color = ConduitColors.TextSecondary,
                 )

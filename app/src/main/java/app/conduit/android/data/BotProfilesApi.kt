@@ -162,7 +162,7 @@ class BotManager(
         serverInjectsProtocol: Boolean,
     ): BotSaveResult {
         val (slug, valid, taken) = newBotSlug(draft.name, roster.map { it.name } + profileNames)
-        if (!valid) return BotSaveResult.Failed(tr("Give the bot a name with at least one letter or number."))
+        if (!valid) return BotSaveResult.Failed(tr("Give the agent a name with at least one letter or number."))
         if (taken) return BotSaveResult.Failed(trf("A profile named %s already exists.", slug))
         // The face New Bot showed, taken before anything waits.
         val face = draft.face ?: nextStarterFace(roster)
@@ -177,7 +177,7 @@ class BotManager(
         } catch (e: CancellationException) {
             throw e
         } catch (e: Exception) {
-            return BotSaveResult.Failed(trf("Could not create the bot: %s", dashboardErrorMessage(e)))
+            return BotSaveResult.Failed(trf("Could not create the agent: %s", dashboardErrorMessage(e)))
         }
         // The picture goes first so ui_meta only claims a photo the asset store holds.
         var photoSaved = true
@@ -229,13 +229,13 @@ class BotManager(
         val needsModel = BotRuntimeCheck.needsModel(api.runtimeCheck(slug))
         val warnings = mutableListOf<String>()
         if (!lookSaved || !photoSaved) {
-            warnings += tr("The bot was created, but its picture or look was not saved. Edit the bot to try again.")
+            warnings += tr("The agent was created, but its picture or look was not saved. Edit the agent to try again.")
         }
         if (!modelPinned) warnings += tr("The model was not saved.")
         if (!capabilitiesSaved) warnings += tr("The skills, tools or MCP choices were not saved.")
         if (!reasoningSaved) warnings += tr("The reasoning was not saved.")
         if (needsModel) {
-            warnings += tr("No model is ready for this bot yet, so it skipped its introduction. Edit the bot and pick a model.")
+            warnings += tr("No model is ready for this agent yet, so it skipped its introduction. Edit the agent and pick a model.")
         }
         return BotSaveResult.Saved(warnings.joinToString(" ").ifEmpty { null }, needsModel)
     }
@@ -323,7 +323,7 @@ class BotManager(
             } catch (e: CancellationException) {
                 throw e
             } catch (e: Exception) {
-                if (!uploaded) return BotSaveResult.Failed(trf("Could not save the bot: %s", dashboardErrorMessage(e)))
+                if (!uploaded) return BotSaveResult.Failed(trf("Could not save the agent: %s", dashboardErrorMessage(e)))
                 // The picture already landed; only the other fields failed.
                 problems += metaNotSaved()
                 if (descriptionChanged || soulChanged) problems += tr("The description or personality was not saved.")
@@ -456,7 +456,7 @@ class BotManager(
         } catch (e: CancellationException) {
             throw e
         } catch (e: Exception) {
-            return trf("Could not duplicate the bot: %s", dashboardErrorMessage(e))
+            return trf("Could not duplicate the agent: %s", dashboardErrorMessage(e))
         }
         // A clone copies the config, not the asset store: the photo is copied
         // first, so the look only claims one the copy holds.

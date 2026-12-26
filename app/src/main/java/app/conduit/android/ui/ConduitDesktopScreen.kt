@@ -56,18 +56,18 @@ fun ConduitDesktopScreen(
     LaunchedEffect(connected) { if (connected) seen = readDesktopSeen() }
     BackHandler(onBack = onBack)
     SettingsSubpageScaffold(
-        title = tr("Conduit for desktop"),
+        title = tr("CollaborativeIA for desktop"),
         onBack = onBack,
         anchorItemKeys = mapOf(
-            tr("Conduit for desktop") to "desktop-about",
+            tr("CollaborativeIA for desktop") to "desktop-about",
             tr("Pair a Computer") to "desktop-pair",
         ),
     ) {
         item(key = "desktop-about") {
-            InfoSection(tr("Conduit for desktop")) {
-                Footnote(tr("The same chats, bots and calls on your Windows PC, Mac or Linux computer, with a coding workspace."))
+            InfoSection(tr("CollaborativeIA for desktop")) {
+                Footnote(tr("The same chats, agents and calls on your Windows PC, Mac or Linux computer, with a coding workspace."))
                 seen?.let {
-                    Footnote(if (it) tr("Conduit for desktop has used this Hermes.") else tr("Conduit for desktop hasn't used this Hermes yet."))
+                    Footnote(if (it) tr("CollaborativeIA for desktop has used this Hermes.") else tr("CollaborativeIA for desktop hasn't used this Hermes yet."))
                 }
                 ShareDesktopLinkButton { shareDesktopLink(context) }
                 LinkRow("hermesconduit.app/desktop", DesktopOffer.DOWNLOAD_URL)
@@ -105,7 +105,7 @@ internal fun ConduitDesktopCard(onRetire: () -> Unit, modifier: Modifier = Modif
         Column(Modifier.padding(start = 16.dp, end = 6.dp, bottom = 14.dp)) {
             Row(verticalAlignment = Alignment.CenterVertically) {
                 Text(
-                    tr("Conduit is on your computer too"),
+                    tr("CollaborativeIA is on your computer too"),
                     style = MaterialTheme.typography.titleSmall,
                     fontWeight = FontWeight.SemiBold,
                     color = ConduitColors.TextPrimary,
@@ -116,7 +116,7 @@ internal fun ConduitDesktopCard(onRetire: () -> Unit, modifier: Modifier = Modif
                 }
             }
             Column(Modifier.padding(end = 10.dp)) {
-                Footnote(tr("The same chats and bots on Windows, Mac or Linux. Once it's installed, pair it from Settings in a few seconds."))
+                Footnote(tr("The same chats and agents on Windows, Mac or Linux. Once it's installed, pair it from Settings in a few seconds."))
                 ShareDesktopLinkButton(Modifier.padding(top = 10.dp)) {
                     shareDesktopLink(context)
                     onRetire()

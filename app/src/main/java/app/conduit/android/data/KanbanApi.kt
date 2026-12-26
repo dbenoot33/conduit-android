@@ -76,14 +76,14 @@ class KanbanApi(private val http: DashboardHttp) {
         KanbanParse.boardInfo(response["board"])
 
     private fun unreadableBoard(): IOException =
-        IOException(tr("Hermes sent a Kanban reply Conduit didn't understand. Updating Hermes and Conduit usually fixes this."))
+        IOException(tr("Hermes sent a Kanban reply CollaborativeIA didn't understand. Updating Hermes and CollaborativeIA usually fixes this."))
 
     suspend fun board(slug: String?): KanbanBoard =
         KanbanParse.board(http.json("GET", "$NAMESPACE/board", boardQuery(slug)))
 
     suspend fun task(id: String, board: String?): KanbanTaskDetail =
         KanbanParse.taskDetail(http.json("GET", "$NAMESPACE/tasks/${pathId(id)}", boardQuery(board)))
-            ?: throw IOException(tr("Hermes sent a Kanban reply Conduit didn't understand. Updating Hermes and Conduit usually fixes this."))
+            ?: throw IOException(tr("Hermes sent a Kanban reply CollaborativeIA didn't understand. Updating Hermes and CollaborativeIA usually fixes this."))
 
     /** The orchestration's resolved default assignee, or null when it can't be read. */
     suspend fun defaultAssignee(): String? = try {

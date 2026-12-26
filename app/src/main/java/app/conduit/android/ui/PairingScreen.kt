@@ -389,7 +389,7 @@ fun PairingScreen(
                         SettingsToggleRow(
                             title = tr("Instant background delivery"),
                             subtitle = if (state.liveBackgroundEnabled) {
-                                tr("Keeps a quiet Direct Connection to Hermes for instant replies, Bot Chat, approvals, and calls.")
+                                tr("Keeps a quiet Direct Connection to Hermes for instant replies, Agent Chat, approvals, and calls.")
                             } else {
                                 tr("Off · falls back to ~15 min periodic background checks (calls may miss while backgrounded).")
                             },
@@ -499,7 +499,7 @@ fun PairingScreen(
                 trailing = {
                     if (state.isRegistered) {
                         ConduitAccentButton(
-                            label = if (state.pairing) tr("Pairing…") else tr("Pair all bots"),
+                            label = if (state.pairing) tr("Pairing…") else tr("Pair all agents"),
                             icon = Icons.Rounded.Add,
                             style = AccentButtonStyle.TONAL,
                             enabled = !state.pairDisabled,
@@ -703,7 +703,7 @@ private fun isTransportReady(state: PairingUiState): Boolean = when (state.activ
 private fun activeTransportReadinessNote(state: PairingUiState): String = when (state.activeTransport) {
     ActivePushTransport.DIRECT -> if (state.isRegistered) {
         if (state.liveBackgroundEnabled) {
-            tr("Connected directly to your Hermes host for replies, Bot Chat, cron reports, approvals, questions, calls, Pulse, rooms, and feeds — no relay or Firebase needed.")
+            tr("Connected directly to your Hermes host for replies, Agent Chat, cron reports, approvals, questions, calls, Pulse, rooms, and feeds — no relay or Firebase needed.")
         } else {
             tr("Polling your Hermes host directly (~20 s while open, ~15 min in the background). Turn on Instant background delivery below for real-time background alerts and calls.")
         }
@@ -1063,7 +1063,7 @@ private fun E2EEStatusContent(
                 if (state.activeTransport == ActivePushTransport.DIRECT) {
                     tr("Direct Connection fetches alerts over your encrypted dashboard session. Relay E2EE keys are provisioned automatically if you pair with a push relay.")
                 } else {
-                    tr("Sealed push encryption keys are provisioned automatically when you pair this phone with your Hermes bots.")
+                    tr("Sealed push encryption keys are provisioned automatically when you pair this phone with your Hermes agents.")
                 },
             )
         }
@@ -1113,9 +1113,9 @@ private fun PairedGatewaysContent(
             } else {
                 SettingsNoticeBanner(
                     message = if (state.activeTransport == ActivePushTransport.DIRECT) {
-                        tr("Paired for all bots on this host. Notifications and calls now come to this phone over Direct Connection.")
+                        tr("Paired for all agents on this host. Notifications and calls now come to this phone over Direct Connection.")
                     } else {
-                        tr("Paired all bots. Notifications and calls now come to this phone.")
+                        tr("Paired all agents. Notifications and calls now come to this phone.")
                     },
                     isPositive = true,
                 )
@@ -1164,7 +1164,7 @@ private fun PairedGatewaysContent(
                     if (state.activeTransport == ActivePushTransport.DIRECT && state.isRegistered) {
                         tr("Direct Connection is active — no relay gateway pairing is required. Expand Advanced below if you want to pair with a push relay.")
                     } else {
-                        tr("No paired gateways yet. Pair all bots to receive encrypted push alerts and incoming calls.")
+                        tr("No paired gateways yet. Pair all agents to receive encrypted push alerts and incoming calls.")
                     },
                 )
             }
@@ -1381,7 +1381,7 @@ private fun AdvancedRelayContent(
             horizontalArrangement = Arrangement.spacedBy(8.dp),
         ) {
             ConduitAccentButton(
-                label = if (state.pairing) tr("Pairing…") else tr("Pair all bots"),
+                label = if (state.pairing) tr("Pairing…") else tr("Pair all agents"),
                 icon = Icons.Rounded.Link,
                 style = AccentButtonStyle.PRIMARY,
                 enabled = !state.pairDisabled,
@@ -1690,12 +1690,12 @@ private fun NotificationTypesCard(
 ) {
     var expanded by remember { mutableStateOf(false) }
     val toggles = listOf(
-        NotificationTypeToggle(tr("Replies & Bot Chat"), tr("Finished replies in chats, Bot Chats, and scheduled jobs"), prefs.responseReady) { p, on -> p.copy(responseReady = on) },
+        NotificationTypeToggle(tr("Replies & Agent Chat"), tr("Finished replies in chats, Agent Chats, and scheduled jobs"), prefs.responseReady) { p, on -> p.copy(responseReady = on) },
         NotificationTypeToggle(tr("Approvals"), tr("Tool and command approvals waiting on you"), prefs.approvalNeeded) { p, on -> p.copy(approvalNeeded = on) },
         NotificationTypeToggle(tr("Questions"), tr("Clarifying questions and workstream waits"), prefs.inputNeeded) { p, on -> p.copy(inputNeeded = on) },
         NotificationTypeToggle(tr("Failures & background tasks"), tr("Failed turns and finished delegated workstreams"), prefs.turnFailed && prefs.backgroundTaskFinished) { p, on -> p.copy(turnFailed = on, backgroundTaskFinished = on) },
         NotificationTypeToggle(tr("Pulse"), tr("Morning briefs, noticed items, and follow-ups"), prefs.pulse) { p, on -> p.copy(pulse = on) },
-        NotificationTypeToggle(tr("Room invites & asks"), tr("Linked Room invitations and cross-bot asks"), prefs.roomInvite && prefs.phoneChanges) { p, on -> p.copy(roomInvite = on, phoneChanges = on) },
+        NotificationTypeToggle(tr("Room invites & asks"), tr("Linked Room invitations and cross-agent asks"), prefs.roomInvite && prefs.phoneChanges) { p, on -> p.copy(roomInvite = on, phoneChanges = on) },
         NotificationTypeToggle(tr("Inbox feeds"), tr("Reports posted to your Inbox feeds"), prefs.feedReport) { p, on -> p.copy(feedReport = on) },
         NotificationTypeToggle(tr("Calls from Hermes"), tr("Incoming rings when Hermes calls you"), prefs.calls) { p, on -> p.copy(calls = on) },
     )

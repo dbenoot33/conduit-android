@@ -330,7 +330,7 @@ fun BotScreenScreen(
                             BotScreenAvailability.Unsupported -> ConduitEmptyState(
                                 icon = ConduitIcons.Desktop,
                                 title = tr("No screen on this host"),
-                                description = tr("A bot's screen needs Hermes on a Linux host and a recent Hermes."),
+                                description = tr("An agent's screen needs Hermes on a Linux host and a recent Hermes."),
                                 modifier = Modifier.padding(top = 48.dp),
                             )
                             is BotScreenAvailability.Failed -> ConduitEmptyState(
@@ -418,7 +418,7 @@ fun BotScreenScreen(
     if (confirmsStop) {
         ConfirmationDialog(
             title = tr("Stop the screen?"),
-            message = tr("The bot's open windows close. It starts again the next time it's needed."),
+            message = tr("The agent's open windows close. It starts again the next time it's needed."),
             confirmLabel = tr("Stop Screen"),
             isDestructive = true,
             onConfirm = {
@@ -658,7 +658,7 @@ private fun ImageSwitchCard(image: BotScreenStatus.ImageSwitch, busy: Boolean, o
     ScreenCard {
         CardHeader(
             icon = ConduitIcons.PackageBox,
-            title = tr("The bot's sandbox needs the desktop image"),
+            title = tr("The agent's sandbox needs the desktop image"),
             detail = trf(
                 "Its sandbox runs %s. The screen needs %s. Switching keeps its files; packages installed inside it come back on use.",
                 image.current,

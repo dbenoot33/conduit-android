@@ -74,7 +74,7 @@ object ShareIntentReader {
         }
         if (content.text.isEmpty() && staged.isEmpty()) {
             // Everything failed; the reasons are the message.
-            return ShareDraft("", emptyList(), problems.ifEmpty { listOf(tr("There's nothing here Conduit can add to a chat.")) })
+            return ShareDraft("", emptyList(), problems.ifEmpty { listOf(tr("There's nothing here CollaborativeIA can add to a chat.")) })
         }
         return ShareDraft(content.text, staged, problems)
     }

@@ -148,7 +148,7 @@ class AgentWidgetProvider : AppWidgetProvider() {
             val record = AgentWidgetStore.recordForAppWidget(context, appWidgetId)
                 ?: return notice(context, tr("Ask your agent in chat to make a widget, then pin it."))
             // Nothing the agent wrote, not even the title, while App Lock is up.
-            if (isLocked(context)) return notice(context, tr("Locked — tap to open Conduit"))
+            if (isLocked(context)) return notice(context, tr("Locked — tap to open CollaborativeIA"))
             val views = RemoteViews(context.packageName, R.layout.widget_agent)
             views.removeAllViews(R.id.widget_agent_blocks)
             val shown = record.shown
@@ -260,7 +260,7 @@ class AgentWidgetProvider : AppWidgetProvider() {
                 row.setTextViewText(R.id.agent_empty_text, text)
                 val open = openApp(context, 9001)
                 setViewVisibility(R.id.widget_agent_title, View.VISIBLE)
-                setTextViewText(R.id.widget_agent_title, tr("Conduit widget"))
+                setTextViewText(R.id.widget_agent_title, tr("CollaborativeIA widget"))
                 removeAllViews(R.id.widget_agent_blocks)
                 addView(R.id.widget_agent_blocks, row)
                 setTextViewText(R.id.widget_agent_footer, "")

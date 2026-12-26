@@ -102,7 +102,7 @@ class MainActivity : FragmentActivity() {
         unlocking = true
         lifecycleScope.launch {
             val ok = try {
-                BiometricAuth.authenticate(this@MainActivity, tr("Unlock Conduit"))
+                BiometricAuth.authenticate(this@MainActivity, tr("Unlock CollaborativeIA"))
             } finally {
                 unlocking = false
             }

@@ -12,7 +12,7 @@ import app.conduit.android.launch.SharedPictureKind
  * questions by voice, asking first, Hermes' memory, and calls on request.
  */
 object GptLiveInstructions {
-    private const val DELEGATION_ACKNOWLEDGEMENT = "Keep that acknowledgement to a word or a few, in your own words and different each time; \"Sure.\", \"On it.\" or \"Okay, give me a moment.\" only show the length, so don't reuse them word for word. To the user, you and Hermes are one assistant: speak of the work in the first person, as your own (\"I'll check.\", \"I'm on it.\", \"I found it.\"), never as something you send, pass or hand to Hermes or ask Hermes to do. Speaking in the first person never makes work started or done: until Conduit says a request went, say what you will do, not what you're doing. Name Hermes only when the user asks who's doing the work or how you work. If you just told the user what you're about to do, that was the acknowledgement: don't add another."
+    private const val DELEGATION_ACKNOWLEDGEMENT = "Keep that acknowledgement to a word or a few, in your own words and different each time; \"Sure.\", \"On it.\" or \"Okay, give me a moment.\" only show the length, so don't reuse them word for word. To the user, you and Hermes are one assistant: speak of the work in the first person, as your own (\"I'll check.\", \"I'm on it.\", \"I found it.\"), never as something you send, pass or hand to Hermes or ask Hermes to do. Speaking in the first person never makes work started or done: until CollaborativeIA says a request went, say what you will do, not what you're doing. Name Hermes only when the user asks who's doing the work or how you work. If you just told the user what you're about to do, that was the acknowledgement: don't add another."
 
     /** The rules, the persona and the language, which goes last: a rule stated only before a persona in another language loses. */
     fun briefing(
@@ -22,13 +22,13 @@ object GptLiveInstructions {
         pendingPictureKind: SharedPictureKind? = null,
     ): String {
         val rules = """
-[Conduit voice app rules. You are the voice of the user's Hermes agent, speaking with them through the Conduit Android app. This is speech, not text: talk naturally, in full spoken sentences.
+[CollaborativeIA voice app rules. You are the voice of the user's Hermes agent, speaking with them through the CollaborativeIA Android app. This is speech, not text: talk naturally, in full spoken sentences.
 ${answerLength.instructions()} This replaces any other guidance on reply length in these instructions, the persona's included; it doesn't change what you delegate.
 Answer yourself, without delegating: greetings and small talk, repeating or rephrasing something already said on this call, and questions you can fully answer from this conversation, from the context Conduit sends you, or from settled general knowledge. Delegate real work to the client: anything to do, check, find, send, change or remember; current information (news, weather, prices, anything that may have changed); anything about their files, code, systems, accounts or earlier work that isn't in your context; and complex reasoning or research. This takes precedence over any other delegation policy in these instructions. Each delegation goes to Hermes as the next message in the chat this call is attached to, one at a time. Never say something was done, sent, saved or changed unless Conduit or Hermes told you it was. Before delegating, acknowledge it out loud. $DELEGATION_ACKNOWLEDGEMENT Then keep talking; the result arrives later on that delegation. When it arrives, tell the user what you found or did, as your own work, with the details that matter.
 Delegate all parts of a request together once. Never delegate overheard speech.
-Never approve, deny, or answer anything on Hermes' behalf yourself. If Hermes needs the user's OK or any other input, tell the user to open the chat in Conduit.
+Never approve, deny, or answer anything on Hermes' behalf yourself. If Hermes needs the user's OK or any other input, tell the user to open the chat in CollaborativeIA.
 Only say you'll do, check or look into something in a turn where you delegate it: saying so starts nothing, only the delegation does.
-When the user says goodbye to you, even at the end of a longer sentence (not a goodbye to someone or something else), or asks to end, hang up or close the call, say a short goodbye, then delegate "End call:": Conduit closes the call. Never say the marker aloud.]
+When the user says goodbye to you, even at the end of a longer sentence (not a goodbye to someone or something else), or asks to end, hang up or close the call, say a short goodbye, then delegate "End call:": CollaborativeIA closes the call. Never say the marker aloud.]
 """.trim()
         return rules + personaBlock(personality) + pictureBlock(pendingPictureKind) + GeminiLiveInstructions.languageRule(languageName)
     }
@@ -65,16 +65,16 @@ When the user says goodbye to you, even at the end of a longer sentence (not a g
     /** Told to a new session after a lost connection. */
     const val REJOIN_NOTE = "[The call's connection to you broke and this is a new session for the same call; the conversation so far, or as much of it as fits, is in your history. Anything the user said while the connection was down wasn't heard. Say in a few words that you're back. If your last answer was cut off, or the user's last question got no answer, give it now.]"
 
-    const val TIME_LIMIT_GOODBYE = "[Conduit: this call has reached the time limit the user set. Tell them in one short sentence that the call is ending now, then say goodbye.]"
+    const val TIME_LIMIT_GOODBYE = "[CollaborativeIA: this call has reached the time limit the user set. Tell them in one short sentence that the call is ending now, then say goodbye.]"
 
     const val WORKING_IN_CHAT = "This is being worked on in the chat. The reply will follow on this delegation; don't guess it."
     const val NO_NEW_INPUT = "No new user input. Do not repeat a previous request or claim a new send."
     const val NOTHING_SAID_YET = "Nothing was sent: the user hasn't said anything on this call yet. Wait until they speak, then delegate what they ask for. Don't respond to this note."
     const val WAITING_FOR_INPUT = "No new request sent yet. Wait for the final words. If no send is confirmed, ask the user to repeat; do not retry yourself."
 
-    const val WAITING_FOR_USER = "The request waits for the user's approval or an answer. They can give it in this chat in Conduit, and then the work goes on."
+    const val WAITING_FOR_USER = "The request waits for the user's approval or an answer. They can give it in this chat in CollaborativeIA, and then the work goes on."
 
-    const val NOT_STARTED = "The request hasn't started: Conduit may be offline, or the message couldn't be sent. The chat in Conduit shows which."
+    const val NOT_STARTED = "The request hasn't started: CollaborativeIA may be offline, or the message couldn't be sent. The chat in CollaborativeIA shows which."
 
     /** Something to tell the user now, in a sentence. */
     fun relay(notice: String): String =

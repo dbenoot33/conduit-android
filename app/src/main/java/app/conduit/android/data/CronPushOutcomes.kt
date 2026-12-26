@@ -44,7 +44,7 @@ data class CronPushOutcome(val kind: Kind, val reason: String? = null) {
             "relay_refused", "relay_forgot_host", "blocked_before_relay", "clock_ahead", "paused_after_refusal" ->
                 tr("Relay refused")
             "unpaired", "paired_again" -> tr("No paired device")
-            "bot_chat", "bot_chat_turn" -> tr("Sent from the Bot Chat")
+            "bot_chat", "bot_chat_turn" -> tr("Sent from the Agent Chat")
             "call" -> tr("A call rang instead")
             else -> null
         }

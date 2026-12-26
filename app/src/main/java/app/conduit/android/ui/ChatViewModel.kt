@@ -736,7 +736,7 @@ class ChatViewModel(
                 // waits and that the way back is the header's back button,
                 // rather than a bare refusal over an empty chat.
                 val message = if (resumeNotFoundExhausted && waitingOpen?.approvalTap == true) {
-                    tr("Hermes is waiting on an approval, but Conduit couldn't open that chat. Go back and try again.")
+                    tr("Hermes is waiting on an approval, but CollaborativeIA couldn't open that chat. Go back and try again.")
                 } else {
                     dashboardErrorMessage(t)
                 }
@@ -2435,7 +2435,7 @@ class ChatViewModel(
         val data = rpc?.data as? JsonObject
         fun field(key: String) = (data?.get(key) as? JsonPrimitive)?.takeIf { it.isString }?.content
         if (rpc?.message == "unsupported_command" || field("reason") == "unsupported_command") {
-            val refusal = trf("Hermes doesn't run /%s for Conduit chats.", name)
+            val refusal = trf("Hermes doesn't run /%s for CollaborativeIA chats.", name)
             val detail = field("detail")?.trim().orEmpty()
             return if (detail.isEmpty()) refusal else "$refusal\n$detail"
         }

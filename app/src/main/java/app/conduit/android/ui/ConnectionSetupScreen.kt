@@ -100,12 +100,12 @@ fun ConnectionSetupScreen(
         }
 
         InfoSection("How will this phone reach Hermes?") {
-            Footnote(tr("Pick how Conduit should reach your self-hosted Hermes dashboard. You can change this later."))
+            Footnote(tr("Pick how CollaborativeIA should reach your self-hosted Hermes dashboard. You can change this later."))
             ActionButton(tr("Start guided setup"), ConduitColors.Accent) { guided = true }
         }
         InfoSection(tr("Same network as Hermes")) {
-            Footnote(tr("Use this when Conduit and the Hermes machine are on the same home or local network."))
-            Footnote(tr("Here is what you will need to connect Conduit over your local network:"))
+            Footnote(tr("Use this when CollaborativeIA and the Hermes machine are on the same home or local network."))
+            Footnote(tr("Here is what you will need to connect CollaborativeIA over your local network:"))
             Checklist(
                 tr("The Hermes dashboard is running."),
                 tr("You can sign in to the Hermes dashboard."),
@@ -118,11 +118,11 @@ fun ConnectionSetupScreen(
             Footnote(tr("Use Tailscale when you want to reach Hermes securely while away from home."))
             Footnote(tr("Tailscale gives you secure access from anywhere, including the recommended Tailscale Serve path:"))
             Checklist(tailscaleChecklistLines(), numbered = true)
-            Footnote(tr("Conduit never installs or configures Tailscale, and it doesn’t assume an address or port — Hermes tells you what to use."))
+            Footnote(tr("CollaborativeIA never installs or configures Tailscale, and it doesn’t assume an address or port — Hermes tells you what to use."))
         }
         InfoSection(tr("Use your existing HTTPS domain")) {
             Footnote(tr("Use this if you already access Hermes through an HTTPS hostname you manage."))
-            Footnote(tr("This branch is only for HTTPS infrastructure you already operate — Conduit does not guide you through creating one."))
+            Footnote(tr("This branch is only for HTTPS infrastructure you already operate — CollaborativeIA does not guide you through creating one."))
             Footnote(tr("You will need:"))
             Checklist(
                 tr("Your existing HTTPS Hermes dashboard URL — for example https://hermes.example.com, https://hermes.example.com:9443, or https://example.com/hermes."),
@@ -130,7 +130,7 @@ fun ConnectionSetupScreen(
                 tr("Any path prefix your proxy uses."),
                 tr("A way to sign in to the dashboard."),
             )
-            Footnote(tr("Conduit will not ask you to expose a raw public port, create firewall rules, or bypass certificate checks."))
+            Footnote(tr("CollaborativeIA will not ask you to expose a raw public port, create firewall rules, or bypass certificate checks."))
         }
         ActionButton("Change Connection", ConduitColors.Accent, onClick = onChangeConnection)
         Footnote(tr("Change Connection signs out of this dashboard so you can enter a different address."))
@@ -144,7 +144,7 @@ internal fun connectionStatusLabel(socketState: SocketState): String = when (soc
 }
 
 internal fun connectionTestFailureMessage(): String =
-    tr("Conduit couldn't reach your Hermes dashboard. Check this device's network connection and that the dashboard is running.")
+    tr("CollaborativeIA couldn't reach your Hermes dashboard. Check this device's network connection and that the dashboard is running.")
 
 internal fun tailscaleChecklistLines(): List<String> = listOf(
     tr("Tailscale is installed on the Hermes machine."),
@@ -152,7 +152,7 @@ internal fun tailscaleChecklistLines(): List<String> = listOf(
     tr("Both are signed in to the same tailnet."),
     tr("The Hermes dashboard is running."),
     tr("Hermes configures Tailscale Serve for the dashboard."),
-    tr("Hermes tells you the address to enter into Conduit."),
+    tr("Hermes tells you the address to enter into CollaborativeIA."),
 )
 
 @Composable

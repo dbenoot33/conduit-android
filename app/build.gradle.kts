@@ -85,7 +85,10 @@ android {
         unitTests.isIncludeAndroidResources = true
         unitTests.all {
             it.maxHeapSize = "2g"
-            it.maxParallelForks = (Runtime.getRuntime().availableProcessors() / 2).coerceAtLeast(1)
+            // Cap a 2 forks: la box de dev (6 cœurs, 12 Go) OOMait avec cpus/2 (=3) x 2g
+            // + daemon 4g + kotlin 3g (pic ~13 Go > 11,9 Go physiques);
+            // runners CI 4 cœurs = meme valeur qu'avant (4/2=2).
+            it.maxParallelForks = (Runtime.getRuntime().availableProcessors() / 2).coerceIn(1, 2)
             it.systemProperty("robolectric.logging.enabled", "false")
         }
     }

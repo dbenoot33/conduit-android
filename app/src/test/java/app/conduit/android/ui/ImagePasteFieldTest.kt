@@ -220,7 +220,7 @@ class ImagePasteFieldTest {
         copy(ClipData(ClipDescription("picture", arrayOf("image/png")), ClipData.Item("no picture here")))
         pressCtrlV()
         composeRule.waitForIdle()
-        assertEquals(listOf("Conduit couldn't read that image. Try copying it again."), problems)
+        assertEquals(listOf("CollaborativeIA couldn't read that image. Try copying it again."), problems)
         assertEquals("Look at ", text)
     }
 

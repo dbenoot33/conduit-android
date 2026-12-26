@@ -243,7 +243,7 @@ class BotWorkStoreTest {
         nextBehavior = { throw DashboardHttpException(504, "Gateway Timeout") }
         assertEquals(WorkstreamActOutcome.UNKNOWN, store.act("furina", "W1", BotWorkAction.SEND, text = "hi"))
         assertEquals(
-            "No answer from this bot's work. Its chat shows whether it went in.",
+            "No answer from this agent's work. Its chat shows whether it went in.",
             store.refusal("furina", ref = "W1"),
         )
     }
@@ -297,7 +297,7 @@ class BotWorkStoreTest {
         shouldFail = true
         assertFalse(store.answerQuestion("furina", "P2", BotQuestionAnswer.Decline))
         assertEquals(
-            "Couldn't reach this bot's work. Try again in a moment.",
+            "Couldn't reach this agent's work. Try again in a moment.",
             store.refusal("furina", ref = "P2"),
         )
     }

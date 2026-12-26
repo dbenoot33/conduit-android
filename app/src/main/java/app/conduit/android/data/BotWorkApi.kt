@@ -337,12 +337,12 @@ class BotWorkApi(
          */
         fun workstreamActRefusal(error: Throwable): String {
             if (workstreamActMayHaveLanded(error)) {
-                return tr("No answer from this bot's work. Its chat shows whether it went in.")
+                return tr("No answer from this agent's work. Its chat shows whether it went in.")
             }
             if (error is DashboardHttpException && error.detail.isNotEmpty()) {
                 return error.detail
             }
-            return tr("Couldn't reach this bot's work. Try again in a moment.")
+            return tr("Couldn't reach this agent's work. Try again in a moment.")
         }
 
         /**
@@ -353,7 +353,7 @@ class BotWorkApi(
             if (error is DashboardHttpException && error.detail.isNotEmpty()) {
                 return error.detail
             }
-            return tr("Couldn't reach this bot's work. Try again in a moment.")
+            return tr("Couldn't reach this agent's work. Try again in a moment.")
         }
 
         private val MAY_HAVE_LANDED_STATUSES = setOf(0, 408, 502, 504)

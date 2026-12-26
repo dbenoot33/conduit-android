@@ -317,7 +317,7 @@ class RelayClient(
         body: JsonObject?,
     ): Answer = withContext(Dispatchers.IO) {
         val base = relayUrl.trim().trimEnd('/').toHttpUrlOrNull()
-            ?: throw PushException(tr("The push relay's address isn't a URL Conduit can use."))
+            ?: throw PushException(tr("The push relay's address isn't a URL CollaborativeIA can use."))
         if (!allowsCredentialTransport(base)) {
             throw PushException(tr("The push relay must use HTTPS (or this phone's own loopback address)."))
         }
@@ -362,10 +362,10 @@ class RelayClient(
         val code = body?.string("error") ?: ""
         return when {
             status == 401 -> tr("The push relay no longer knows this phone. Turn notifications off and on again.")
-            code == "invalid_topic" -> tr("This relay sends to another app, not Conduit. Check the relay's app id.")
+            code == "invalid_topic" -> tr("This relay sends to another app, not CollaborativeIA. Check the relay's app id.")
             code == "invalid_device_token" -> tr("The push relay refused this phone's notification token. Turn notifications off and on again.")
             code == "token_proof_required" ->
-                tr("The push relay wants registration proof Conduit couldn't complete. Turn notifications off and on again, then try again.")
+                tr("The push relay wants registration proof CollaborativeIA couldn't complete. Turn notifications off and on again, then try again.")
             code == "token_proof_invalid" ->
                 tr("The push relay refused this phone's registration proof. Turn notifications off and on again, then try again.")
             code == "installation_limit_reached" -> tr("The push relay is full. Try again later, or raise the relay's limit.")
@@ -377,7 +377,7 @@ class RelayClient(
     }
 
     private fun malformedAnswer(): PushException =
-        PushException(tr("The push relay's answer wasn't one Conduit understands."))
+        PushException(tr("The push relay's answer wasn't one CollaborativeIA understands."))
 
     private fun JsonObject.string(key: String): String? =
         (this[key] as? JsonPrimitive)?.contentOrNull?.takeIf { it.isNotEmpty() }
@@ -407,7 +407,7 @@ class RelayClient(
             "The push relay sent a registration proof to this phone, but it didn't arrive. Check this device's network connection, then try again."
 
         private const val UNREACHABLE_MESSAGE =
-            "Conduit couldn't reach the push relay. Check this device's network connection, then try again."
+            "CollaborativeIA couldn't reach the push relay. Check this device's network connection, then try again."
 
         private val JSON_MEDIA_TYPE = "application/json; charset=utf-8".toMediaType()
     }

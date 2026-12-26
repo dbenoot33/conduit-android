@@ -670,7 +670,7 @@ class PushService(
         if (failed.isNotEmpty()) {
             throw PushException(
                 trf(
-                    "Paired %s of %s bots. Failed: %s",
+                    "Paired %s of %s agents. Failed: %s",
                     paired.toString(),
                     (paired + failed.size).toString(),
                     failed.joinToString(", "),
@@ -708,7 +708,7 @@ class PushService(
                         .filterIsInstance<DashboardHttpException>().firstOrNull()
                     if (http?.status in UNSUPPORTED_HTTP_STATUSES) null
                     else throw PushException(
-                        trf("Paired %s, but couldn't load the other bots.", profile), e,
+                        trf("Paired %s, but couldn't load the other agents.", profile), e,
                     )
                 }
             }.orEmpty()

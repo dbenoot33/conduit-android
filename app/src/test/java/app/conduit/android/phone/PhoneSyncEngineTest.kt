@@ -626,7 +626,7 @@ class PhoneSyncEngineTest {
         assertEquals("Add 2 reminders", PhoneChangeWording.batchHeadline(PhoneChange.Kind.ADD_REMINDER, 2))
         assertEquals("Start all (2)", PhoneChangeWording.batchApproveTitle(PhoneChange.Kind.SET_TIMER, 2))
         assertEquals(listOf("ch_3"), PhoneChangeWording.batchablePrompts(engine.prompts.value.reversed()).map { it.id })
-        assertTrue(PhoneChangeWording.destinationLabel(batch.first().copy(calendarTitle = "Reminders"))!!.contains("Conduit"))
+        assertTrue(PhoneChangeWording.destinationLabel(batch.first().copy(calendarTitle = "Reminders"))!!.contains("CollaborativeIA"))
         val evtWork1 = PhoneChangePrompt(PhoneChange("e1", PhoneChange.Kind.ADD_EVENT, fields = PhoneChangeFields(calendarId = "c_work")), calendarTitle = "Work")
         val evtWork2 = PhoneChangePrompt(PhoneChange("e2", PhoneChange.Kind.ADD_EVENT, fields = PhoneChangeFields(calendarId = "c_work")), calendarTitle = "Work")
         val evtHome = PhoneChangePrompt(PhoneChange("e3", PhoneChange.Kind.ADD_EVENT, fields = PhoneChangeFields(calendarId = "c_home")), calendarTitle = "Home")
