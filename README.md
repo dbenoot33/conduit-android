@@ -1,4 +1,4 @@
-# Conduit for Android
+# CollaborativeIA for Android (fork de Conduit for Android)
 
 Conduit is a native Kotlin client for [Hermes](https://hermes-agent.nousresearch.com),
 the agent server you run yourself. It's the Android port of

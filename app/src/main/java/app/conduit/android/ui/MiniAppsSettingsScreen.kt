@@ -180,7 +180,7 @@ private fun MiniAppRow(
                                 lockGuarded -> tr("Your launcher can't add icons. Open the app from here instead.") to true
                                 MiniAppServer.openInBrowser(context, record) ->
                                     tr("Chrome opens the app. Tap Install app in Chrome's menu (⋮).") to false
-                                else -> tr("Couldn't start Conduit's app server.") to true
+                                else -> tr("Couldn't start CollaborativeIA's app server.") to true
                             },
                         )
                     },

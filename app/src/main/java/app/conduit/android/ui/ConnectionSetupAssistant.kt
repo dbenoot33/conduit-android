@@ -169,7 +169,7 @@ fun ConnectionSetupAssistant(onUseAddress: (ConnectionSetupResult) -> Unit, onCl
         when (flow.step) {
             SetupStep.DASHBOARD -> {
                 InfoSection(tr("Is your Hermes dashboard running?")) {
-                    Footnote(tr("Hermes Conduit connects to a Hermes dashboard you (or your assistant) run yourself. The dashboard has to be up before Conduit can reach it."))
+                    Footnote(tr("Hermes CollaborativeIA connects to a Hermes dashboard you (or your assistant) run yourself. The dashboard has to be up before CollaborativeIA can reach it."))
                     AnswerRow(tr("Yes"), flow.dashboardAnswer == SetupAnswer.YES) { flow = flow.answerDashboard(SetupAnswer.YES) }
                     AnswerRow(tr("No"), flow.dashboardAnswer == SetupAnswer.NO) { flow = flow.answerDashboard(SetupAnswer.NO) }
                     AnswerRow(tr("I don’t know"), flow.dashboardAnswer == SetupAnswer.UNKNOWN) { flow = flow.answerDashboard(SetupAnswer.UNKNOWN) }
@@ -181,8 +181,8 @@ fun ConnectionSetupAssistant(onUseAddress: (ConnectionSetupResult) -> Unit, onCl
             }
             SetupStep.ACCESS_METHOD -> {
                 InfoSection(tr("How will this phone reach Hermes?")) {
-                    Footnote(tr("Pick how Conduit should reach your self-hosted Hermes dashboard. You can change this later."))
-                    MethodRow(tr("I’m on the same network as Hermes"), tr("Use this when Conduit and the Hermes machine are on the same home or local network.")) {
+                    Footnote(tr("Pick how CollaborativeIA should reach your self-hosted Hermes dashboard. You can change this later."))
+                    MethodRow(tr("I’m on the same network as Hermes"), tr("Use this when CollaborativeIA and the Hermes machine are on the same home or local network.")) {
                         flow = flow.selectMethod(AccessMethod.LAN)
                     }
                     MethodRow("Tailscale", tr("Use Tailscale when you want to reach Hermes securely while away from home."), tr("Recommended for remote access")) {
@@ -196,7 +196,7 @@ fun ConnectionSetupAssistant(onUseAddress: (ConnectionSetupResult) -> Unit, onCl
                     }
                     AnswerRow(tr("I’m not sure"), notSure, mark = if (notSure) "⌃" else "⌄") { notSure = !notSure }
                     if (notSure) {
-                        Bullet(tr("Using Conduit at home, on the same network as the Hermes machine? Choose “I’m on the same network as Hermes”."))
+                        Bullet(tr("Using CollaborativeIA at home, on the same network as the Hermes machine? Choose “I’m on the same network as Hermes”."))
                         Bullet(tr("Need access away from home without existing remote access? Choose Tailscale — the simplest secure option."))
                         Bullet(tr("Want a free public address without Tailscale's install? Choose Cloudflare Tunnel."))
                         Bullet(tr("Already operating an HTTPS domain or reverse proxy for Hermes? Choose “I already have a domain or reverse proxy”."))
@@ -205,7 +205,7 @@ fun ConnectionSetupAssistant(onUseAddress: (ConnectionSetupResult) -> Unit, onCl
             }
             SetupStep.LAN -> Branch(
                 tr("Same network as Hermes"),
-                tr("Here is what you will need to connect Conduit over your local network:"),
+                tr("Here is what you will need to connect CollaborativeIA over your local network:"),
                 flow,
                 checks = listOf(
                     tr("The Hermes dashboard is running."),
@@ -228,12 +228,12 @@ fun ConnectionSetupAssistant(onUseAddress: (ConnectionSetupResult) -> Unit, onCl
                     tr("Hermes configures Tailscale Serve for the dashboard."),
                     tr("Hermes tells you the address to enter into Conduit."),
                 ),
-                note = tr("Conduit never installs or configures Tailscale, and it doesn’t assume an address or port — Hermes tells you what to use."),
+                note = tr("CollaborativeIA never installs or configures Tailscale, and it doesn’t assume an address or port — Hermes tells you what to use."),
                 onReady = { flow = flow.confirmDetailsReady() },
             )
             SetupStep.CLOUDFLARE -> Branch(
                 tr("Reach Hermes with a Cloudflare Tunnel"),
-                tr("A free Cloudflare Tunnel gives Conduit a public HTTPS address for your dashboard — no Tailscale needed:"),
+                tr("A free Cloudflare Tunnel gives CollaborativeIA a public HTTPS address for your dashboard — no Tailscale needed:"),
                 flow,
                 numbered = listOf(
                     tr("cloudflared is installed on the Hermes machine."),
@@ -241,14 +241,14 @@ fun ConnectionSetupAssistant(onUseAddress: (ConnectionSetupResult) -> Unit, onCl
                     tr("Hermes starts a quick tunnel for the dashboard (cloudflared tunnel --url http://localhost:9119, with your dashboard port), or a named tunnel on your own domain."),
                     tr("Hermes tells you the address to enter into Conduit."),
                 ),
-                note = tr("A quick tunnel's address changes when it restarts, and anyone who finds it can try to sign in — keep your dashboard password strong. A named tunnel on your own domain (optionally behind Cloudflare Access) is steadier. Conduit itself never exposes your machine; the tunnel runs on the Hermes machine.") +
+                note = tr("A quick tunnel's address changes when it restarts, and anyone who finds it can try to sign in — keep your dashboard password strong. A named tunnel on your own domain (optionally behind Cloudflare Access) is steadier. CollaborativeIA itself never exposes your machine; the tunnel runs on the Hermes machine.") +
                     " " +
                     tr("If the tunnel sits behind Cloudflare Access, create a service token there and paste its Client ID and secret on the sign-in screen."),
                 onReady = { flow = flow.confirmDetailsReady() },
             )
             SetupStep.REVERSE_PROXY -> Branch(
                 tr("Use your existing HTTPS domain"),
-                tr("This branch is only for HTTPS infrastructure you already operate — Conduit does not guide you through creating one."),
+                tr("This branch is only for HTTPS infrastructure you already operate — CollaborativeIA does not guide you through creating one."),
                 flow,
                 bullets = listOf(
                     tr("Your existing HTTPS Hermes dashboard URL — for example https://hermes.example.com, https://hermes.example.com:9443, or https://example.com/hermes."),
@@ -257,7 +257,7 @@ fun ConnectionSetupAssistant(onUseAddress: (ConnectionSetupResult) -> Unit, onCl
                     tr("A way to sign in to the dashboard."),
                 ),
                 bulletsHeader = tr("You will need:"),
-                note = tr("Conduit will not ask you to expose a raw public port, create firewall rules, or bypass certificate checks."),
+                note = tr("CollaborativeIA will not ask you to expose a raw public port, create firewall rules, or bypass certificate checks."),
                 onReady = { flow = flow.confirmDetailsReady() },
             )
             SetupStep.CONNECTION_DETAILS -> {
@@ -378,7 +378,7 @@ fun ConnectionSetupAssistant(onUseAddress: (ConnectionSetupResult) -> Unit, onCl
                         ActionButton(tr("Continue"), ConduitColors.Accent) { insecureConfirmed = true }
                     }
                 } else InfoSection(tr("Test connection")) {
-                    Footnote(tr("Conduit will check the dashboard address and how it signs in, and try a username and password only if you entered them. Nothing is saved, and Conduit won’t connect yet — you’ll confirm everything on the Review screen."))
+                    Footnote(tr("CollaborativeIA will check the dashboard address and how it signs in, and try a username and password only if you entered them. Nothing is saved, and CollaborativeIA won’t connect yet — you’ll confirm everything on the Review screen."))
                     MetricRow(tr("Dashboard address"), flow.draft.let { d -> flow.builtAddress ?: d.existingServerURL })
                     ConnectionSetupTestStage.entries.forEach { stage ->
                         val state = flow.testState[stage]

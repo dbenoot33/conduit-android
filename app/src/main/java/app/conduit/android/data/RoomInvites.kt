@@ -317,7 +317,7 @@ fun interface RoomPluginRequest {
     suspend fun call(method: String, path: String, body: JsonObject?): JsonObject
 }
 
-class RoomInviteMalformed : IOException(tr("Hermes answered in a way this version of Conduit doesn't understand. Update Conduit and try again."))
+class RoomInviteMalformed : IOException(tr("Hermes answered in a way this version of CollaborativeIA doesn't understand. Update CollaborativeIA and try again."))
 
 /** The invites Group Chats last read; an invite just answered takes its own place (iOS `LinkedRoomInvites.adopt`). */
 fun List<RoomInvite>.adopting(invite: RoomInvite): List<RoomInvite> {

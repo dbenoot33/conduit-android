@@ -174,7 +174,7 @@ fun UpdateAvailableBanner(
                 tone = ConduitColors.Attention,
                 icon = Icons.Rounded.InstallMobile,
                 title = trf("Update ready! Version %s", state.release.versionName),
-                subtitle = tr("Allow Conduit to install apps in Android settings to finish updating."),
+                subtitle = tr("Allow CollaborativeIA to install apps in Android settings to finish updating."),
                 modifier = modifier,
             ) {
                 ConduitAccentButton(
@@ -292,7 +292,7 @@ fun UpdateInstallPermissionDialog(
     ConfirmationDialog(
         title = tr("Allow app installs"),
         message = trf(
-            "Version %s is downloaded and verified. Enable \"Allow from this source\" for Conduit in Android settings to finish installing.",
+            "Version %s is downloaded and verified. Enable \"Allow from this source\" for CollaborativeIA in Android settings to finish installing.",
             pending.release.versionName,
         ),
         confirmLabel = tr("Open Settings"),

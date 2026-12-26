@@ -61,7 +61,7 @@ class MiniAppRoutes(
      * cache and unregisters on seeing 423, so it can't reopen offline.
      */
     private fun retired(request: Request): Response =
-        if (request.path == "/api/ask") answer(423, false, tr("This app now opens only inside Conduit"))
+        if (request.path == "/api/ask") answer(423, false, tr("This app now opens only inside CollaborativeIA"))
         else Response.text(423, MiniAppWeb.retiredPage(), HTML, NO_CACHE)
 
     private fun file(path: String, record: MiniAppRecord): Response {

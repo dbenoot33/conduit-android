@@ -85,7 +85,7 @@ fun ScreenQuestionSettingsScreen(onBack: () -> Unit) {
                     verticalArrangement = Arrangement.spacedBy(ConduitSpacing.MD),
                 ) {
                     Text(
-                        text = tr("Tap the Quick Settings tile in any app and Conduit captures the screen, ready for your question."),
+                        text = tr("Tap the Quick Settings tile in any app and CollaborativeIA captures the screen, ready for your question."),
                         style = MaterialTheme.typography.bodySmall,
                         color = ConduitColors.TextSecondary,
                     )
@@ -160,7 +160,7 @@ fun ScreenQuestionSettingsScreen(onBack: () -> Unit) {
                     )
                     ScreenQuestionBullet(
                         Icons.Rounded.Shield,
-                        tr("Windows that mark themselves private appear blank in captures; Conduit respects Android's screen privacy boundary."),
+                        tr("Windows that mark themselves private appear blank in captures; CollaborativeIA respects Android's screen privacy boundary."),
                     )
                 }
             }

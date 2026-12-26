@@ -142,7 +142,7 @@ internal fun ComputerSignInScreen(
             }
 
             else -> InfoSection(tr("Sign In from Your Computer")) {
-                Footnote(tr("Conduit on your computer can send this phone its Hermes sign-ins, sealed to this phone so nobody in between can read them."))
+                Footnote(tr("CollaborativeIA on your computer can send this phone its Hermes sign-ins, sealed to this phone so nobody in between can read them."))
                 BusyButton(tr("Get Sign-ins"), busy = state.starting, enabled = state.failure != PairingFailure.CodeGone, onClick = onStart)
             }
         }

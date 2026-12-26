@@ -236,7 +236,7 @@ class UnifiedPushConnector(
         return sendDistributorBroadcast(context, UnifiedPushProtocol.ACTION_REGISTER, target, token, sdkInt) {
             val pi = PendingIntent.getBroadcast(context, 0, Intent(UnifiedPushProtocol.ACTION_DUMMY_APP), PendingIntent.FLAG_IMMUTABLE)
             putExtra(UnifiedPushProtocol.EXTRA_APPLICATION, context.packageName)
-            putExtra(UnifiedPushProtocol.EXTRA_MESSAGE, tr("Conduit notifications"))
+            putExtra(UnifiedPushProtocol.EXTRA_MESSAGE, tr("CollaborativeIA notifications"))
             putExtra(UnifiedPushProtocol.EXTRA_FEATURES, arrayOf(UnifiedPushProtocol.FEATURE_BYTES_MESSAGE))
             putExtra(UnifiedPushProtocol.EXTRA_PI, pi)
         }

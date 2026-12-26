@@ -1038,7 +1038,7 @@ object AttachmentStaging {
     }
 
     private fun screenshotUnreadableMessage(): String =
-        tr("Conduit couldn't read that image. Ask Hermes About Screen needs a screenshot or another image.")
+        tr("CollaborativeIA couldn't read that image. Ask Hermes About Screen needs a screenshot or another image.")
 
     /**
      * A long paste written to its own `.txt` file, checked against the

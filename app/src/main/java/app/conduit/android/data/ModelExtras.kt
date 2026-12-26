@@ -171,10 +171,10 @@ data class HelperModelSlot(
                 "Group router",
                 "Picks who answers a message that names nobody, in group chats set to pick automatically. Hermes uses this profile’s choice for every group chat on this Hermes.",
             ),
-            "conduit_predict" to Words("Conduit predictions", "Suggested replies and draft guesses in Conduit, when Predictive uses the fast model."),
+            "conduit_predict" to Words("CollaborativeIA predictions", "Suggested replies and draft guesses in CollaborativeIA, when Predictive uses the fast model."),
             "conduit_work_watch" to Words(
-                "Conduit work watch",
-                "Reads what a bot’s workstreams report while they work and tells its Bot Chat when one may affect another.",
+                "CollaborativeIA work watch",
+                "Reads what a agent’s workstreams report while they work and tells its Agent Chat when one may affect another.",
             ),
         )
 

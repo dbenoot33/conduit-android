@@ -31,7 +31,7 @@ enum class CustomHeaderIssue {
         get() = when (this) {
             EmptyName -> tr("Enter a header name.")
             InvalidName -> tr("This isn’t a valid header name. Use letters, digits, and dashes.")
-            ReservedName -> tr("Conduit manages this header itself, so it can't be set here.")
+            ReservedName -> tr("CollaborativeIA manages this header itself, so it can't be set here.")
             InvalidValue -> tr("Header values can't contain line breaks.")
         }
 }
@@ -66,7 +66,7 @@ object CustomHeaderPolicy {
      */
     fun note(header: CustomHeader): String? =
         if (isAuthorization(header)) {
-            tr("A sign-in through the system browser uses the Authorization header itself, so this one is left off its requests. Behind a proxy that needs this header, sign in with a password, or set HERMES_DASHBOARD_SESSION_TOKEN on the Hermes host and Conduit asks for that token instead.")
+            tr("A sign-in through the system browser uses the Authorization header itself, so this one is left off its requests. Behind a proxy that needs this header, sign in with a password, or set HERMES_DASHBOARD_SESSION_TOKEN on the Hermes host and CollaborativeIA asks for that token instead.")
         } else {
             null
         }

@@ -333,7 +333,7 @@ class FeedsApi(private val request: DashboardRequest) {
 fun feedErrorText(error: Throwable): String = when (error) {
     is FeedGoneException -> tr("This feed is gone from its host.")
     is FeedUncertainException -> tr("Hermes didn't answer, so the feed may exist already. Look in the Inbox before you make it again.")
-    is FeedUnreadableException -> tr("The host's answer couldn't be read. Update the Conduit plugin and try again.")
+    is FeedUnreadableException -> tr("The host's answer couldn't be read. Update the CollaborativeIA plugin and try again.")
     is BoundDestinationChangedException -> tr("These feeds are on another dashboard. Open that dashboard in Settings, then try again.")
     // The plugin's own refusals ("A profile keeps at most 50 feeds") read better than a guess from the status.
     is DashboardHttpException -> if (error.status == 409) error.detail else error.userMessage

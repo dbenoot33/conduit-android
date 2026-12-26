@@ -868,7 +868,7 @@ internal class ArtifactsController(
     /** One page of [feed]; null when it can't be read, or when the list has been read again since [ticket]. */
     private suspend fun read(feed: ArtifactFeed, key: ListKey, before: Int?, ticket: Int): ArtifactPage? = try {
         val api = feed.api?.takeIf { feed.answers } ?: throw IllegalStateException(
-            tr("Conduit isn't connected to Hermes right now. It reconnects on its own, so try again in a moment."),
+            tr("CollaborativeIA isn't connected to Hermes right now. It reconnects on its own, so try again in a moment."),
         )
         val page = api.page(
             feed.profile, sessionIds, key.filter, key.query, key.showMissing, before,

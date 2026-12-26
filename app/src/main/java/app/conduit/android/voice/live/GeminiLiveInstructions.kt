@@ -121,7 +121,7 @@ When the user says goodbye to you, or asks to end, hang up or close the call, sa
     /** iOS `LiveVoiceLanguage.rule`: stated last, since a rule stated only before English text loses. */
     fun languageRule(languageName: String?): String {
         val follow = "If the user speaks to you in another language, or asks you to switch, use theirs from then on, for the rest of the call."
-        val hold = "This holds whatever language these instructions, the persona, Hermes' replies or Conduit's notes are in: put what they say into the call's language."
+        val hold = "This holds whatever language these instructions, the persona, Hermes' replies or CollaborativeIA's notes are in: put what they say into the call's language."
         return if (languageName.isNullOrEmpty()) "\nLanguage: answer in the language the user speaks to you. $follow $hold"
         else "\nLanguage: speak $languageName, the user's language, from your first words, the call's opening included. $follow $hold"
     }

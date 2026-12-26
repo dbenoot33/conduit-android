@@ -473,7 +473,7 @@ class GptLiveConversationController(
             (watcher.observe(messages, busy) as? VoiceTurnWatcher.Result.Reply)?.text
         }.first()
         val answer = if (reply.isBlank()) {
-            GptLiveInstructions.relay("The request ended without a reply. The chat in Conduit shows what happened.")
+            GptLiveInstructions.relay("The request ended without a reply. The chat in CollaborativeIA shows what happened.")
         } else {
             GptLiveInstructions.reply(reply)
         }

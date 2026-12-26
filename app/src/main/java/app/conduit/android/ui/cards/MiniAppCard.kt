@@ -111,7 +111,7 @@ fun MiniAppCard(spec: MiniAppSpec, authorProfile: String? = null) {
             for (line in listOf(
                 tr("Runs on this phone and can use the internet"),
                 trf("Ask %s for answers, up to %s times a day", profile, MiniAppLogic.DAILY_CALL_CAP),
-                if (lockGuarded) tr("Opens inside Conduit, behind App Lock") else tr("Installs as its own app through Chrome"),
+                if (lockGuarded) tr("Opens inside CollaborativeIA, behind App Lock") else tr("Installs as its own app through Chrome"),
             )) {
                 Text(text = "• $line", color = ConduitColors.TextSecondary, fontSize = 12.sp)
             }
@@ -132,10 +132,10 @@ fun MiniAppCard(spec: MiniAppSpec, authorProfile: String? = null) {
                             if (MiniAppServer.openInBrowser(context, record))
                                 tr("Saved. The old installation is retired; Chrome opens the new version to install again.")
                             else tr("Saved. The old installation is retired; install this version again.")
-                        changed -> tr("Saved. Its icon and any installed copy open this version (an installed copy updates the next time it opens while Conduit is running).")
+                        changed -> tr("Saved. Its icon and any installed copy open this version (an installed copy updates the next time it opens while CollaborativeIA is running).")
                         MiniAppServer.openInBrowser(context, record) ->
                             tr("Chrome opens the app. Tap Install app in Chrome's menu (⋮) to add it to your home screen and app drawer.")
-                        else -> tr("Couldn't start Conduit's app server. Add a shortcut instead.")
+                        else -> tr("Couldn't start CollaborativeIA's app server. Add a shortcut instead.")
                     }
                 }
                 Spacer(Modifier.width(8.dp))

@@ -729,7 +729,7 @@ class PushNotifier(
     fun sendLocalTestNotification(): Boolean = postSimpleNotification(
         notificationId = LOCAL_TEST_NOTIFICATION_ID,
         channel = CHANNEL_REPLIES,
-        title = tr("Conduit notifications work"),
+        title = tr("CollaborativeIA notifications work"),
         body = tr("This is a local test notification from Conduit."),
         tap = null,
         bigText = true,
@@ -1389,7 +1389,7 @@ class PushNotifier(
                 ?: entry.botDisplayName?.trim()?.takeIf { it.isNotEmpty() }
             val fallback = tr("Message not sent")
             return when (detail) {
-                NotificationDetail.Generic -> NotificationCopy.Preview(fallback, body = tr("Open Conduit to review and retry."))
+                NotificationDetail.Generic -> NotificationCopy.Preview(fallback, body = tr("Open CollaborativeIA to review and retry."))
                 NotificationDetail.ChatNames -> NotificationCopy.Preview(chatLabel ?: fallback, body = tr("Message failed to send. Tap to review or retry."))
                 NotificationDetail.Previews -> NotificationCopy.Preview(
                     chatLabel ?: fallback,

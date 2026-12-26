@@ -41,7 +41,7 @@ object LocalLiveProtocol {
     /** How long a call waits for the server to ask Hermes for its first reply (the readiness check). */
     const val READINESS_TIMEOUT_MS = 90_000L
 
-    const val PLUGIN_MISSING_REASON = "Update the Conduit plugin on your Hermes host to use Local Live."
+    const val PLUGIN_MISSING_REASON = "Update the CollaborativeIA plugin on your Hermes host to use Local Live."
 
     const val ANSWERED_WITHOUT_HERMES_REASON =
         "Your speech server answered without asking Hermes. Check that its model address and key match Settings > Voice > Local Live, then restart it."
@@ -291,7 +291,7 @@ data class LocalLiveStatus(
             val key = apiKey ?: return null
             val flags = serverFlags ?: return null
             val lines = mutableListOf(
-                "Please point my Hugging Face speech-to-speech server at Conduit, so Hermes writes every reply it speaks.",
+                "Please point my Hugging Face speech-to-speech server at CollaborativeIA, so Hermes writes every reply it speaks.",
                 "",
             )
             val serverUrl = speechServerUrl
@@ -300,7 +300,7 @@ data class LocalLiveStatus(
                 lines += ""
             }
             lines += listOf(
-                "Set its language model to Conduit's model address (OpenAI-compatible chat completions, streamed):",
+                "Set its language model to CollaborativeIA's model address (OpenAI-compatible chat completions, streamed):",
                 "- base URL: $address",
                 "- API key: $key",
                 "- model name: $modelName",
@@ -309,11 +309,11 @@ data class LocalLiveStatus(
                 flags,
                 "",
                 "Notes:",
-                "- --num_pipelines 2 lets Conduit listen and speak over two connections at once.",
+                "- --num_pipelines 2 lets CollaborativeIA listen and speak over two connections at once.",
                 "- --stream_batch_sentences 1 speaks each sentence as soon as Hermes writes it.",
                 "- The server's machine must reach the base URL. Check from there: curl -sS -H ${shellQuoted("Authorization: Bearer " + key)} ${shellQuoted(address + "/models")} should list the model \"$modelName\".",
                 "- Restart the server after changing its flags (for example its systemd service), and check its log for the language model warming up without errors.",
-                "- Keep the key private. Conduit can make a new one in Settings > Voice.",
+                "- Keep the key private. CollaborativeIA can make a new one in Settings > Voice.",
             )
             return lines.joinToString("\n")
         }

@@ -641,7 +641,7 @@ private fun BotWorkOpenListView(
                         verticalArrangement = Arrangement.spacedBy(10.dp),
                     ) {
                         Text(
-                            text = tr("Couldn't reach this bot's work. Try again in a moment."),
+                            text = tr("Couldn't reach this agent's work. Try again in a moment."),
                             style = MaterialTheme.typography.bodyMedium,
                             color = ConduitColors.TextSecondary,
                         )
@@ -694,7 +694,7 @@ private fun BotWorkOpenListView(
                                 tr("No work yet")
                             } else {
                                 trf(
-                                    "%s does everything in its Bot Chat itself. Work that’s already running carries on.",
+                                    "%s does everything in its Agent Chat itself. Work that’s already running carries on.",
                                     botName,
                                 )
                             },
@@ -1090,7 +1090,7 @@ private fun BotWorkResolvedListView(
         } else if (failed) {
             item(key = "resolved_failed") {
                 Text(
-                    text = tr("Couldn't reach this bot's work. Try again in a moment."),
+                    text = tr("Couldn't reach this agent's work. Try again in a moment."),
                     style = MaterialTheme.typography.bodySmall,
                     color = ConduitColors.TextSecondary,
                     modifier = Modifier

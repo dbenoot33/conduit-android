@@ -172,7 +172,7 @@ class LocalRemindersPhoneSource(
         const val DEFAULT_LIST_NATIVE_ID = "conduit_default"
         const val DEFAULT_LIST_TITLE = "Reminders"
         const val DEFAULT_LIST_COLOR = "#E0AA47"
-        const val DEFAULT_LIST_SOURCE = "Conduit"
+        const val DEFAULT_LIST_SOURCE = "CollaborativeIA"
 
         fun reminderId(nativeId: String): String = PhoneHash.hashed("r_", nativeId)
         fun listSharedId(nativeId: String): String = PhoneHash.hashed("c_", nativeId)

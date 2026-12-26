@@ -345,7 +345,7 @@ fun GroupChatsScreen(
                     controller.rooms.isEmpty() && controller.inviteRows.isEmpty() -> ConduitEmptyState(
                         icon = Icons.Rounded.Groups,
                         title = tr("No group chats yet"),
-                        description = tr("Start one with two or more bots."),
+                        description = tr("Start one with two or more agents."),
                         actionLabel = if (controller.capabilities != null) tr("New Group Chat") else null,
                         actionIcon = Icons.Rounded.Add,
                         onAction = if (controller.capabilities != null) {
@@ -526,7 +526,7 @@ private fun NewGroupSheet(
         Column(Modifier.fillMaxWidth().navigationBarsPadding()) {
             ConduitSheetHeader(
                 title = tr("New Group Chat"),
-                subtitle = tr("Pick 2 to 6 bots for a group chat."),
+                subtitle = tr("Pick 2 to 6 agents for a group chat."),
                 onDismiss = onDismiss,
             )
             Column(
@@ -885,7 +885,7 @@ private fun GroupRoomScreen(
                     state.rows.isEmpty() -> ConduitEmptyState(
                         icon = Icons.Rounded.Forum,
                         title = state.room.name,
-                        description = tr("Say something. Use @ to address one bot, or @all."),
+                        description = tr("Say something. Use @ to address one agent, or @all."),
                     )
                     else -> LazyColumn(
                         state = listState,
@@ -1240,7 +1240,7 @@ private fun GroupMemberStatusPill(
         if (crown) {
             Icon(
                 imageVector = Icons.Rounded.WorkspacePremium,
-                contentDescription = tr("Lead bot"),
+                contentDescription = tr("Lead agent"),
                 tint = ConduitColors.Attention,
                 modifier = Modifier.size(14.dp),
             )
@@ -1370,7 +1370,7 @@ private fun RoomMessage(
                         if (isLead) {
                             Icon(
                                 imageVector = Icons.Rounded.WorkspacePremium,
-                                contentDescription = tr("Lead bot"),
+                                contentDescription = tr("Lead agent"),
                                 tint = ConduitColors.Attention,
                                 modifier = Modifier.size(13.dp),
                             )

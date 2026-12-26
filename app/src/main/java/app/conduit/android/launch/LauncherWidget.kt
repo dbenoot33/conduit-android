@@ -31,7 +31,7 @@ class LauncherWidget : AppWidgetProvider() {
     companion object {
         fun views(context: Context): RemoteViews {
             val views = RemoteViews(context.packageName, R.layout.widget_launcher)
-            views.setTextViewText(R.id.widget_title, tr("Open Conduit"))
+            views.setTextViewText(R.id.widget_title, tr("Open CollaborativeIA"))
             views.setTextViewText(R.id.widget_new_chat, tr("New Chat"))
             views.setTextViewText(R.id.widget_talk, tr("Talk"))
             views.setOnClickPendingIntent(R.id.widget_open, tap(context, WidgetLaunchLink.OPEN, 1))

@@ -188,7 +188,7 @@ internal fun WorkspaceEditDialogs(edits: WorkspaceEditsViewModel) {
             title = trf("Delete %s?", asked.entry.name),
             message = if (asked.entry.isDirectory) {
                 tr("The folder and everything in it are deleted from your Hermes host. This can't be undone.") + "\n\n" +
-                    tr("That includes anything Conduit doesn't list, such as .git, build folders and files that hold keys.")
+                    tr("That includes anything CollaborativeIA doesn't list, such as .git, build folders and files that hold keys.")
             } else {
                 tr("The file is deleted from your Hermes host. This can't be undone.")
             },

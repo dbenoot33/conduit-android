@@ -153,7 +153,7 @@ class CallsSettingsModel(
                         testing = false,
                         testRang = false,
                         testMessage = if (unreadable) {
-                            tr("Hermes answered in a way this version of Conduit doesn't understand. Update Conduit and try again.")
+                            tr("Hermes answered in a way this version of CollaborativeIA doesn't understand. Update CollaborativeIA and try again.")
                         } else {
                             tr("Couldn't reach Hermes to ring. Check your connection and try again.")
                         },

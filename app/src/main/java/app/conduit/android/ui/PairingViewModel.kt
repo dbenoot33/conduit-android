@@ -799,7 +799,7 @@ class PairingViewModel(
                     FirebaseRuntimeConfigParseResult.FailureReason.MALFORMED_JSON ->
                         tr("That google-services.json isn't valid JSON. Paste the file contents again.")
                     FirebaseRuntimeConfigParseResult.FailureReason.NO_MATCHING_CLIENT ->
-                        tr("That google-services.json has no Android app matching this app. Download the google-services.json for Conduit and paste it again.")
+                        tr("That google-services.json has no Android app matching this app. Download the google-services.json for CollaborativeIA and paste it again.")
                     FirebaseRuntimeConfigParseResult.FailureReason.MISSING_FIELD ->
                         tr("That google-services.json is missing required Firebase settings. Paste the complete file again.")
                 }

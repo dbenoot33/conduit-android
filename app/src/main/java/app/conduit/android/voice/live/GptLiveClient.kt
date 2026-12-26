@@ -159,9 +159,9 @@ class GptLiveClient(
                 throw GptLiveException(
                     when (billing) {
                         GptLiveBilling.Subscription ->
-                            tr("Hermes did not start GPT-Live on the ChatGPT subscription, so Conduit did not connect.")
+                            tr("Hermes did not start GPT-Live on the ChatGPT subscription, so CollaborativeIA did not connect.")
                         GptLiveBilling.Api ->
-                            tr("Hermes did not start GPT-Live on the API key, so Conduit did not connect. Update the Hermes notifier plugin.")
+                            tr("Hermes did not start GPT-Live on the API key, so CollaborativeIA did not connect. Update the Hermes notifier plugin.")
                     },
                     isTerminal = true,
                 )

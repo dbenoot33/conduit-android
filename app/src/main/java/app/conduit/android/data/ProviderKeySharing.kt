@@ -188,7 +188,7 @@ class ProviderKeySharing(
         get() = source.startsWith("env:", ignoreCase = true)
 
     companion object {
-        const val SHARED_KEY_LABEL = "Conduit (all profiles)"
-        const val OWN_KEY_LABEL = "Conduit (this profile)"
+        const val SHARED_KEY_LABEL = "CollaborativeIA (all profiles)"
+        const val OWN_KEY_LABEL = "CollaborativeIA (this profile)"
     }
 }

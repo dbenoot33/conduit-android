@@ -264,7 +264,7 @@ object MiniAppWeb {
      * worker forgets it on seeing the 423).
      */
     fun retiredPage(): String = notice(
-        tr("This app now opens inside Conduit"),
+        tr("This app now opens inside CollaborativeIA"),
         tr("Its dashboard uses App Lock, so it can't run outside Conduit. Open it from Conduit, and uninstall this copy from your home screen."),
         script = WIPE,
     )

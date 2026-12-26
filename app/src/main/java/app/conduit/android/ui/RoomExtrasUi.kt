@@ -188,7 +188,7 @@ fun RoomInviteSheet(
                 val chosen = if (joining && !justMe) picked.mapNotNull { n -> bots?.firstOrNull { it.name == n } } else emptyList()
                 val agents = if (joining && !justMe) {
                     RoomInviteAgent.agents(chosen, edited) ?: run {
-                        message = tr("Two of these bots would claim the same @handle. Rename one bot's title, then try again.")
+                        message = tr("Two of these agents would claim the same @handle. Rename one agent's title, then try again.")
                         return@launch
                     }
                 } else {
@@ -224,14 +224,14 @@ fun RoomInviteSheet(
 
             if (invite.status == "waiting") {
                 Text(
-                    trf("Bring up to %s of your bots", minOf(invite.places, RoomInviteLimits.MAX_AGENTS).toString()),
+                    trf("Bring up to %s of your agents", minOf(invite.places, RoomInviteLimits.MAX_AGENTS).toString()),
                     color = ConduitColors.TextSecondary, style = MaterialTheme.typography.labelMedium,
                 )
                 val roster = bots
                 if (roster == null) {
                     CircularProgressIndicator(Modifier.padding(16.dp).size(24.dp))
                 } else if (roster.isEmpty()) {
-                    Text(tr("None of your bots can join this one."), color = ConduitColors.TextSecondary, modifier = Modifier.padding(vertical = 8.dp))
+                    Text(tr("None of your agents can join this one."), color = ConduitColors.TextSecondary, modifier = Modifier.padding(vertical = 8.dp))
                 }
                 roster?.forEach { bot ->
                     val on = bot.name in picked

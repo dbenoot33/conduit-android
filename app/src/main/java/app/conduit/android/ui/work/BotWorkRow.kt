@@ -1673,9 +1673,9 @@ private fun WorkstreamScreenBox(
 ) {
     val view = LocalView.current
     val statusText = when {
-        item.screen == "controlling" -> tr("Using the bot's screen now")
-        item.screen == "waiting" -> tr("Waiting for the bot's screen")
-        else -> tr("Needs you on the bot's screen")
+        item.screen == "controlling" -> tr("Using the agent's screen now")
+        item.screen == "waiting" -> tr("Waiting for the agent's screen")
+        else -> tr("Needs you on the agent's screen")
     }
     val statusColor = if (item.screenAsk.isEmpty()) ConduitColors.TextSecondary else WorkPalette.Orange
 

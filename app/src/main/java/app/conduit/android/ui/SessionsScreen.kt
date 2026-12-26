@@ -1084,7 +1084,7 @@ fun SessionsScreen(
                                 if (on && appLock.needsUnlock(guarded)) {
                                     dashboardScope.launch {
                                         val activity = botContext.findFragmentActivity() ?: return@launch
-                                        if (!BiometricAuth.authenticate(activity, tr("Unlock Conduit"))) return@launch
+                                        if (!BiometricAuth.authenticate(activity, tr("Unlock CollaborativeIA"))) return@launch
                                         appLock.unlocked()
                                         combined?.refresh()
                                     }
@@ -1098,7 +1098,7 @@ fun SessionsScreen(
                                     val guarded = entry.credentials()
                                     if (appLock.needsUnlock(guarded)) {
                                         val activity = botContext.findFragmentActivity() ?: return@launch
-                                        if (!BiometricAuth.authenticate(activity, tr("Unlock Conduit"))) return@launch
+                                        if (!BiometricAuth.authenticate(activity, tr("Unlock CollaborativeIA"))) return@launch
                                         appLock.unlocked()
                                     }
                                     openInfoPage = null

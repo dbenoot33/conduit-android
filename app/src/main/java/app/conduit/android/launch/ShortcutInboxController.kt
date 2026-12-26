@@ -29,12 +29,12 @@ class ShortcutLogError(message: String) : Exception(message) {
     companion object {
         val Empty get() = ShortcutLogError(tr("There's nothing to log. Give Log to Hermes some details."))
         val TooOld get() = ShortcutLogError(tr("This event is older than the 30 days Hermes keeps, so it wasn't logged."))
-        val PluginTooOld get() = ShortcutLogError(tr("Update the Conduit plugin on your Hermes host to log events. This one was kept on the phone and goes after the update."))
+        val PluginTooOld get() = ShortcutLogError(tr("Update the CollaborativeIA plugin on your Hermes host to log events. This one was kept on the phone and goes after the update."))
         fun pluginOff(remedy: String) = ShortcutLogError(trf("%s This one was kept on the phone and goes once the plugin is on.", remedy))
-        val PluginMissing get() = ShortcutLogError(tr("Update the Conduit plugin on your Hermes host to log events. This one wasn't kept."))
+        val PluginMissing get() = ShortcutLogError(tr("Update the CollaborativeIA plugin on your Hermes host to log events. This one wasn't kept."))
         val NotConnected get() = ShortcutLogError(tr("Conduit couldn't reach Hermes, so this was kept on the phone. It goes with the next event, or open Conduit."))
-        val NotReachable get() = ShortcutLogError(tr("Conduit couldn't reach Hermes, so this wasn't kept. Open Conduit once, then try again."))
-        val NotStored get() = ShortcutLogError(tr("Conduit couldn't keep this on the phone. Open Conduit, then try again."))
+        val NotReachable get() = ShortcutLogError(tr("CollaborativeIA couldn't reach Hermes, so this wasn't kept. Open CollaborativeIA once, then try again."))
+        val NotStored get() = ShortcutLogError(tr("CollaborativeIA couldn't keep this on the phone. Open CollaborativeIA, then try again."))
     }
 }
 

@@ -239,13 +239,13 @@ class WorkspaceApi(private val http: DashboardHttp) {
         const val CALL_TIMEOUT_MS = 45_000L
 
         private const val DEFAULT_PROFILE = "default"
-        private const val INEXACT_PATH = "Conduit can't change files or folders whose path starts or ends with a space."
-        private const val UNCHECKED_PATH = "Conduit couldn't check this on your Hermes host, so nothing was changed. Try again."
+        private const val INEXACT_PATH = "CollaborativeIA can't change files or folders whose path starts or ends with a space."
+        private const val UNCHECKED_PATH = "CollaborativeIA couldn't check this on your Hermes host, so nothing was changed. Try again."
         private const val LINKED_PATH =
             "This is a link, or its path leads somewhere else, so nothing was changed. Change it from your computer."
 
         /** iOS `Failure.malformed`, in the words the room files' upload uses. */
-        const val MALFORMED = "The host's answer couldn't be read. Update the Conduit plugin and try again."
+        const val MALFORMED = "The host's answer couldn't be read. Update the CollaborativeIA plugin and try again."
     }
 }
 

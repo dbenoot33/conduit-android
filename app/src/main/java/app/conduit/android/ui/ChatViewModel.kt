@@ -736,7 +736,7 @@ class ChatViewModel(
                 // waits and that the way back is the header's back button,
                 // rather than a bare refusal over an empty chat.
                 val message = if (resumeNotFoundExhausted && waitingOpen?.approvalTap == true) {
-                    tr("Hermes is waiting on an approval, but Conduit couldn't open that chat. Go back and try again.")
+                    tr("Hermes is waiting on an approval, but CollaborativeIA couldn't open that chat. Go back and try again.")
                 } else {
                     dashboardErrorMessage(t)
                 }

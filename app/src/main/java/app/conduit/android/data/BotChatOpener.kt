@@ -63,5 +63,5 @@ class BotChatOpener(private val gateway: BotChatGateway) {
         null
     }
 
-    class LookupFailed : Exception(tr("This bot's chat could not be looked up. Try again."))
+    class LookupFailed : Exception(tr("This agent's chat could not be looked up. Try again."))
 }

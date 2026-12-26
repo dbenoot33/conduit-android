@@ -53,8 +53,8 @@ object MiniAppAsk {
             ?.takeIf { it.instance == loaded.instance }
             ?: return false to tr("This app was removed")
         // A browser call may have waited for its turn while App Lock was turned on; re-check at dispatch.
-        if (browser && guardedByAppLock(app, record)) return false to tr("This app now opens only inside Conduit")
-        if (locked(app, record)) return false to tr("Open Conduit and unlock it, then try again")
+        if (browser && guardedByAppLock(app, record)) return false to tr("This app now opens only inside CollaborativeIA")
+        if (locked(app, record)) return false to tr("Open CollaborativeIA and unlock it, then try again")
         fun allowed() = AgentWidgetLogic.ownsDashboard(record.dashboardId, app.dashboardRegistry.activeId()) &&
             isCurrent(app, record) && (!browser || !guardedByAppLock(app, record))
         if (!allowed()) return false to tr("Sign in to the dashboard this app was saved on")

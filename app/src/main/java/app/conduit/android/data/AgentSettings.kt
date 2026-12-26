@@ -10,10 +10,10 @@ import kotlinx.serialization.json.put
 
 /** The user's "Let Hermes change settings" choice, on this phone, strictest first (iOS `AgentSettingsMode`). */
 enum class AgentSettingsMode(val key: String, val title: String, val summary: String) {
-    Off("off", "Off", "Hermes can explain Conduit's settings but can't change them."),
+    Off("off", "Off", "Hermes can explain CollaborativeIA's settings but can't change them."),
     Ask(
         "ask", "Ask me every time",
-        "When you ask Hermes to change a setting, Conduit shows the change and waits for you to approve it.",
+        "When you ask Hermes to change a setting, CollaborativeIA shows the change and waits for you to approve it.",
     ),
     Small(
         "small", "Small changes without asking",
@@ -103,11 +103,11 @@ sealed interface AgentSettingDecision {
         /** Checks a request against this phone's own list and the user's [mode], never the tier the request claims. */
         fun of(request: AgentSettingRequest, setting: AgentSetting?, mode: AgentSettingsMode): AgentSettingDecision {
             if (setting == null || !setting.accepts(request.value)) {
-                return Answer("refused", "Conduit doesn't let Hermes change this setting to that value.")
+                return Answer("refused", "CollaborativeIA doesn't let Hermes change this setting to that value.")
             }
             val current = setting.read()
             return when {
-                mode == AgentSettingsMode.Off -> Answer("refused", "The user turned off Hermes changing Conduit settings.")
+                mode == AgentSettingsMode.Off -> Answer("refused", "The user turned off Hermes changing CollaborativeIA settings.")
                 current == request.value -> Answer("applied", "It already had that value.")
                 request.from != null && request.from != current ->
                     Answer("conflict", "The user changed this setting after Hermes read it; the user's value was kept.")

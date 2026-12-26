@@ -9,13 +9,13 @@
     <string name="l_003b44f55ed9" formatted="false">"Hermesから無効なフォールバック音声が返されました。"</string>
     <string name="l_004fe838fee9" formatted="false">"ダッシュボードのサインインの有効期限が切れているか許可されていないため、Hermesに拒否されました。もう一度サインインしてから、再度お試しください。"</string>
     <string name="l_0066160dc521" formatted="false">"スケジュール済みジョブを再開できませんでした：%s"</string>
-    <string name="l_007c43e9eea7" formatted="false">"着信はありませんでした：このプロフィールとペアリングされたデバイスがなく、通話を待っている Conduit のコンピュータもありません。"</string>
+    <string name="l_007c43e9eea7" formatted="false">"着信はありませんでした：このプロフィールとペアリングされたデバイスがなく、通話を待っている CollaborativeIA のコンピュータもありません。"</string>
     <string name="l_0084e8faecb6" formatted="false">"折りたたみ"</string>
     <string name="l_008afff0dc58" formatted="false">"他の人が画面の操作を引き継ぎました。"</string>
     <string name="l_009bf6b90cde" formatted="false">"新しいチャット"</string>
     <string name="l_00b463b5016f" formatted="false">"コネクタはまだありません"</string>
     <string name="l_00ca39f94dce" formatted="false">"ボットの画面を使用中"</string>
-    <string name="l_00e24c3eb806" formatted="false">"そのプロフィールは別のHermesダッシュボードにあります。先にConduitでそのダッシュボードに切り替えてから、もう一度実行してください。"</string>
+    <string name="l_00e24c3eb806" formatted="false">"そのプロフィールは別のHermesダッシュボードにあります。先にCollaborativeIAでそのダッシュボードに切り替えてから、もう一度実行してください。"</string>
     <string name="l_00fa4519c9b6" formatted="false">"Pulseはメッセージを書く前に、カレンダー、リマインダー、連絡先、アラームを確認したり、マップで場所を調べたり、約束のフォローアップではウェブを検索したりできます。iPhoneの内容を変更することはありません。"</string>
     <string name="l_0121d0993be6" formatted="false">"ボットの画面には、Linuxホスト上の最新のHermesが必要です。"</string>
     <string name="l_01373e9208b8" formatted="false">"アラームを取り消す"</string>
@@ -30,7 +30,7 @@
     <string name="l_0231ebddd908" formatted="false">"まだ何も保存されていません。追加は必須ではありません。Hermes は初めてログインが必要になったときに尋ねます。事前に入力するには「追加」を使います。"</string>
     <string name="l_023726754e0b" formatted="false">"音声サーバーに接続しました。"</string>
     <string name="l_02375ffd52f6" formatted="false">"スケジュール済みジョブを実行できませんでした：%s"</string>
-    <string name="l_0254237e0466" formatted="false">"イベントを記録するには、HermesホストのConduitプラグインをアップデートしてください。このイベントはiPhoneに保管され、アップデート後に送信されます。"</string>
+    <string name="l_0254237e0466" formatted="false">"イベントを記録するには、HermesホストのCollaborativeIAプラグインをアップデートしてください。このイベントはiPhoneに保管され、アップデート後に送信されます。"</string>
     <string name="l_027cc15a004b" formatted="false">"このグループチャットを読み込めませんでした：%s"</string>
     <string name="l_029d918e8922" formatted="false">"デフォルト（%s）"</string>
     <string name="l_02ad59e77cd2" formatted="false">"新規プロファイル"</string>
@@ -97,8 +97,8 @@
     <string name="l_08a139a9bf51" formatted="false">"確認せずに実行"</string>
     <string name="l_08cdfcd5e675" formatted="false">"電話をかけます"</string>
     <string name="l_08de98d81472" formatted="false">"マイクを一時停止中"</string>
-    <string name="l_08e86860d654" formatted="false">"Conduitの予測"</string>
-    <string name="l_08ec71b3c46c" formatted="false">"Conduitは通話を開始できませんでした。もう一度お試しください。"</string>
+    <string name="l_08e86860d654" formatted="false">"CollaborativeIAの予測"</string>
+    <string name="l_08ec71b3c46c" formatted="false">"CollaborativeIAは通話を開始できませんでした。もう一度お試しください。"</string>
     <string name="l_090ec5f560fc" formatted="false">"タスク"</string>
     <string name="l_0911cce79bf0" formatted="false">"完了にする"</string>
     <string name="l_091bd72f5876" formatted="false">"期限"</string>
@@ -128,7 +128,7 @@
     <string name="l_0aa1dddfe22c" formatted="false">"前回の実行の出力を使用"</string>
     <string name="l_0aa701170603" formatted="false">"既存のHTTPSドメインを使用"</string>
     <string name="l_0b09326eddde" formatted="false">"通話中のため、スクリーンショットはショートカットが指定したプロファイルではなく、このプロファイルにあります。"</string>
-    <string name="l_0b1580469d34" formatted="false">"送信する前に Conduit の時間切れになりました。何も送信されていません。もう一度お試しください。"</string>
+    <string name="l_0b1580469d34" formatted="false">"送信する前に CollaborativeIA の時間切れになりました。何も送信されていません。もう一度お試しください。"</string>
     <string name="l_0b1d6c0b1a56" formatted="false">"準備中…"</string>
     <string name="l_0b58a99403fd" formatted="false">"通知オフ"</string>
     <string name="l_0b5c2e93ebcf" formatted="false">"ワークストリームは、Hermesでのこのボットのチャットと同じように承認を求めます。"</string>
@@ -152,7 +152,7 @@
     <string name="l_0d54b8391cd9" formatted="false">"圧縮のタイムアウト"</string>
     <string name="l_0d5970601d13" formatted="false">"%s をインストール"</string>
     <string name="l_0d9d0df1102b" formatted="false">"対応が必要"</string>
-    <string name="l_0db80c25cc40" formatted="false">"Conduitはサーバーに接続できましたが、そのTLS証明書はこのアドレス用に発行されていません。証明書に記載された名前またはIPアドレスで接続するか、このアドレスを証明書に追加してください。"</string>
+    <string name="l_0db80c25cc40" formatted="false">"CollaborativeIAはサーバーに接続できましたが、そのTLS証明書はこのアドレス用に発行されていません。証明書に記載された名前またはIPアドレスで接続するか、このアドレスを証明書に追加してください。"</string>
     <string name="l_0dc3807292e2" formatted="false">"すべてのライブページ"</string>
     <string name="l_0dd1383a0b6d" formatted="false">"Hermesから「%s」を削除します。フォルダ、ファイル、チャットは保持されます。"</string>
     <string name="l_0ddc476fd94b" formatted="false">"Hermesの通話設定を読み込めませんでした。"</string>
@@ -170,9 +170,9 @@
     <string name="l_0f0973483d91" formatted="false">"消音"</string>
     <string name="l_0f12d53a010b" formatted="false">"スキル、ツール、MCP サーバーを読み込めませんでした。"</string>
     <string name="l_0f14985f9579" formatted="false">"%s は %s に影響するかもしれません"</string>
-    <string name="l_0f2716302863" formatted="false">"ライブページには、Hermesホスト上の新しいConduitプラグインが必要です。"</string>
+    <string name="l_0f2716302863" formatted="false">"ライブページには、Hermesホスト上の新しいCollaborativeIAプラグインが必要です。"</string>
     <string name="l_0f2bd6372af1" formatted="false">"%1$sから · %2$s"</string>
-    <string name="l_0f3799e4f23d" formatted="false">"一時停止中：このダッシュボードにもう一度サインインしてください。Conduitを開くと、共有が再開されて遅れを取り戻します。"</string>
+    <string name="l_0f3799e4f23d" formatted="false">"一時停止中：このダッシュボードにもう一度サインインしてください。CollaborativeIAを開くと、共有が再開されて遅れを取り戻します。"</string>
     <string name="l_0f509c8bc4f6" formatted="false">"Hermesが続けるにはあなたの許可が必要です：%s。1回だけ許可するなら「はい」、しないなら「いいえ」と言ってください。"</string>
     <string name="l_0f53911eaa4e" formatted="false">"もう知っていた"</string>
     <string name="l_0f6afd173e88" formatted="false">"新しいKanbanタスクの詳細を補います。"</string>
@@ -195,7 +195,7 @@
     <string name="l_10e0ab4c7b68" formatted="false">"· 承認が必要"</string>
     <string name="l_10e144b35710" formatted="false">"ループを停止"</string>
     <string name="l_10eeedd1ae22" formatted="false">"これは私のチャット「%1$s」で出てきたものです（セッション %2$s）。話の内容がもっと必要なら、そちらを見てください。"</string>
-    <string name="l_10f19ca8e968" formatted="false">"ConduitはHermesでそのチャットを確認できなかったため、何も送信されませんでした。もう一度お試しください。"</string>
+    <string name="l_10f19ca8e968" formatted="false">"CollaborativeIAはHermesでそのチャットを確認できなかったため、何も送信されませんでした。もう一度お試しください。"</string>
     <string name="l_1105f64ce0f5" formatted="false">"ほかのダッシュボード"</string>
     <string name="l_114f63780c16" formatted="false">"保留（実行しない）"</string>
     <string name="l_1153a58d5762" formatted="false">"ここのチャットはフィルタ &gt; ソース &gt; チャットに表示で非表示になっています。もう一度チェックすると表示されます。"</string>
@@ -303,7 +303,7 @@
     <string name="l_19adc47be34b" formatted="false">"フォルダ"</string>
     <string name="l_19b941598861" formatted="false">"毎時%s分"</string>
     <string name="l_19bd8b599a9d" formatted="false">"このカードのコードが停止したため、届いたままの状態で表示しています。"</string>
-    <string name="l_19c9afeb4907" formatted="false">"自宅で、Hermesマシンと同じネットワーク上からConduitを使いますか？「Hermesと同じネットワークに接続している」を選択してください。"</string>
+    <string name="l_19c9afeb4907" formatted="false">"自宅で、Hermesマシンと同じネットワーク上からCollaborativeIAを使いますか？「Hermesと同じネットワークに接続している」を選択してください。"</string>
     <string name="l_19cce7d86ab3" formatted="false">"このアプリにはツールがありません。"</string>
     <string name="l_19d568426860" formatted="false">"%s：夕方は通知しない"</string>
     <string name="l_19da0059b988" formatted="false">"%s の位置情報データを削除"</string>
@@ -350,7 +350,7 @@
     <string name="l_1d9e9f4bfd77" formatted="false">"カテゴリの設定に従う"</string>
     <string name="l_1dd6a17cb403" formatted="false">"仕組み"</string>
     <string name="l_1e52c6aa2b18" formatted="false">"ループを再開"</string>
-    <string name="l_1e5c10ab599c" formatted="false">"Conduit 用に Hermes の Web アプリを準備してください。Hermes のゲートウェイがすでに Web アプリを提供している場合 (config.yaml の webapp.enabled) はそれを使ってください。単独の `hermes dashboard` がすでに動いている場合は、それを使い続けてください。どちらでもなければ、別の `hermes dashboard` を起動するのではなく、ゲートウェイで Web アプリを有効にしてください。認証が必須になっていることを確認し、準備ができたら使用しているポートを教えてください。認証は無効にしないでください。"</string>
+    <string name="l_1e5c10ab599c" formatted="false">"CollaborativeIA 用に Hermes の Web アプリを準備してください。Hermes のゲートウェイがすでに Web アプリを提供している場合 (config.yaml の webapp.enabled) はそれを使ってください。単独の `hermes dashboard` がすでに動いている場合は、それを使い続けてください。どちらでもなければ、別の `hermes dashboard` を起動するのではなく、ゲートウェイで Web アプリを有効にしてください。認証が必須になっていることを確認し、準備ができたら使用しているポートを教えてください。認証は無効にしないでください。"</string>
     <string name="l_1ebb58147e38" formatted="false">"タスクが完了しました"</string>
     <string name="l_1edcc940f9a3" formatted="false">"%sに質問しました"</string>
     <string name="l_1edd0e01f355_other" formatted="false">"ほかに%s件が待機中"</string>
@@ -380,7 +380,7 @@
     <string name="l_20677f93a0b9" formatted="false">"Qwen Live のリクエストに失敗しました。モデル、ワークスペース、クォータを確認してください。"</string>
     <string name="l_2067ad74d3e0" formatted="false">"スラッグは1〜64文字の英小文字または数字で指定してください。2文字目以降にはハイフンとアンダースコアも使用できます。"</string>
     <string name="l_20716e9262a7" formatted="false">"使用中"</string>
-    <string name="l_207330c5b99d" formatted="false">"一時停止中：このダッシュボードに再度サインインしてください。Conduitを開くと位置情報の送信が再開されます。"</string>
+    <string name="l_207330c5b99d" formatted="false">"一時停止中：このダッシュボードに再度サインインしてください。CollaborativeIAを開くと位置情報の送信が再開されます。"</string>
     <string name="l_207f8ed67257" formatted="false">"通話を拒否したり出られなかったりした場合は、次にそのチャットでメッセージを送ったときにHermesに伝わります。"</string>
     <string name="l_20c0143ac2ee" formatted="false">"このHermesサーバではGrok Liveを利用できません。"</string>
     <string name="l_20c7c5522fc2" formatted="false">"準備完了"</string>
@@ -405,7 +405,7 @@
     <string name="l_22cbded621a1" formatted="false">"このイベントはHermesが保管する30日より古いため、記録されませんでした。"</string>
     <string name="l_22e02947d7be" formatted="false">"ダッシュボードの認証情報"</string>
     <string name="l_2302763846d4" formatted="false">"音声会話中は画面をオンのままにする"</string>
-    <string name="l_230f2c76d893" formatted="false">"ボットに画像が設定されるまで表示されます。この色がConduitでのボットの色になります。"</string>
+    <string name="l_230f2c76d893" formatted="false">"ボットに画像が設定されるまで表示されます。この色がCollaborativeIAでのボットの色になります。"</string>
     <string name="l_23337a30c041" formatted="false">"記録された内容を見るには、Hermesダッシュボードに接続してください。"</string>
     <string name="l_233840374b17" formatted="false">"日付が変わりました"</string>
     <string name="l_236a2cabd072" formatted="false">"保存済みのダッシュボード"</string>
@@ -443,7 +443,7 @@
     <string name="l_2745debaa64a" formatted="false">"エリア"</string>
     <string name="l_27550c4e6dac" formatted="false">"目標を一時停止"</string>
     <string name="l_27a01d477203" formatted="false">"アンバー"</string>
-    <string name="l_27b42150e42a" formatted="false">"Conduitのインターフェイスで使用する言語を選択します。音声、文字起こし、プロバイダの言語設定には影響しません。"</string>
+    <string name="l_27b42150e42a" formatted="false">"CollaborativeIAのインターフェイスで使用する言語を選択します。音声、文字起こし、プロバイダの言語設定には影響しません。"</string>
     <string name="l_27bed13a88c6" formatted="false">"シグナル"</string>
     <string name="l_280576578484" formatted="false">"Hermesに再接続しました。"</string>
     <string name="l_283aec408bab" formatted="false">"聞き取りと読み上げを同時にできるよう、パイプライン 2 つで起動してください。"</string>
@@ -466,7 +466,7 @@
     <string name="l_29a10ae9cad4" formatted="false">"Hermesのサーバで問題が発生しました。Hermesのログを確認してから、もう一度お試しください。"</string>
     <string name="l_29c5ff60169d" formatted="false">"場所を追加"</string>
     <string name="l_29cd078c8acb" formatted="false">"Hermesはこのチャットで以前のリクエストをまだ処理しています。完了してからもう一度質問してください。"</string>
-    <string name="l_29fbf39c8c62" formatted="false">"Hermes Conduitは、ご自身（またはアシスタント）が運用するHermesダッシュボードに接続します。Conduitから接続するには、ダッシュボードが起動している必要があります。"</string>
+    <string name="l_29fbf39c8c62" formatted="false">"Hermes CollaborativeIAは、ご自身（またはアシスタント）が運用するHermesダッシュボードに接続します。CollaborativeIAから接続するには、ダッシュボードが起動している必要があります。"</string>
     <string name="l_2a20c7503389" formatted="false">"会話"</string>
     <string name="l_2a343badeac3" formatted="false">"連続会話"</string>
     <string name="l_2a37335eebda" formatted="false">"心臓"</string>
@@ -491,13 +491,13 @@
     <string name="l_2b83a6d4a0b2" formatted="false">"事前スクリプト付きエージェント"</string>
     <string name="l_2b884e0d61b4" formatted="false">"Hermesと同じネットワークに接続している"</string>
     <string name="l_2b9006411831" formatted="false">"証明書のフィンガープリントをHermesに聞く"</string>
-    <string name="l_2bac3dd7a263" formatted="false">"Predictiveが高速モデルを使うときの、Conduitの返信候補と下書きの予測です。"</string>
+    <string name="l_2bac3dd7a263" formatted="false">"Predictiveが高速モデルを使うときの、CollaborativeIAの返信候補と下書きの予測です。"</string>
     <string name="l_2bcd86ebcdb0" formatted="false">"質問のタイムアウト"</string>
     <string name="l_2bce55299a07" formatted="false">"待機中：データは共有をオンにしたダッシュボードにのみ送信されます。同期するには、そのダッシュボードに切り替えてください。"</string>
     <string name="l_2bd382248ebe" formatted="false">"%s を作成しました（%s の完全なコピー）が、見た目はコピーされませんでした。"</string>
     <string name="l_2bd9d932d7b4" formatted="false">"わかる項目だけ入力し、残りは空欄のままで構いません。"</string>
     <string name="l_2c3cafa4db3f" formatted="false">"ファイル"</string>
-    <string name="l_2c3d680a580b" formatted="false">"Conduit"</string>
+    <string name="l_2c3d680a580b" formatted="false">"CollaborativeIA"</string>
     <string name="l_2c52af856ad5" formatted="false">"同時に開始した委任エージェントが、最初の1つが回答を始めるまで待つ秒数です。キャッシュされたプロンプトを共有できます。0はオフです。"</string>
     <string name="l_2c68736c5d8e" formatted="false">"別のカンバンの変更をまだ保存中です。"</string>
     <string name="l_2c924e308820" formatted="false">"メモ"</string>
@@ -529,7 +529,7 @@
     <string name="l_2eb56be3c2d9" formatted="false">"ソース"</string>
     <string name="l_2eb67a6d3ffe" formatted="false">"朝は通知しない"</string>
     <string name="l_2eba6a03b89a" formatted="false">"ピンを外す"</string>
-    <string name="l_2edf5461af4b" formatted="false">"HermesがChatGPTサブスクリプションでGPT-Liveを開始しなかったため、Conduitは接続しませんでした。"</string>
+    <string name="l_2edf5461af4b" formatted="false">"HermesがChatGPTサブスクリプションでGPT-Liveを開始しなかったため、CollaborativeIAは接続しませんでした。"</string>
     <string name="l_2f077421dd1f" formatted="false">"ライブページ"</string>
     <string name="l_2f282dabaa38" formatted="false">"全メンバーが覚えておくべきこと"</string>
     <string name="l_2f2e89d6027c" formatted="false">"ハブのスキルを見てインストールするには Hermes をアップデートしてください。"</string>
@@ -574,7 +574,7 @@
     <string name="l_3293ee238a0e" formatted="false">"有効なダッシュボードURLを入力してください。"</string>
     <string name="l_329ebb03f51b" formatted="false">"%sがあなたのエージェントを外しました"</string>
     <string name="l_32b8d54a489f" formatted="false">"ホストから鍵が返されませんでした。"</string>
-    <string name="l_32c83a5cf104" formatted="false">"「%s」のように、2語以上にしてください。Conduitが名前を聞き間違える場合は、別の表記を追加してください。"</string>
+    <string name="l_32c83a5cf104" formatted="false">"「%s」のように、2語以上にしてください。CollaborativeIAが名前を聞き間違える場合は、別の表記を追加してください。"</string>
     <string name="l_32c996ba80ec" formatted="false">"1時間"</string>
     <string name="l_32d7fe4cc820" formatted="false">"グループチャットを開く"</string>
     <string name="l_32e973b03be0" formatted="false">"Hermesがイベントを追加しています"</string>
@@ -609,7 +609,7 @@
     <string name="l_3585cd0a0266" formatted="false">"ここで開始すると起動し、しばらく誰も使わないと停止します。"</string>
     <string name="l_3587fb25480c" formatted="false">"フィードを削除…"</string>
     <string name="l_35c56cb4c1ee" formatted="false">"%1$sから招待されました・回答期限：%2$s"</string>
-    <string name="l_35d83eb13d42" formatted="false">"Windows PC や Mac の Conduit に、何も入力せずにサインインできます。そちらで Conduit を開き、「iPhone とペアリング」を選んで、表示されたコードをスキャンしてください。"</string>
+    <string name="l_35d83eb13d42" formatted="false">"Windows PC や Mac の CollaborativeIA に、何も入力せずにサインインできます。そちらで CollaborativeIA を開き、「iPhone とペアリング」を選んで、表示されたコードをスキャンしてください。"</string>
     <string name="l_35f49dcfbfb2" formatted="false">"送信済み"</string>
     <string name="l_35fbb7ab67f7" formatted="false">"サインインが必要です"</string>
     <string name="l_3606d0275a9e" formatted="false">"Hermesがリマインダーの追加を求めています"</string>
@@ -668,7 +668,7 @@
     <string name="l_3b2eb5131055" formatted="false">"毎日"</string>
     <string name="l_3b3b27278273" formatted="false">"Hermes Index の人気スキル。Hermes はインストール前に各スキルをスキャンします。"</string>
     <string name="l_3b4b291f0122" formatted="false">"作業をまとめる"</string>
-    <string name="l_3b4d34ecd061" formatted="false">"そのチャットは別のHermesダッシュボードにあります。先にConduitでそのダッシュボードに切り替えてから、もう一度実行してください。"</string>
+    <string name="l_3b4d34ecd061" formatted="false">"そのチャットは別のHermesダッシュボードにあります。先にCollaborativeIAでそのダッシュボードに切り替えてから、もう一度実行してください。"</string>
     <string name="l_3b4dfc971393" formatted="false">"作業中"</string>
     <string name="l_3bb6c0b4b0d7" formatted="false">"音声設定を読み込めなかったため、この変更を保存できませんでした。"</string>
     <string name="l_3c12d8b2eee5" formatted="false">"ハートビートを一時停止"</string>
@@ -694,7 +694,7 @@
     <string name="l_3db64d73bf4e" formatted="false">"Hermes で文字起こしできませんでした: %s"</string>
     <string name="l_3db85cf60035" formatted="false">"Hermesから質問があります。"</string>
     <string name="l_3dcbecf2519e" formatted="false">"朝のブリーフ"</string>
-    <string name="l_3de95d8028a4" formatted="false">"ConduitがHermesホストの受信箱に接続できませんでした。しばらくしてからもう一度お試しください。"</string>
+    <string name="l_3de95d8028a4" formatted="false">"CollaborativeIAがHermesホストの受信箱に接続できませんでした。しばらくしてからもう一度お試しください。"</string>
     <string name="l_3e0113493e87" formatted="false">"周期記録"</string>
     <string name="l_3e0d4b36fa8c" formatted="false">"オフにするとサインインは残りますが、アプリのツールは使われなくなります。"</string>
     <string name="l_3e22e58258a5" formatted="false">"クラウドブラウザを設定していても、プライベートネットワークのアドレスはローカルブラウザで開きます。"</string>
@@ -715,11 +715,11 @@
     <string name="l_3fdb400de05c" formatted="false">"ブラウザでのサインインが必要"</string>
     <string name="l_3fdfdede01f7" formatted="false">"このチャットのフォルダ"</string>
     <string name="l_3fea948b49f8" formatted="false">"スケジュール済みジョブ"</string>
-    <string name="l_3fec8f491f88" formatted="false">"HermesからConduitが解釈できないカンバンの応答が返されました。通常はHermesとConduitをアップデートすると解決します。"</string>
+    <string name="l_3fec8f491f88" formatted="false">"HermesからCollaborativeIAが解釈できないカンバンの応答が返されました。通常はHermesとCollaborativeIAをアップデートすると解決します。"</string>
     <string name="l_4029703e9194" formatted="false">"一時停止中：%s"</string>
     <string name="l_402a93d1164b" formatted="false">"スクワークル"</string>
     <string name="l_40343dab3a33" formatted="false">"残す"</string>
-    <string name="l_4046f3bc0ca5" formatted="false">"Conduitはダッシュボードとの安全な接続を確立できませんでした。サーバのTLS証明書の設定に誤りがある可能性があります。"</string>
+    <string name="l_4046f3bc0ca5" formatted="false">"CollaborativeIAはダッシュボードとの安全な接続を確立できませんでした。サーバのTLS証明書の設定に誤りがある可能性があります。"</string>
     <string name="l_408620e7bf04" formatted="false">"Hermesが続行するには、あなたの回答が必要です。"</string>
     <string name="l_40ab5f0b0879" formatted="false">"着信はありませんでした：リレーはこのプロフィールのデバイスを認識しなくなっています。「設定」&gt;「通知」でこのプロフィールをもう一度ペアリングしてください。"</string>
     <string name="l_40bef7570dd2" formatted="false">"空欄にする"</string>
@@ -745,7 +745,7 @@
     <string name="l_43182644bba4" formatted="false">"%s について気づいたこと"</string>
     <string name="l_4321629840a1" formatted="false">"完了にしました"</string>
     <string name="l_434dddc1ba0e" formatted="false">"%sから下降、改善"</string>
-    <string name="l_436b02bc9900" formatted="false">"ConduitがセルフホストのHermesダッシュボードに接続する方法を選択してください。あとで変更できます。"</string>
+    <string name="l_436b02bc9900" formatted="false">"CollaborativeIAがセルフホストのHermesダッシュボードに接続する方法を選択してください。あとで変更できます。"</string>
     <string name="l_437736fdb5bb" formatted="false">"ジョブ"</string>
     <string name="l_438071b39990" formatted="false">"Hermesがリマインダーの変更を求めています"</string>
     <string name="l_4399afd8bf1e" formatted="false">"会話がターンの上限に達しました。"</string>
@@ -780,10 +780,10 @@
     <string name="l_45e36dd93e0f" formatted="false">"親切"</string>
     <string name="l_465f236cd387" formatted="false">"あなたが %s に伝えたこと"</string>
     <string name="l_468011883f77" formatted="false">"カレンダーから削除しました"</string>
-    <string name="l_468231b16e82" formatted="false">"Conduitはその画像を読み込めませんでした。もう一度コピーしてみてください。"</string>
+    <string name="l_468231b16e82" formatted="false">"CollaborativeIAはその画像を読み込めませんでした。もう一度コピーしてみてください。"</string>
     <string name="l_4683c21fd204" formatted="false">"置き換える"</string>
     <string name="l_4692078ca087" formatted="false">"ボットホームでこの見出しの下に表示されます。"</string>
-    <string name="l_469601856d28" formatted="false">"ConduitはHermesに接続できませんでした。Conduitを開いて接続を確認してください。"</string>
+    <string name="l_469601856d28" formatted="false">"CollaborativeIAはHermesに接続できませんでした。CollaborativeIAを開いて接続を確認してください。"</string>
     <string name="l_46a6668888b8" formatted="false">"これより長い行はこの文字数で切り詰められます。"</string>
     <string name="l_46abe2961fed" formatted="false">"バックグラウンドのエージェント処理が完了しました"</string>
     <string name="l_46b885d1d712" formatted="false">"スマート"</string>
@@ -806,7 +806,7 @@
     <string name="l_48103ea908c9" formatted="false">"コネクタを使用中"</string>
     <string name="l_4813b678b8c8" formatted="false">"SSH バックエンド: エクスポートした変数をコマンド間で保持します。作業ディレクトリは常に引き継がれます。"</string>
     <string name="l_48755adafe81" formatted="false">"シェイクスピア"</string>
-    <string name="l_48cbea558455" formatted="false">"Hermesはまだ作業中です。回答はConduitのチャットに届きます。"</string>
+    <string name="l_48cbea558455" formatted="false">"Hermesはまだ作業中です。回答はCollaborativeIAのチャットに届きます。"</string>
     <string name="l_48e324256331" formatted="false">"画像を処理中"</string>
     <string name="l_48e601a6ec20" formatted="false">"1時間あたりの通話数: %s"</string>
     <string name="l_48f34421916b" formatted="false">"各ターンの開始時"</string>
@@ -842,7 +842,7 @@
     <string name="l_4bed336194a9" formatted="false">"出力"</string>
     <string name="l_4bf18e376494" formatted="false">"回答を送信中"</string>
     <string name="l_4bf2cc96cb54" formatted="false">"ファイルをアップロード"</string>
-    <string name="l_4bf64225ada5" formatted="false">"アプリを一度接続すると、Hermesがどのチャットでもあなたの代わりにそのアプリを読み、操作できます。サインインはアプリ自身のページで行い、サインイン情報はHermesとNous Portalが保持します。Conduitが保持することはありません。"</string>
+    <string name="l_4bf64225ada5" formatted="false">"アプリを一度接続すると、Hermesがどのチャットでもあなたの代わりにそのアプリを読み、操作できます。サインインはアプリ自身のページで行い、サインイン情報はHermesとNous Portalが保持します。CollaborativeIAが保持することはありません。"</string>
     <string name="l_4c078126d382" formatted="false">"一致するプラグインはありません"</string>
     <string name="l_4c1accf2c5bd" formatted="false">"Pulseからのお知らせ：%s\n\nもっと詳しく教えてください。"</string>
     <string name="l_4c21f75bc670" formatted="false">"ボットを作成できませんでした：%s"</string>
@@ -854,7 +854,7 @@
     <string name="l_4ca88ea465a9" formatted="false">"ボット"</string>
     <string name="l_4ca981da138c" formatted="false">"環境変数の引き継ぎ"</string>
     <string name="l_4cbcb8afed8a" formatted="false">"%sとチャット"</string>
-    <string name="l_4ccbf1846297" formatted="false">"デスクトップ版 Conduit はこの Hermes で使われています。"</string>
+    <string name="l_4ccbf1846297" formatted="false">"デスクトップ版 CollaborativeIA はこの Hermes で使われています。"</string>
     <string name="l_4ccd7517f50f" formatted="false">"Hermesがスクリーンショット用のチャットを開始できませんでした。スクリーンショットは保持され、Hermesの準備ができたら添付されます。"</string>
     <string name="l_4cd5be38c664" formatted="false">"サインイン"</string>
     <string name="l_4cead28b31d2" formatted="false">"Hermesは過去1週間と選んだ期間のイベントを読み取りますが、追加、変更、削除はできません。ほかの人と共有しているカレンダーに最適です。"</string>
@@ -932,7 +932,7 @@
     <string name="l_52904ea45b35" formatted="false">"なし — ブラウザでサインイン"</string>
     <string name="l_52c5a82d4687" formatted="false">"%1$s から %2$s へ"</string>
     <string name="l_52f4420f5708" formatted="false">"このデバイスが、Hermesに到達できる同じネットワークに接続しています。"</string>
-    <string name="l_53004e70d3ee" formatted="false">"各返信の行の先頭に、書かれた速さを毎秒トークン数で表示します。Conduit プラグインがプロバイダーのトークン数とモデルが書くのにかかった時間から測るため、プラグイン 0.204.0 より前の返信には表示されません。"</string>
+    <string name="l_53004e70d3ee" formatted="false">"各返信の行の先頭に、書かれた速さを毎秒トークン数で表示します。CollaborativeIA プラグインがプロバイダーのトークン数とモデルが書くのにかかった時間から測るため、プラグイン 0.204.0 より前の返信には表示されません。"</string>
     <string name="l_5301648dcf6b" formatted="false">"編集"</string>
     <string name="l_53274d3a05de" formatted="false">"このプロジェクトにはまだチャットがありません。"</string>
     <string name="l_532c67fe1b5a" formatted="false">"デスクトップ"</string>
@@ -943,8 +943,8 @@
     <string name="l_538e35d4dfcb" formatted="false">"Tailscaleを使うと、推奨されるTailscale Serve経由も含め、どこからでも安全にアクセスできます："</string>
     <string name="l_5397e0583f14" formatted="false">"はい"</string>
     <string name="l_539bf0a01b61" formatted="false">"有効なホストまたはIPアドレスを入力してください。"</string>
-    <string name="l_53aad7526c6d" formatted="false">"ConduitがHermesに接続できなかったため、保管されませんでした。一度Conduitを開いてから、もう一度お試しください。"</string>
-    <string name="l_53c9544eb946" formatted="false">"Conduitは通知から回答できませんでした。タップしてチャットで回答します。"</string>
+    <string name="l_53aad7526c6d" formatted="false">"CollaborativeIAがHermesに接続できなかったため、保管されませんでした。一度CollaborativeIAを開いてから、もう一度お試しください。"</string>
+    <string name="l_53c9544eb946" formatted="false">"CollaborativeIAは通知から回答できませんでした。タップしてチャットで回答します。"</string>
     <string name="l_53cc6d1c0d9e" formatted="false">"古いトークンを使う送信元は、それが無効になると拒否されます。"</string>
     <string name="l_53e890d5f0ff" formatted="false">"プロジェクト"</string>
     <string name="l_54076359fdc7" formatted="false">"ピンク"</string>
@@ -957,7 +957,7 @@
     <string name="l_54908ce9e498" formatted="false">"調べもの"</string>
     <string name="l_54a2cf5e634d" formatted="false">"ブラウザ"</string>
     <string name="l_54ac8eb3adf4" formatted="false">"タブをリセット"</string>
-    <string name="l_54b50c708cc3" formatted="false">"Conduitはプロバイダごとに一度だけ確認します。「設定」&gt;「音声」でいつでも取り消せます。"</string>
+    <string name="l_54b50c708cc3" formatted="false">"CollaborativeIAはプロバイダごとに一度だけ確認します。「設定」&gt;「音声」でいつでも取り消せます。"</string>
     <string name="l_54c45c033f5e" formatted="false">"ブロック対象"</string>
     <string name="l_54ec03f5849c" formatted="false">"「%s」に一致する設定はありません"</string>
     <string name="l_54eebea3536f" formatted="false">"ライブページを検索"</string>
@@ -1016,7 +1016,7 @@
     <string name="l_5a4988bf345b" formatted="false">"%s の報告"</string>
     <string name="l_5a723b0fa07d" formatted="false">"返信の速度を表示"</string>
     <string name="l_5a7834eab78f" formatted="false">"%sを削除"</string>
-    <string name="l_5aba73ef0c37" formatted="false">"Conduitはチャット一覧、最近の会話、各画面に最後に表示された内容をこのデバイスに保存し、接続中でもすぐに表示します。ダッシュボードごとに保存され、サインアウトするか削除するまで残ります。"</string>
+    <string name="l_5aba73ef0c37" formatted="false">"CollaborativeIAはチャット一覧、最近の会話、各画面に最後に表示された内容をこのデバイスに保存し、接続中でもすぐに表示します。ダッシュボードごとに保存され、サインアウトするか削除するまで残ります。"</string>
     <string name="l_5ad07a022c15" formatted="false">"その前の30分間に %s のボードにあった内容です。"</string>
     <string name="l_5ad0cd68ae2d" formatted="false">"送信済み"</string>
     <string name="l_5aff0e6b6979" formatted="false">"リマインダーから削除しました"</string>
@@ -1044,18 +1044,18 @@
     <string name="l_5d7a94699a2a" formatted="false">"Hermesサーバは「%2$s」ではなく「%1$s」の声を使用しました。"</string>
     <string name="l_5d7ee768bed5" formatted="false">"Hermes が送信または作成したファイル、描いたページ、添付したファイル、リンクがここに表示されます。"</string>
     <string name="l_5dafb1879add" formatted="false">"目標はそのままで、追加の条件だけが削除されます。"</string>
-    <string name="l_5dc80069a64b" formatted="false">"オンにすると、Conduitは応答のたびに自動的に再び聞き取りを開始し、マイクを一時停止するまで長い沈黙の間も聞き取りを続けます。オフにすると、セッションは開いたままになり、次の聞き取りは手動で開始します。この設定は「マイクを一時停止」「割り込み」「閉じる」やウェイクフレーズの設定には影響しません。"</string>
+    <string name="l_5dc80069a64b" formatted="false">"オンにすると、CollaborativeIAは応答のたびに自動的に再び聞き取りを開始し、マイクを一時停止するまで長い沈黙の間も聞き取りを続けます。オフにすると、セッションは開いたままになり、次の聞き取りは手動で開始します。この設定は「マイクを一時停止」「割り込み」「閉じる」やウェイクフレーズの設定には影響しません。"</string>
     <string name="l_5dcbf4948caa" formatted="false">"フルスクリーンを終了"</string>
     <string name="l_5df275689fa6" formatted="false">"このバージョンのHermesでは、プロジェクトの名前変更や削除はできません。"</string>
     <string name="l_5df638ca13b6" formatted="false">"リンクをコンピュータに送信"</string>
     <string name="l_5e080b23571b" formatted="false">"%sが続行するには、あなたの回答が必要です。"</string>
     <string name="l_5e29a6ad1ad5" formatted="false">"Hermesがこれらの設定の変更を求めています。適用するまで何も変わりません。"</string>
-    <string name="l_5e5bbf1923ff" formatted="false">"サインインは完了しませんでした。Conduitに戻ってください。"</string>
+    <string name="l_5e5bbf1923ff" formatted="false">"サインインは完了しませんでした。CollaborativeIAに戻ってください。"</string>
     <string name="l_5e70ebefb3ad" formatted="false">"Hermesにアラームとタイマーの設定を許可"</string>
     <string name="l_5eb007611152" formatted="false">"ボットを複製できませんでした: %s"</string>
     <string name="l_5edc9ea7d3f7" formatted="false">"「%s」に招待されました"</string>
     <string name="l_5ef41300d2c8" formatted="false">"あなたが操作中"</string>
-    <string name="l_5ef52d0c75bb" formatted="false">"デスクトップ版 Conduit"</string>
+    <string name="l_5ef52d0c75bb" formatted="false">"デスクトップ版 CollaborativeIA"</string>
     <string name="l_5f0f97714f31" formatted="false">"プロジェクトを並べ替え"</string>
     <string name="l_5f2d0adb5e00" formatted="false">"%sに回答しました"</string>
     <string name="l_5f5f8758f5f2" formatted="false">"失敗"</string>
@@ -1065,7 +1065,7 @@
     <string name="l_5fcebbab81d5" formatted="false">"可能な場合は、ツールの出力で検出された認証情報を非表示にします。"</string>
     <string name="l_5fcebeefad3c" formatted="false">"基本"</string>
     <string name="l_5fd7559407c4" formatted="false">"回答する人"</string>
-    <string name="l_5fddfc2cbc86" formatted="false">"HermesがAPIキーでGPT-Liveを開始しなかったため、Conduitは接続しませんでした。Hermes通知プラグインをアップデートしてください。"</string>
+    <string name="l_5fddfc2cbc86" formatted="false">"HermesがAPIキーでGPT-Liveを開始しなかったため、CollaborativeIAは接続しませんでした。Hermes通知プラグインをアップデートしてください。"</string>
     <string name="l_600584c2d5cc" formatted="false">"ページ"</string>
     <string name="l_601dcc1c87c3" formatted="false">"読み取りのみ"</string>
     <string name="l_603508d5bc4f" formatted="false">"テキストファイルではありません"</string>
@@ -1095,7 +1095,7 @@
     <string name="l_62214f9147b0" formatted="false">"ダッシュボードの証明書が期限切れか、まだ有効になっていません。証明書の有効期間と、このデバイスの日付と時刻を確認してください。"</string>
     <string name="l_62256a20aecf" formatted="false">"同時に動作できる子エージェントの最大数です。"</string>
     <string name="l_624eff69f51a" formatted="false">"ホストにインストール"</string>
-    <string name="l_628eea4682a0" formatted="false">"Hermesダッシュボードにローカルネットワーク上のほかのデバイスからアクセスできることを確認し、Hermes Conduitで使用するマシンのローカルIPアドレスとダッシュボードのポートを教えてください。ダッシュボードの認証は有効のままにしてください。"</string>
+    <string name="l_628eea4682a0" formatted="false">"Hermesダッシュボードにローカルネットワーク上のほかのデバイスからアクセスできることを確認し、Hermes CollaborativeIAで使用するマシンのローカルIPアドレスとダッシュボードのポートを教えてください。ダッシュボードの認証は有効のままにしてください。"</string>
     <string name="l_6290c66216c7" formatted="false">"おおらかな"</string>
     <string name="l_62cd1b05ab6c" formatted="false">"ChatGPTプラン"</string>
     <string name="l_62ddaf7e7e90" formatted="false">"音声の返答"</string>
@@ -1165,10 +1165,10 @@
     <string name="l_6988b16a8fd2" formatted="false">"再接続"</string>
     <string name="l_6988ce5021b0" formatted="false">"ホストにインストール中…"</string>
     <string name="l_699f6800d4fa" formatted="false">"認証情報を編集"</string>
-    <string name="l_69bbb6aa2742" formatted="false">"Conduitはショートカットで指定されたプロファイルを開けなかったため、スクリーンショットはこのプロファイルに追加されました。"</string>
+    <string name="l_69bbb6aa2742" formatted="false">"CollaborativeIAはショートカットで指定されたプロファイルを開けなかったため、スクリーンショットはこのプロファイルに追加されました。"</string>
     <string name="l_6a1cb9bc67a5" formatted="false">"ショートカットがエラーで停止しました: %s"</string>
     <string name="l_6a598ceaaabf" formatted="false">"上限 %s"</string>
-    <string name="l_6a6fee240369" formatted="false">"ホストの応答を読み取れませんでした。Conduit プラグインを更新してもう一度お試しください。"</string>
+    <string name="l_6a6fee240369" formatted="false">"ホストの応答を読み取れませんでした。CollaborativeIA プラグインを更新してもう一度お試しください。"</string>
     <string name="l_6a72085653e4" formatted="false">"すべて"</string>
     <string name="l_6a76cd5e945e" formatted="false">"毎時"</string>
     <string name="l_6a978bb57a60" formatted="false">"ジョブが終了しました。"</string>
@@ -1234,17 +1234,17 @@
     <string name="l_6f7882548358" formatted="false">"聞くだけ"</string>
     <string name="l_6f8474abce6a" formatted="false">"低評価だけ"</string>
     <string name="l_6fad7f3181b9" formatted="false">"一致するプロジェクトがありません"</string>
-    <string name="l_6fb8fd7d3003" formatted="false">"Conduitのロックを解除"</string>
+    <string name="l_6fb8fd7d3003" formatted="false">"CollaborativeIAのロックを解除"</string>
     <string name="l_6fcad72ef0e2" formatted="false">"通話設定を読み込み中…"</string>
     <string name="l_6fe05e838ea9" formatted="false">"続けるには、チャットで Hermes に回答してください。"</string>
     <string name="l_700600f73710" formatted="false">"Hermesがアラームを取り消そうとしています"</string>
     <string name="l_701c483f813c" formatted="false">"グリッド"</string>
     <string name="l_7044c3104095" formatted="false">"消音解除"</string>
     <string name="l_7046ff705b7b" formatted="false">"登録したボットとあなただけ。"</string>
-    <string name="l_707268248b24" formatted="false">"このヘッダはConduitが管理しているため、ここでは設定できません。"</string>
+    <string name="l_707268248b24" formatted="false">"このヘッダはCollaborativeIAが管理しているため、ここでは設定できません。"</string>
     <string name="l_708d37e62c27" formatted="false">"呼ばれたとき"</string>
     <string name="l_709a23220f2c" formatted="false">"名前"</string>
-    <string name="l_70a1dc490cac" formatted="false">"Hermesがこのリクエストを受け付けませんでした。通常はHermesとConduitをアップデートすると解決します。"</string>
+    <string name="l_70a1dc490cac" formatted="false">"Hermesがこのリクエストを受け付けませんでした。通常はHermesとCollaborativeIAをアップデートすると解決します。"</string>
     <string name="l_70afe9eff3f2" formatted="false">"閉じる"</string>
     <string name="l_70c0f5ac7a14" formatted="false">"中断されたターンを再開しました"</string>
     <string name="l_70dc41d7bc7c" formatted="false">"お金と家計"</string>
@@ -1289,7 +1289,7 @@
     <string name="l_751a3e9771aa" formatted="false">"このHermesサーバではQwen Liveを利用できません。"</string>
     <string name="l_753634ab5bce" formatted="false">"入手できる"</string>
     <string name="l_753a22b2eb61" formatted="false">"通知"</string>
-    <string name="l_756b506608ff" formatted="false">"受信トレイに配信されるスケジュールジョブがここに表示され、Bot Chatを散らかさずに確認できます。"</string>
+    <string name="l_756b506608ff" formatted="false">"受信トレイに配信されるスケジュールジョブがここに表示され、Agent Chatを散らかさずに確認できます。"</string>
     <string name="l_757805f3aa3d" formatted="false">"もう表示しない"</string>
     <string name="l_7583804384af" formatted="false">"%2$s上の%1$sと共有中"</string>
     <string name="l_75bf9111d427" formatted="false">"参加する"</string>
@@ -1338,7 +1338,7 @@
     <string name="l_79860ee6e611" formatted="false">"Hermesのパーソナリティを使用"</string>
     <string name="l_79ba5e1b3f99" formatted="false">"変更後"</string>
     <string name="l_79c29ea850cb_other" formatted="false">"さらに%s件を表示"</string>
-    <string name="l_79d8089224d7" formatted="false">"デスクトップ版 Conduit はまだこの Hermes で使われていません。"</string>
+    <string name="l_79d8089224d7" formatted="false">"デスクトップ版 CollaborativeIA はまだこの Hermes で使われていません。"</string>
     <string name="l_79fa249860fb" formatted="false">"このモデルを使いますか？"</string>
     <string name="l_7a0dca10d7ed" formatted="false">"認証キー（任意）"</string>
     <string name="l_7a14c093169b" formatted="false">"このセッションの継続目標を管理"</string>
@@ -1352,7 +1352,7 @@
     <string name="l_7b70d6b295c4" formatted="false">"オーディオ"</string>
     <string name="l_7b8d9acb8d90" formatted="false">"ショートカットからの期限をオフにしますか？"</string>
     <string name="l_7b92a40cd1c0" formatted="false">"変更された行はありません。"</string>
-    <string name="l_7b93b86dd7a6" formatted="false">"%sプロファイル用です。Hermes にサイトへのサインインを頼むと、その場で一度だけログイン情報を尋ね、以後は自分でサインインします。パスワードは Hermes のコンピュータで暗号化されたまま、ページに直接入力されます。モデルが見ることはなく、Conduit が表示することもありません。"</string>
+    <string name="l_7b93b86dd7a6" formatted="false">"%sプロファイル用です。Hermes にサイトへのサインインを頼むと、その場で一度だけログイン情報を尋ね、以後は自分でサインインします。パスワードは Hermes のコンピュータで暗号化されたまま、ページに直接入力されます。モデルが見ることはなく、CollaborativeIA が表示することもありません。"</string>
     <string name="l_7bb4405cdfc9" formatted="false">"インストール済み"</string>
     <string name="l_7bcbf9376a2d" formatted="false">"今朝のために保留: %s"</string>
     <string name="l_7bcc0159564e" formatted="false">"この通知は、このデバイスが認識していないダッシュボードからのものです。続けるには、そのダッシュボードをもう一度追加してください。"</string>
@@ -1409,9 +1409,9 @@
     <string name="l_80e5b63db804" formatted="false">"Hermes用のヘルスケアデータ"</string>
     <string name="l_80f2f2980f48" formatted="false">"確認コード"</string>
     <string name="l_80ff2ee99a22" formatted="false">"Grok Liveが接続を拒否しました：%s"</string>
-    <string name="l_8109e6b03ffd" formatted="false">"オンにすると、Hermes Desktop、ダッシュボード、ターミナルで話しているときや、Conduitでチャットを開いているときは、電話をかけるまで長めに（最大10分）待ちます。その場合、失敗したリクエストは通知だけを送ります。"</string>
+    <string name="l_8109e6b03ffd" formatted="false">"オンにすると、Hermes Desktop、ダッシュボード、ターミナルで話しているときや、CollaborativeIAでチャットを開いているときは、電話をかけるまで長めに（最大10分）待ちます。その場合、失敗したリクエストは通知だけを送ります。"</string>
     <string name="l_8137f9f0343b" formatted="false">"プロファイルの説明を書きます。"</string>
-    <string name="l_8159857db65a" formatted="false">"イベントを記録するには、HermesホストのConduitプラグインをアップデートしてください。このイベントは保管されませんでした。"</string>
+    <string name="l_8159857db65a" formatted="false">"イベントを記録するには、HermesホストのCollaborativeIAプラグインをアップデートしてください。このイベントは保管されませんでした。"</string>
     <string name="l_815c113487a7" formatted="false">"Hermes はこのスキルをインストールしません"</string>
     <string name="l_816c52fd2bdd" formatted="false">"いいえ"</string>
     <string name="l_817165feea39" formatted="false">"音声をHermesに送信しています。"</string>
@@ -1437,16 +1437,16 @@
     <string name="l_83024eb858bf" formatted="false">"気づいたこと"</string>
     <string name="l_8324f3399655" formatted="false">"タイミングが悪いと回答"</string>
     <string name="l_8345d3848c9e" formatted="false">"Hermesはもう待っていませんでした。タップしてチャットを開きます。"</string>
-    <string name="l_834b52625b1e" formatted="false">"この方法は、すでに運用しているHTTPSインフラ向けです。Conduitでは構築手順は案内しません。"</string>
+    <string name="l_834b52625b1e" formatted="false">"この方法は、すでに運用しているHTTPSインフラ向けです。CollaborativeIAでは構築手順は案内しません。"</string>
     <string name="l_834e52878428" formatted="false">"自分で行うこと"</string>
     <string name="l_838decec9174" formatted="false">"ボットは、持っている・管理している・入手できるものを登録し、ほかのボットが誰に頼めばよいかわかるようにします。ディレクトリにはタイトル・短い説明・場所だけが入り、中身は入りません。項目を見つけてもボットは何も得られず、持っているボットに依頼する必要があります。ボットは自分の項目をより非公開にできますが、公開範囲を広げられるのはあなただけです(ここ、またはボットの保有一覧で)。"</string>
     <string name="l_83a829e03200" formatted="false">"自信のある"</string>
-    <string name="l_83e86e926459" formatted="false">"Hermes は Conduit のチャットでは /%s を実行しません。"</string>
+    <string name="l_83e86e926459" formatted="false">"Hermes は CollaborativeIA のチャットでは /%s を実行しません。"</string>
     <string name="l_843e315bb42f" formatted="false">"整理する"</string>
     <string name="l_84658f6793c5" formatted="false">"%sから上昇"</string>
     <string name="l_846b7091c9a3" formatted="false">"今日の後ほど戻ります"</string>
     <string name="l_847427f517e1" formatted="false">"ジョブが失敗しました。"</string>
-    <string name="l_847e1da190f4" formatted="false">"Hermesがあなたの回答を待っています。Conduitでチャットを開いてください。"</string>
+    <string name="l_847e1da190f4" formatted="false">"Hermesがあなたの回答を待っています。CollaborativeIAでチャットを開いてください。"</string>
     <string name="l_84add5b29527" formatted="false">"メール"</string>
     <string name="l_84c29015de33" formatted="false">"ユーザ名"</string>
     <string name="l_84c5e4d90b39" formatted="false">"圧縮中…"</string>
@@ -1475,7 +1475,7 @@
     <string name="l_8665aed3624f" formatted="false">"未着手"</string>
     <string name="l_866be12cd814" formatted="false">"Hermes は今それを受け付けられませんでした。"</string>
     <string name="l_868c46689c39" formatted="false">"コンピュータにも同じ4つの単語が表示されるはずです。一致したら、そちらでダッシュボードを選び「一致したので送信」をクリックしてください。"</string>
-    <string name="l_869044846d3e" formatted="false">"共有をオフにしました。ホストに接続できなかったため、次に接続したときに Conduit がホスト上のデータを削除します。"</string>
+    <string name="l_869044846d3e" formatted="false">"共有をオフにしました。ホストに接続できなかったため、次に接続したときに CollaborativeIA がホスト上のデータを削除します。"</string>
     <string name="l_8696e4a6a355" formatted="false">"GIFまたはビデオを選択"</string>
     <string name="l_87044d520094" formatted="false">"%sにファイルあり"</string>
     <string name="l_87291b2404ae" formatted="false">"Windows PC、Mac、Linux コンピュータで同じチャット、ボット、通話を使え、コーディング用のワークスペースもあります。"</string>
@@ -1502,7 +1502,7 @@
     <string name="l_892f4660c17d" formatted="false">"HermesサーバがサインインしているChatGPTサブスクリプションに課金されます。通話が勝手にAPIキーに切り替わることはありません。"</string>
     <string name="l_893321ce2c6f" formatted="false">"現在のイメージを維持"</string>
     <string name="l_897ac855f273" formatted="false">"スラッグは作成後に変更できません。"</string>
-    <string name="l_898770871c9b" formatted="false">"このサーバーではHermesが応答するため、サーバー側の設定は不要です。Conduitプラグインが各ターンを進め、サーバーに返答を読み上げさせます。"</string>
+    <string name="l_898770871c9b" formatted="false">"このサーバーではHermesが応答するため、サーバー側の設定は不要です。CollaborativeIAプラグインが各ターンを進め、サーバーに返答を読み上げさせます。"</string>
     <string name="l_89b86ab0e66f" formatted="false">"言語"</string>
     <string name="l_89c4d5ec5e72" formatted="false">"Hermesは過去1週間と、選択した先の期間のイベントを読み取り、イベントの追加や変更を依頼できます。"</string>
     <string name="l_89c8a2851d17" formatted="false">"メモリ"</string>
@@ -1521,7 +1521,7 @@
     <string name="l_8b7bff3cc959" formatted="false">"カレンダー、リマインダー、またはスケジュール済みジョブで対応済みです"</string>
     <string name="l_8b9ac89dc0a1" formatted="false">"値を表示"</string>
     <string name="l_8bac9125019b" formatted="false">"ネットワーク"</string>
-    <string name="l_8be16584ee76" formatted="false">"Conduitの作業見守り"</string>
+    <string name="l_8be16584ee76" formatted="false">"CollaborativeIAの作業見守り"</string>
     <string name="l_8be3c943b160" formatted="false">"パスワード"</string>
     <string name="l_8be5cc2c5ba0" formatted="false">"これらのボットはディレクトリで見つけられます。見つけても中身は渡されず、依頼が必要です。"</string>
     <string name="l_8bfcdf73c54d" formatted="false">"ダッシュボードと同じ"</string>
@@ -1530,7 +1530,7 @@
     <string name="l_8c479a97f06a" formatted="false">"拒否されませんでした"</string>
     <string name="l_8c484472950f" formatted="false">"Singularity イメージ"</string>
     <string name="l_8c4cd1ca2a7f" formatted="false">"未マーク"</string>
-    <string name="l_8c785c854a15" formatted="false">"ConduitがHermesに接続できなかったため、iPhoneに保管しました。次のイベントと一緒に送信されます。またはConduitを開いてください。"</string>
+    <string name="l_8c785c854a15" formatted="false">"CollaborativeIAがHermesに接続できなかったため、iPhoneに保管しました。次のイベントと一緒に送信されます。またはCollaborativeIAを開いてください。"</string>
     <string name="l_8cd9373697bb" formatted="false">"症状"</string>
     <string name="l_8cf63898826c" formatted="false">"%s のログイン情報を保存しますか?"</string>
     <string name="l_8d029cd15e79" formatted="false">"Pulseからのお知らせ：%s\n\n詳しく見てみましょう。"</string>
@@ -1568,7 +1568,7 @@
     <string name="l_8f937028824a" formatted="false">"このHermesサーバではGrok Liveを利用できません：%s"</string>
     <string name="l_8f9e2614e124" formatted="false">"このデバイスではコードをスキャンできません。"</string>
     <string name="l_8fe4468cfeca" formatted="false">"⚠️ エイリアスの対象が失敗しました：%s"</string>
-    <string name="l_9001ac2d5ce1" formatted="false">"デスクトップ版 Conduit を入手"</string>
+    <string name="l_9001ac2d5ce1" formatted="false">"デスクトップ版 CollaborativeIA を入手"</string>
     <string name="l_90104a2d3d6c" formatted="false">"Hermesはその回答を受け取れませんでした。"</string>
     <string name="l_905cb326c779" formatted="false">"あなた"</string>
     <string name="l_9062621a7a2a" formatted="false">"· 失敗"</string>
@@ -1591,7 +1591,7 @@
     <string name="l_91b8396d82c1" formatted="false">"キャッシュ読み取り"</string>
     <string name="l_91e490478662" formatted="false">"すべてのボット"</string>
     <string name="l_92020dc477cd" formatted="false">"ブラウザを使用中"</string>
-    <string name="l_92038f97bef5" formatted="false">"音声サーバーが返答を読み上げずに自分で答えました。モデルのアドレスを Conduit の音声設定にあるものに設定してください。"</string>
+    <string name="l_92038f97bef5" formatted="false">"音声サーバーが返答を読み上げずに自分で答えました。モデルのアドレスを CollaborativeIA の音声設定にあるものに設定してください。"</string>
     <string name="l_9204ef26ef47" formatted="false">"追加のみ"</string>
     <string name="l_920dd742c46f" formatted="false">"通知されていない可能性があります"</string>
     <string name="l_92185dc52f71" formatted="false">"ファイルなし"</string>
@@ -1609,7 +1609,7 @@
     <string name="l_933bf21afdd5" formatted="false">"グリーン"</string>
     <string name="l_93518ad78350" formatted="false">"TailscaleでHermesに接続"</string>
     <string name="l_939fb0d09c72" formatted="false">"同じネットワーク"</string>
-    <string name="l_93bb199745fd" formatted="false">"ConduitはHermesでそのチャットを見つけられなかったため、何も送信していません。別のチャットを選んでください。"</string>
+    <string name="l_93bb199745fd" formatted="false">"CollaborativeIAはHermesでそのチャットを見つけられなかったため、何も送信していません。別のチャットを選んでください。"</string>
     <string name="l_93c2b8ab1cd4" formatted="false">"Hermesの音声ストリームでエラーが発生しました。"</string>
     <string name="l_93d73d16fa6f" formatted="false">"この既定値は、このプロファイルの新しいセッションに適用されます。"</string>
     <string name="l_93eafca5466f" formatted="false">"選んだボット"</string>
@@ -1630,13 +1630,13 @@
     <string name="l_94e9278d73e1" formatted="false">"音声を%sに送信しますか？"</string>
     <string name="l_952f375412e8" formatted="false">"開始"</string>
     <string name="l_956bfe263fad" formatted="false">"音声会話で Hermes が返答に使うモデルです。返答が早く始まるよう、推論は既定でオフです。入力したメッセージにはチャットのモデルが使われます。Hermes Desktop もこの設定を使います。"</string>
-    <string name="l_9586ee780fc2" formatted="false">"Local Live を使うには、Hermes ホストの Conduit プラグインを更新してください。"</string>
+    <string name="l_9586ee780fc2" formatted="false">"Local Live を使うには、Hermes ホストの CollaborativeIA プラグインを更新してください。"</string>
     <string name="l_95a1092eac6f" formatted="false">"画面全体を表示"</string>
     <string name="l_95a50fffa4c0" formatted="false">"継続"</string>
     <string name="l_95a6d018cd69" formatted="false">"「後で」を選んだため休止中"</string>
     <string name="l_95c4564a945f" formatted="false">"テスト中…"</string>
     <string name="l_95ca52899177" formatted="false">"小文字、数字、ハイフンを32文字まで使い、先頭は文字か数字にしてください。"</string>
-    <string name="l_95e21e9bf01c" formatted="false">"Conduitはイベントの追加しかできないため、既存のイベントを見つけられません。"</string>
+    <string name="l_95e21e9bf01c" formatted="false">"CollaborativeIAはイベントの追加しかできないため、既存のイベントを見つけられません。"</string>
     <string name="l_9622c995367a" formatted="false">"通知には送信元のチャット、プロジェクト、スケジュールされたジョブ、またはワークストリームとボット、そして Hermes の発言が表示されます。承認の通知にはコマンドが表示され、通知から承認できます。"</string>
     <string name="l_9631af52c66f" formatted="false">"配信"</string>
     <string name="l_965069197d66" formatted="false">"%sを更新できませんでした。"</string>
@@ -1651,7 +1651,7 @@
     <string name="l_96e57917745f" formatted="false">"代わりにメッセージを書いたため、Hermesはこれらの質問の回答を待つのをやめました。"</string>
     <string name="l_970f06eea756" formatted="false">"削除"</string>
     <string name="l_972d57379db3" formatted="false">"複製"</string>
-    <string name="l_973146b3acf7" formatted="false">"あなたの声は、自分で運用するサーバー（Hugging Face speech-to-speech や Hermes Live Voice が起動するものなど）で認識されます。Hermes が Conduit の代わりに接続するので、ネットワーク内の別のマシンで動かせます。"</string>
+    <string name="l_973146b3acf7" formatted="false">"あなたの声は、自分で運用するサーバー（Hugging Face speech-to-speech や Hermes Live Voice が起動するものなど）で認識されます。Hermes が CollaborativeIA の代わりに接続するので、ネットワーク内の別のマシンで動かせます。"</string>
     <string name="l_97379502368d" formatted="false">"通話の使い方"</string>
     <string name="l_976d8457a79e" formatted="false">"1語だけのフレーズは無視されます。"</string>
     <string name="l_97876b8380ad" formatted="false">"確認中"</string>
@@ -1732,12 +1732,12 @@
     <string name="l_9d3aa8393424" formatted="false">"リクエストの処理中にHermesで問題が発生しました。"</string>
     <string name="l_9d3ce6ff976b_other" formatted="false">"%s個のダッシュボード"</string>
     <string name="l_9d43505e8ce8" formatted="false">"使用されるディレクトリ"</string>
-    <string name="l_9d464a01aaab" formatted="false">"Conduitは写真を保存できませんでした。もう一度お試しください。"</string>
-    <string name="l_9d4caa014be8" formatted="false">"記録された内容を表示・削除するには、HermesホストのConduitプラグインをアップデートしてください。"</string>
+    <string name="l_9d464a01aaab" formatted="false">"CollaborativeIAは写真を保存できませんでした。もう一度お試しください。"</string>
+    <string name="l_9d4caa014be8" formatted="false">"記録された内容を表示・削除するには、HermesホストのCollaborativeIAプラグインをアップデートしてください。"</string>
     <string name="l_9d4fa861b857" formatted="false">"小さな変更は確認しない"</string>
-    <string name="l_9d6f96f4eeda" formatted="false">"ホスト型のリアルタイムモデルなど、独自のモデルを持つサーバー向けです。オンにすると、サーバーは聞き取りとHermesの返答の読み上げだけを行います。speech-to-speechのようにConduitに向けて設定するサーバーではオフのままにしてください。"</string>
+    <string name="l_9d6f96f4eeda" formatted="false">"ホスト型のリアルタイムモデルなど、独自のモデルを持つサーバー向けです。オンにすると、サーバーは聞き取りとHermesの返答の読み上げだけを行います。speech-to-speechのようにCollaborativeIAに向けて設定するサーバーではオフのままにしてください。"</string>
     <string name="l_9d7163be7057" formatted="false">"このチャットではまだ何も実行されていません。"</string>
-    <string name="l_9d8376ecda47" formatted="false">"Conduitは、選んだ詳細度で、%s プロファイル（%s）に位置情報をエンドツーエンドで暗号化して送信します。Conduitの通知リレーを経由することはなく、Conduitの開発者が見ることもできません。"</string>
+    <string name="l_9d8376ecda47" formatted="false">"CollaborativeIAは、選んだ詳細度で、%s プロファイル（%s）に位置情報をエンドツーエンドで暗号化して送信します。CollaborativeIAの通知リレーを経由することはなく、CollaborativeIAの開発者が見ることもできません。"</string>
     <string name="l_9d8778367013" formatted="false">"利用可能（%s、音声：%s）"</string>
     <string name="l_9d8e401790cb" formatted="false">"このファイルを開けませんでした。"</string>
     <string name="l_9d9cec22f36f" formatted="false">"タイマー"</string>
@@ -1785,7 +1785,7 @@
     <string name="l_a1e73952d420" formatted="false">"Hermesがあなたの承認を待っています。"</string>
     <string name="l_a1f52cdcb3f2" formatted="false">"ターミナル"</string>
     <string name="l_a1fffaaafb7c" formatted="false">"リスト"</string>
-    <string name="l_a212d061afd7" formatted="false">"Conduitは、設定したダッシュボードとゲートウェイに接続します。チャットと添付ファイルは、そのHermes環境で処理されます。"</string>
+    <string name="l_a212d061afd7" formatted="false">"CollaborativeIAは、設定したダッシュボードとゲートウェイに接続します。チャットと添付ファイルは、そのHermes環境で処理されます。"</string>
     <string name="l_a233f21d8cae" formatted="false">"Hermesが連絡先を追加したがっています"</string>
     <string name="l_a23a66018240" formatted="false">"%1$s はすでに %2$s のフォルダです。"</string>
     <string name="l_a2615ee91240" formatted="false">"Hermes ホストからキーが送られてきませんでした。"</string>
@@ -1812,12 +1812,12 @@
     <string name="l_a4af3b2ceab3" formatted="false">"チャットと同じ"</string>
     <string name="l_a4e29452eacd" formatted="false">"着信はありませんでした：プッシュリレーの手前にあるもの（ファイアウォールやブロックリストなど）が Hermes ホストを拒否しました。"</string>
     <string name="l_a4eb7cdda5cc" formatted="false">"新しいトークン…"</string>
-    <string name="l_a5034a6be7d2" formatted="false">"統合したダッシュボードは Conduit を開くと一度に4つまで接続され、別のものを使っている間も接続されたままなので、すばやく切り替えられます。サインインが必要なものは、開くまで待機します。2つ以上オンにしてください。"</string>
+    <string name="l_a5034a6be7d2" formatted="false">"統合したダッシュボードは CollaborativeIA を開くと一度に4つまで接続され、別のものを使っている間も接続されたままなので、すばやく切り替えられます。サインインが必要なものは、開くまで待機します。2つ以上オンにしてください。"</string>
     <string name="l_a52c203d8fee" formatted="false">"Hermesが%sの変更を求めています"</string>
     <string name="l_a56516589a39" formatted="false">"追加されていません"</string>
     <string name="l_a56961d6ca74" formatted="false">"· 停止"</string>
     <string name="l_a56ac0171b8c" formatted="false">"ホストの既定の Chromium ブラウザプロファイルのコピー（ログイン情報を含む）で閲覧します。"</string>
-    <string name="l_a588d9225187" formatted="false">"ウェイクフレーズを使用するには、「設定」でConduitにマイクと音声認識へのアクセスを許可してください。"</string>
+    <string name="l_a588d9225187" formatted="false">"ウェイクフレーズを使用するには、「設定」でCollaborativeIAにマイクと音声認識へのアクセスを許可してください。"</string>
     <string name="l_a58ddf50c5ea" formatted="false">"幅"</string>
     <string name="l_a58ffb48a6cf" formatted="false">"レポートでは取り上げられませんでした"</string>
     <string name="l_a5aa418e2e7d" formatted="false">"オンにする"</string>
@@ -1835,7 +1835,7 @@
     <string name="l_a68ba60896fb" formatted="false">"外出先からアクセスする必要があり、リモートアクセスの環境がまだない場合は、Tailscaleを選んでください。最も簡単で安全な方法です。"</string>
     <string name="l_a69fcdcb8891" formatted="false">"メモリと委任"</string>
     <string name="l_a6af5376d76d" formatted="false">"メモリプロバイダ"</string>
-    <string name="l_a6b377bc1ba9" formatted="false">"Hermes のコンピュータに暗号化して保存されます。Conduit は何も保持せず、二度と表示しません。"</string>
+    <string name="l_a6b377bc1ba9" formatted="false">"Hermes のコンピュータに暗号化して保存されます。CollaborativeIA は何も保持せず、二度と表示しません。"</string>
     <string name="l_a6d5ef8021f7" formatted="false">"このグループは解散されました。"</string>
     <string name="l_a6e0858cbd5b" formatted="false">"アーティファクトを表示"</string>
     <string name="l_a6f66c0adfa9" formatted="false">"このグループチャットを削除しますか？"</string>
@@ -1873,11 +1873,11 @@
     <string name="l_aa1f58e3a845" formatted="false">"Hermesの音声ストリーミングがタイムアウトしました。"</string>
     <string name="l_aa635ccc5316" formatted="false">"Hermesゲートウェイのための、タッチ操作を重視したネイティブクライアント。"</string>
     <string name="l_aa7efffd67c6" formatted="false">"効果：中"</string>
-    <string name="l_aa8d2a2f1770" formatted="false">"HermesはConduitの設定を説明できますが、変更はできません。"</string>
+    <string name="l_aa8d2a2f1770" formatted="false">"HermesはCollaborativeIAの設定を説明できますが、変更はできません。"</string>
     <string name="l_aa9d2e30ab02" formatted="false">"Hermesからの電話を許可"</string>
     <string name="l_aa9de34f83f5" formatted="false">"%sが再びメッセージを送ったり停止したりできるようになります。"</string>
     <string name="l_aaab6c32ad7d" formatted="false">"画像を見られないチャットモデルのために、写真やスクリーンショットを読み取ります。"</string>
-    <string name="l_aab6042454d8" formatted="false">"Hermes の応答をこのバージョンの Conduit では理解できません。Conduit をアップデートしてもう一度お試しください。"</string>
+    <string name="l_aab6042454d8" formatted="false">"Hermes の応答をこのバージョンの CollaborativeIA では理解できません。CollaborativeIA をアップデートしてもう一度お試しください。"</string>
     <string name="l_aacc7f59e36f" formatted="false">"カレンダー"</string>
     <string name="l_aad068b57785" formatted="false">"アカウントとアクセス"</string>
     <string name="l_aae59f9dbbc0" formatted="false">"フィットネス"</string>
@@ -1953,8 +1953,8 @@
     <string name="l_afe36da67645" formatted="false">"1年"</string>
     <string name="l_afea59a3523b" formatted="false">"バックグラウンドプロセスが完了しました"</string>
     <string name="l_b013d0796330_other" formatted="false">"エージェント%s件が実行中"</string>
-    <string name="l_b0180962e790" formatted="false">"Hermes Conduitは独立したクライアントであり、Nous Researchとは提携しておらず、承認も受けていません。© 2026 Hermes Conduit."</string>
-    <string name="l_b0555bc229ec" formatted="false">"ローカルネットワーク経由でConduitを接続するには、次のものが必要です："</string>
+    <string name="l_b0180962e790" formatted="false">"Hermes CollaborativeIAは独立したクライアントであり、Nous Researchとは提携しておらず、承認も受けていません。© 2026 Hermes CollaborativeIA."</string>
+    <string name="l_b0555bc229ec" formatted="false">"ローカルネットワーク経由でCollaborativeIAを接続するには、次のものが必要です："</string>
     <string name="l_b06792894d44" formatted="false">"サーバーアドレス"</string>
     <string name="l_b09bc0a0243c" formatted="false">"オートメーションがHermesのために記録した内容"</string>
     <string name="l_b0ae61778d5c" formatted="false">"これらのファイルは、ほかの人のエージェントがいるグループで共有できる%1$s MBを超えています: %2$s。"</string>
@@ -1995,8 +1995,8 @@
     <string name="l_b3cc660b9187" formatted="false">"Pulse"</string>
     <string name="l_b3da70258296" formatted="false">"ロック解除済み"</string>
     <string name="l_b3f85420876d" formatted="false">"すべて表示"</string>
-    <string name="l_b419ca65a423" formatted="false">"自分の音声サーバーを使うには、Hermes ホストの Conduit プラグインをアップデートしてください。"</string>
-    <string name="l_b42dee244598" formatted="false">"自分のメッセージと Conduit の強調表示の色を選択します。"</string>
+    <string name="l_b419ca65a423" formatted="false">"自分の音声サーバーを使うには、Hermes ホストの CollaborativeIA プラグインをアップデートしてください。"</string>
+    <string name="l_b42dee244598" formatted="false">"自分のメッセージと CollaborativeIA の強調表示の色を選択します。"</string>
     <string name="l_b43624f6f46c" formatted="false">"Hermesと話している間"</string>
     <string name="l_b4477a754717" formatted="false">"この会話を新しいチャットに分岐"</string>
     <string name="l_b45410999343" formatted="false">"番地"</string>
@@ -2028,18 +2028,18 @@
     <string name="l_b71314adf1d5" formatted="false">"オフのツールはHermesが使えません。"</string>
     <string name="l_b7132a7ae678" formatted="false">"画面に入力"</string>
     <string name="l_b71c421a710c" formatted="false">"住所"</string>
-    <string name="l_b7372871c73a" formatted="false">"このデバイスでのConduitの外観を選択します。"</string>
+    <string name="l_b7372871c73a" formatted="false">"このデバイスでのCollaborativeIAの外観を選択します。"</string>
     <string name="l_b74c7f2dabb6" formatted="false">"スケジュールされたジョブを削除しますか？"</string>
     <string name="l_b76151e6b3b2" formatted="false">"Returnキーで送信"</string>
     <string name="l_b77044236620" formatted="false">"確認せずに追加"</string>
-    <string name="l_b77a751c451b" formatted="false">"このチャットのトークンとコストを見るには、このホストの Conduit プラグインをアップデートしてください。"</string>
+    <string name="l_b77a751c451b" formatted="false">"このチャットのトークンとコストを見るには、このホストの CollaborativeIA プラグインをアップデートしてください。"</string>
     <string name="l_b77e3eeab7be" formatted="false">"このHermesサーバではGemini Liveを利用できません：%s"</string>
     <string name="l_b791ea672338" formatted="false">"Hermesがあなたの承認を待っています。"</string>
     <string name="l_b7b01a856b23" formatted="false">"持っている"</string>
     <string name="l_b7ba994b98a0" formatted="false">"破棄する"</string>
     <string name="l_b7caebb3a0d2" formatted="false">"写真なし"</string>
     <string name="l_b7fcc14eaf84" formatted="false">"完了、続けて"</string>
-    <string name="l_b826e3401c95" formatted="false">"ConduitがHermesに接続できませんでした。スクリーンショットは保持され、Hermesが復帰したらチャットに添付されます。"</string>
+    <string name="l_b826e3401c95" formatted="false">"CollaborativeIAがHermesに接続できませんでした。スクリーンショットは保持され、Hermesが復帰したらチャットに添付されます。"</string>
     <string name="l_b83031b76e0a" formatted="false">"· パス"</string>
     <string name="l_b8499d467d11" formatted="false">"音声通話"</string>
     <string name="l_b871b58dad5e" formatted="false">"長いチャットを要約して、モデルのコンテキストに収まるようにします。"</string>
@@ -2047,10 +2047,10 @@
     <string name="l_b885f32fa728" formatted="false">"Hermesから応答がありません。下に引くか、もう一度お試しください。"</string>
     <string name="l_b88cd8a24201" formatted="false">"返信を読み上げる"</string>
     <string name="l_b88ef825a060" formatted="false">"%1$sの作業 · %2$s · %3$s"</string>
-    <string name="l_b8a0bdb38678" formatted="false">"ConduitがHermesに接続できなかったため、Hermesが保管している内容は削除されませんでした。接続してからもう一度お試しください。"</string>
+    <string name="l_b8a0bdb38678" formatted="false">"CollaborativeIAがHermesに接続できなかったため、Hermesが保管している内容は削除されませんでした。接続してからもう一度お試しください。"</string>
     <string name="l_b8b33a9c2f6f" formatted="false">"バックグラウンドタスクが完了しました"</string>
     <string name="l_b8be089f214e" formatted="false">"ホストに接続できません。"</string>
-    <string name="l_b8cf23fad51c" formatted="false">"一時停止中：位置情報を共有するには、このホストのConduitプラグインをアップデートしてください。"</string>
+    <string name="l_b8cf23fad51c" formatted="false">"一時停止中：位置情報を共有するには、このホストのCollaborativeIAプラグインをアップデートしてください。"</string>
     <string name="l_b8d012c2004f" formatted="false">"承認が必要です"</string>
     <string name="l_b8d7acaede1f" formatted="false">"保護する最近のメッセージ数"</string>
     <string name="l_b8fc01f5df19" formatted="false">"グループチャットに参加させるボットを2〜6個選択してください。"</string>
@@ -2091,7 +2091,7 @@
     <string name="l_bc1cb68bf35f" formatted="false">"%sに返信…"</string>
     <string name="l_bc4359231d61" formatted="false">"ジム"</string>
     <string name="l_bc7e56279678" formatted="false">"このホストでは画面がまだ設定されていません"</string>
-    <string name="l_bc857db07872" formatted="false">"Conduitに入力するアドレスはHermesに表示されます。"</string>
+    <string name="l_bc857db07872" formatted="false">"CollaborativeIAに入力するアドレスはHermesに表示されます。"</string>
     <string name="l_bce06414177f" formatted="false">"検索"</string>
     <string name="l_bcfc8dba0808" formatted="false">"ワークストリームに許可されている操作は変わりません。承認は「安全」での設定のままです。"</string>
     <string name="l_bd7e5281a806" formatted="false">"Hermesが表示したコードにカメラを向けてください。テキストで表示されたアドレスは、タップして選びます。"</string>
@@ -2139,11 +2139,11 @@
     <string name="l_c242e28b953c" formatted="false">"承認と安全性"</string>
     <string name="l_c27ab910edb6" formatted="false">"バックグラウンドレビュー"</string>
     <string name="l_c27e0a87b152" formatted="false">"アップデートを確認できませんでした: %s"</string>
-    <string name="l_c2a0e7219f5e" formatted="false">"Conduit を開く"</string>
+    <string name="l_c2a0e7219f5e" formatted="false">"CollaborativeIA を開く"</string>
     <string name="l_c2a6e3eaf7b9" formatted="false">"停止をリクエストしました。"</string>
     <string name="l_c2a70544be54" formatted="false">"カテゴリはまだありません。"</string>
     <string name="l_c2c6abc1f6b0" formatted="false">"画像は保存されましたが、見た目の設定は保存されませんでした。"</string>
-    <string name="l_c2da9ec2ab45" formatted="false">"すべてのダッシュボードの保存済みチャット一覧、会話のコピー、画像、コマンドのメモ、各画面に最後に表示された内容を削除します。Hermes側は何も変わらず、Conduitを使うと再び保存されます。ただし、Hermesが保持しないコマンドのメモは戻りません。"</string>
+    <string name="l_c2da9ec2ab45" formatted="false">"すべてのダッシュボードの保存済みチャット一覧、会話のコピー、画像、コマンドのメモ、各画面に最後に表示された内容を削除します。Hermes側は何も変わらず、CollaborativeIAを使うと再び保存されます。ただし、Hermesが保持しないコマンドのメモは戻りません。"</string>
     <string name="l_c2de18b8621c" formatted="false">"招待の期限が切れました"</string>
     <string name="l_c2f9b7b4897f" formatted="false">"接続済み"</string>
     <string name="l_c30c6e4818e7" formatted="false">"グループへの招待"</string>
@@ -2228,9 +2228,9 @@
     <string name="l_ca2414298ccb" formatted="false">"独自の委任エージェントを開始できる階層の数です。1の場合、委任エージェントは開始できません。"</string>
     <string name="l_ca3ce8f32f77" formatted="false">"アプリを検索"</string>
     <string name="l_ca4a7357765b" formatted="false">"音声の確認が必要です"</string>
-    <string name="l_ca4de936f623" formatted="false">"Conduitはダッシュボードのアドレスとサインイン方法を確認し、ユーザ名とパスワードは入力した場合に限り試します。何も保存されず、まだ接続もしません。すべての内容は「確認」画面で最終確認します。"</string>
+    <string name="l_ca4de936f623" formatted="false">"CollaborativeIAはダッシュボードのアドレスとサインイン方法を確認し、ユーザ名とパスワードは入力した場合に限り試します。何も保存されず、まだ接続もしません。すべての内容は「確認」画面で最終確認します。"</string>
     <string name="l_ca7dec8eec42" formatted="false">"Pulseが何かに気づきました"</string>
-    <string name="l_ca8618d65111" formatted="false">"ConduitとHermesマシンが同じ家庭内ネットワークまたはローカルネットワーク上にある場合に使用します。"</string>
+    <string name="l_ca8618d65111" formatted="false">"CollaborativeIAとHermesマシンが同じ家庭内ネットワークまたはローカルネットワーク上にある場合に使用します。"</string>
     <string name="l_caa17a601878" formatted="false">"一時停止中：ホストがアップロードを拒否しました（%s）。"</string>
     <string name="l_caaf33e7992b" formatted="false">"カードの名義（任意）"</string>
     <string name="l_cb0cb170d106" formatted="false">"サーバ"</string>
@@ -2267,7 +2267,7 @@
     <string name="l_ce012b3973aa" formatted="false">"%sが招待を取り消しました"</string>
     <string name="l_ce96f49e6ed9" formatted="false">"Hermesがリマインダーを追加しています"</string>
     <string name="l_ceacaaf529a3" formatted="false">"Hermesから"</string>
-    <string name="l_cec9e3725077" formatted="false">"これは Conduit のペアリングコードではありません。"</string>
+    <string name="l_cec9e3725077" formatted="false">"これは CollaborativeIA のペアリングコードではありません。"</string>
     <string name="l_ced7d4a794fd" formatted="false">"編集を続ける"</string>
     <string name="l_cedb394bea65" formatted="false">"ライトモードとダークモードの両方で文字が読みやすいよう、必要に応じて色が調整されます。"</string>
     <string name="l_cef2fe093b68" formatted="false">"再試行"</string>
@@ -2279,7 +2279,7 @@
     <string name="l_cf765512cc6d" formatted="false">"送信中…"</string>
     <string name="l_cf9b77061f7b" formatted="false">"開く"</string>
     <string name="l_cfc853bf81c3" formatted="false">"リンクしている相手からグループに招待されました。"</string>
-    <string name="l_cfcde694072f" formatted="false">"Conduit はサーバーに到達しましたが、このデバイスは拒否されました。プロキシ、ファイアウォール、アクセスリストが一部のネットワークしか許可していない場合は、VPN、Tailscale、自宅の Wi-Fi など、許可されたネットワークから接続してください。"</string>
+    <string name="l_cfcde694072f" formatted="false">"CollaborativeIA はサーバーに到達しましたが、このデバイスは拒否されました。プロキシ、ファイアウォール、アクセスリストが一部のネットワークしか許可していない場合は、VPN、Tailscale、自宅の Wi-Fi など、許可されたネットワークから接続してください。"</string>
     <string name="l_cfe1ada89606" formatted="false">"スイッチがほかの場所で変更されました。現在の設定を表示しています。もう一度お試しください。"</string>
     <string name="l_cfea419c3b4e" formatted="false">"適用"</string>
     <string name="l_cfece1a3ac07" formatted="false">"まだ作業はありません"</string>
@@ -2321,7 +2321,7 @@
     <string name="l_d2fc73ff49a6" formatted="false">"空欄にするとボードのプロジェクトディレクトリを継承します。"</string>
     <string name="l_d323c9b6ca37" formatted="false">"通常の電話のように着信"</string>
     <string name="l_d325fcd91938" formatted="false">"キュー"</string>
-    <string name="l_d32f82b5edf7" formatted="false">"Conduitがメンテナンスの更新情報をHermesの設定に従って表示するか、常に表示するか、表示しないかを選択します。"</string>
+    <string name="l_d32f82b5edf7" formatted="false">"CollaborativeIAがメンテナンスの更新情報をHermesの設定に従って表示するか、常に表示するか、表示しないかを選択します。"</string>
     <string name="l_d346d1872ebb" formatted="false">"返信とバックグラウンドプロセスを停止"</string>
     <string name="l_d34cc732a84c" formatted="false">"この承認リクエストはほかの場所で応答済みです。"</string>
     <string name="l_d34d1bb4f934" formatted="false">"音声サーバーからまだテキストの要求がありません。サーバーにアドレスとキーを設定して再起動してください。"</string>
@@ -2331,7 +2331,7 @@
     <string name="l_d37b0132e882" formatted="false">"例：Skunkworks"</string>
     <string name="l_d3ba172374f9" formatted="false">"モデルを読み込めませんでした。"</string>
     <string name="l_d3f4cb898fbe" formatted="false">"名前を変更"</string>
-    <string name="l_d3fac1457ad3" formatted="false">"コンピュータの Conduit に表示されたコードにカメラを向けてください。"</string>
+    <string name="l_d3fac1457ad3" formatted="false">"コンピュータの CollaborativeIA に表示されたコードにカメラを向けてください。"</string>
     <string name="l_d404968ea90b" formatted="false">"中"</string>
     <string name="l_d405ff78527c" formatted="false">"Hermes は自分のコンピュータにインストールされたパスワードマネージャを検出します。そこからログインが初めて必要になったときにロック解除を求めます。Hermes のメモリに残るのはマネージャのセッションだけで、マスターパスワードは残りません。"</string>
     <string name="l_d420052d31cc" formatted="false">"間隔"</string>
@@ -2403,7 +2403,7 @@
     <string name="l_d9cd377026b0" formatted="false">"%s：%s"</string>
     <string name="l_d9fb64e46192" formatted="false">"辞退できませんでした：%s"</string>
     <string name="l_da15692ca2d5" formatted="false">"マイクの消音を解除"</string>
-    <string name="l_da166a112623" formatted="false">"Conduit はコンピュータでも使えます"</string>
+    <string name="l_da166a112623" formatted="false">"CollaborativeIA はコンピュータでも使えます"</string>
     <string name="l_da16e5ae58e1" formatted="false">"読み取りと追加"</string>
     <string name="l_da24830f1f70" formatted="false">"昨日"</string>
     <string name="l_da33ddcb584a" formatted="false">"先生"</string>
@@ -2443,7 +2443,7 @@
     <string name="l_dd4e998b70e8" formatted="false">"Cloudflareクライアントシークレット"</string>
     <string name="l_dd7a517fe12c" formatted="false">"認証情報が必要です"</string>
     <string name="l_dd8a4502f45d" formatted="false">"「%s」カードを通知するタイミング"</string>
-    <string name="l_dda067c949cb" formatted="false">"Hermesに設定の変更を頼むと、Conduitが変更内容を表示し、あなたの承認を待ちます。"</string>
+    <string name="l_dda067c949cb" formatted="false">"Hermesに設定の変更を頼むと、CollaborativeIAが変更内容を表示し、あなたの承認を待ちます。"</string>
     <string name="l_ddb64ed3b1df" formatted="false">"音声入力と同じ"</string>
     <string name="l_de00d27f4bc5" formatted="false">"Qwen Live の認証情報が無効です。"</string>
     <string name="l_de1ac042ae63" formatted="false">"Hermesに確認しています…"</string>
@@ -2476,7 +2476,7 @@
     <string name="l_e04b3b7089b5" formatted="false">"スケジュール済みジョブの実行履歴を読み込めませんでした：%s"</string>
     <string name="l_e06a33d6a57b" formatted="false">"一番下に移動"</string>
     <string name="l_e09212c7d3ea" formatted="false">"スキル"</string>
-    <string name="l_e0a5da8d7ac3" formatted="false">"Live通話にはこのサーバー自身のモデルが応答し、それ以外の通話ではConduitプラグインがこのサーバー上で各ターンを進めるため、サーバー側の設定は不要です。"</string>
+    <string name="l_e0a5da8d7ac3" formatted="false">"Live通話にはこのサーバー自身のモデルが応答し、それ以外の通話ではCollaborativeIAプラグインがこのサーバー上で各ターンを進めるため、サーバー側の設定は不要です。"</string>
     <string name="l_e0aa7b10d29c" formatted="false">"このリクエストは無効になりました。"</string>
     <string name="l_e0aafffa028c" formatted="false">"回答済み"</string>
     <string name="l_e0bc10747e6a" formatted="false">"Pulseからのお知らせ：%s\n\n準備を手伝ってください。"</string>
@@ -2492,7 +2492,7 @@
     <string name="l_e1bf80114125" formatted="false">"これより前に学んだことをすべて忘れました"</string>
     <string name="l_e214b8a29923" formatted="false">"書類"</string>
     <string name="l_e21602583ad0" formatted="false">"委任エージェントのコマンド通知"</string>
-    <string name="l_e235cb45b663" formatted="false">"Conduitはそのチャットを開き直せなかったため、何も送信されていません。Conduitでチャットを開いて、もう一度お試しください。"</string>
+    <string name="l_e235cb45b663" formatted="false">"CollaborativeIAはそのチャットを開き直せなかったため、何も送信されていません。CollaborativeIAでチャットを開いて、もう一度お試しください。"</string>
     <string name="l_e245c1092721" formatted="false">"レポートを読み込めませんでした"</string>
     <string name="l_e25c45d64396" formatted="false">"最初の通話の前に確認します"</string>
     <string name="l_e25d89fd0695" formatted="false">"次のターンのプロンプトをキューに追加"</string>
@@ -2590,15 +2590,15 @@
     <string name="l_ead19fb822ee" formatted="false">"超高速"</string>
     <string name="l_eafb556167bc" formatted="false">"読み上げ中"</string>
     <string name="l_eb0c254ec917" formatted="false">"このホストにはsudoがありません。ホストで自分でインストールコマンドを実行してください。"</string>
-    <string name="l_eb20ab3bfc04" formatted="false">"Conduitプラグインをアップデート"</string>
+    <string name="l_eb20ab3bfc04" formatted="false">"CollaborativeIAプラグインをアップデート"</string>
     <string name="l_eb28210f7a63" formatted="false">"暗号化なしの ws:// はホームネットワークと Tailscale のアドレスで使えます。インターネット上のサーバーには wss:// が必要です。"</string>
     <string name="l_eb5c5fd780b9" formatted="false">"音声サーバーが Hermes に問い合わせずに応答しました。モデルアドレスとキーが「設定」&gt;「音声」&gt;「Local Live」と一致しているか確認してから、サーバーを再起動してください。"</string>
     <string name="l_eb9a4bc1c0c1" formatted="false">"日付"</string>
-    <string name="l_eba4d104fa2a" formatted="false">"ConduitはHermesに時間内に接続できませんでした。タップしてチャットで回答します。"</string>
+    <string name="l_eba4d104fa2a" formatted="false">"CollaborativeIAはHermesに時間内に接続できませんでした。タップしてチャットで回答します。"</string>
     <string name="l_ebb560fedff4" formatted="false">"Pangolin、Traefik、nginxなど、ヘッダをチェックするリバースプロキシ向けです。HTTPS経由でこのサーバにのみ送信されます。"</string>
     <string name="l_ebb617f368dc" formatted="false">"%s を削除しますか？"</string>
     <string name="l_ebb7e14b1c9c" formatted="false">"グループ名"</string>
-    <string name="l_ebd767809c05" formatted="false">"ヘルスケアデータを共有するには、HermesホストのConduitプラグインをアップデートしてください。"</string>
+    <string name="l_ebd767809c05" formatted="false">"ヘルスケアデータを共有するには、HermesホストのCollaborativeIAプラグインをアップデートしてください。"</string>
     <string name="l_ebe9e51ee7ca" formatted="false">"試行回数が多すぎます。1 分ほど待ってからもう一度お試しください。"</string>
     <string name="l_ebf9b78344e7" formatted="false">"晴れ時々曇り"</string>
     <string name="l_ebff91eb0fc5" formatted="false">"Hermesでは、このモデルを使用する前に確認が必要です。"</string>
@@ -2623,7 +2623,7 @@
     <string name="l_ed642ee377f9" formatted="false">"パスワードマネージャ"</string>
     <string name="l_ed73a79fbd35" formatted="false">"カード番号を入力してください。"</string>
     <string name="l_ed7acbbe5b24" formatted="false">"このフィードはホストにもうありません。"</string>
-    <string name="l_ed89630c4cb5" formatted="false">"Conduitは、選択したヘルスケアデータを%2$s上の「%1$s」プロファイルにエンドツーエンドで暗号化して送信します。Conduitの通知リレーを経由することはなく、Conduitの開発者が見ることもできません。"</string>
+    <string name="l_ed89630c4cb5" formatted="false">"CollaborativeIAは、選択したヘルスケアデータを%2$s上の「%1$s」プロファイルにエンドツーエンドで暗号化して送信します。CollaborativeIAの通知リレーを経由することはなく、CollaborativeIAの開発者が見ることもできません。"</string>
     <string name="l_ed9b6e3eb7af" formatted="false">"再起動後"</string>
     <string name="l_eda498e89212_other" formatted="false">"全%s行を表示"</string>
     <string name="l_edbd591abc5d" formatted="false">"最終送信：%s"</string>
@@ -2660,7 +2660,7 @@
     <string name="l_f0bfa63a41ed" formatted="false">"アプリを管理するにはHermesに接続してください。"</string>
     <string name="l_f0d34fcb855e" formatted="false">"写真を設定済み"</string>
     <string name="l_f0d8b2adf36b" formatted="false">"最後のユーザとアシスタントのやり取りを削除"</string>
-    <string name="l_f0e38fba35f3" formatted="false">"コンピュータの Conduit から、この iPhone に Hermes のサインイン情報を送れます。この iPhone 宛てに封印されるので、途中の誰にも読めません。"</string>
+    <string name="l_f0e38fba35f3" formatted="false">"コンピュータの CollaborativeIA から、この iPhone に Hermes のサインイン情報を送れます。この iPhone 宛てに封印されるので、途中の誰にも読めません。"</string>
     <string name="l_f0eb2b1f5ea4" formatted="false">"担当業務"</string>
     <string name="l_f1109d3dbc3c" formatted="false">"前回の使用"</string>
     <string name="l_f154994af814" formatted="false">"回答せずに閉じました"</string>
@@ -2669,10 +2669,10 @@
     <string name="l_f169a8ba960a" formatted="false">"ブループリント"</string>
     <string name="l_f18d1683ef56" formatted="false">"%sから下降"</string>
     <string name="l_f1bb84b40649" formatted="false">"使用回数の少ない順"</string>
-    <string name="l_f1de8beca8bc" formatted="false">"ConduitからHermesダッシュボードに接続できませんでした。このデバイスのネットワーク接続と、ダッシュボードが実行中であることを確認してください。"</string>
+    <string name="l_f1de8beca8bc" formatted="false">"CollaborativeIAからHermesダッシュボードに接続できませんでした。このデバイスのネットワーク接続と、ダッシュボードが実行中であることを確認してください。"</string>
     <string name="l_f2151bf6f4c1" formatted="false">"メモリ、圧縮、子エージェント"</string>
-    <string name="l_f226bef92420" formatted="false">"タップしてConduitで確認"</string>
-    <string name="l_f25178a76077" formatted="false">"一時停止中：カレンダーとiPhoneの状態を共有するには、このホストのConduitプラグインをアップデートしてください。"</string>
+    <string name="l_f226bef92420" formatted="false">"タップしてCollaborativeIAで確認"</string>
+    <string name="l_f25178a76077" formatted="false">"一時停止中：カレンダーとiPhoneの状態を共有するには、このホストのCollaborativeIAプラグインをアップデートしてください。"</string>
     <string name="l_f264604373df" formatted="false">"バックグラウンドで"</string>
     <string name="l_f27a59a10c21" formatted="false">"回答者を選べなかったため、全員が回答します。"</string>
     <string name="l_f2aab6bb5bb7" formatted="false">"音声サーバーが返答を読み上げられませんでした。"</string>
@@ -2686,7 +2686,7 @@
     <string name="l_f341ad9a2b93" formatted="false">"覚えておく"</string>
     <string name="l_f3624da2d495" formatted="false">"ルームの設定が変更されました。"</string>
     <string name="l_f3711784577f" formatted="false">"サインイン方法の選択"</string>
-    <string name="l_f386ee535d29" formatted="false">"このダッシュボードはブラウザでのサインインを使用します。ログイン画面に戻ると、Conduitがサインインページを開きます。"</string>
+    <string name="l_f386ee535d29" formatted="false">"このダッシュボードはブラウザでのサインインを使用します。ログイン画面に戻ると、CollaborativeIAがサインインページを開きます。"</string>
     <string name="l_f39333badc61" formatted="false">"このプロファイルの上限と実行時の既定値です。ほとんどのプロファイルでは変更する必要はありません。"</string>
     <string name="l_f39634c38877" formatted="false">"あなたが承認"</string>
     <string name="l_f397c331a5f1" formatted="false">"ジョブは保存されましたが、詳細設定は保存されていません: %s"</string>
@@ -2700,7 +2700,7 @@
     <string name="l_f4847a7718a7" formatted="false">"チャットに届きました"</string>
     <string name="l_f48b22222c23" formatted="false">"このデバイスではコードをスキャンできません。代わりにアドレスを入力するかペーストしてください。"</string>
     <string name="l_f4c61aa67290" formatted="false">"音声入力にはマイクと音声認識へのアクセスが必要です。「設定」で許可できます。"</string>
-    <string name="l_f4d1e555da57" formatted="false">"%1$sの通話中、Conduitはマイクの音声、文字起こし、Hermesが追加するコンテキストとツールの結果を%2$sに送信します。同社の利用規約とプライバシーポリシーが適用されます。"</string>
+    <string name="l_f4d1e555da57" formatted="false">"%1$sの通話中、CollaborativeIAはマイクの音声、文字起こし、Hermesが追加するコンテキストとツールの結果を%2$sに送信します。同社の利用規約とプライバシーポリシーが適用されます。"</string>
     <string name="l_f4e2c47048f1" formatted="false">"接続のテスト、トラブルシューティング、変更"</string>
     <string name="l_f50ef880a65e" formatted="false">"ターミナルのバックエンドが Singularity のときに使うイメージです。"</string>
     <string name="l_f53cfc74c3e1" formatted="false">"プロキシで使用している任意のパスプレフィックス。"</string>
@@ -2712,7 +2712,7 @@
     <string name="l_f5c00d81dc28" formatted="false">"写真やビデオを撮るにはカメラへのアクセスが必要です。設定で許可できます。"</string>
     <string name="l_f5c8d04f7345" formatted="false">"委任エージェントが独自の委任エージェントを開始して調整できるようにします（上記の深さまで）。"</string>
     <string name="l_f5d332a557db" formatted="false">"「すべてのチャットで表示」はHermesの思考をすべてのチャットに表示します。「必要なときだけ」は非表示にし、ステップの一連のメニューと返信の⋯に「思考を表示」を出します。「オフ」はどこにも表示しません。"</string>
-    <string name="l_f5d8e220d146" formatted="false">"Conduitが、公開ポートをそのまま開放したり、ファイアウォールルールを作成したり、証明書チェックを回避したりするよう求めることはありません。"</string>
+    <string name="l_f5d8e220d146" formatted="false">"CollaborativeIAが、公開ポートをそのまま開放したり、ファイアウォールルールを作成したり、証明書チェックを回避したりするよう求めることはありません。"</string>
     <string name="l_f673e54ed40e" formatted="false">"Qwen Liveが接続を拒否しました：%s"</string>
     <string name="l_f6848cde484b" formatted="false">"あなたの対応を待っています。チャットを開いて回答してください。"</string>
     <string name="l_f695225272e0" formatted="false">"このHermesサーバではQwen Liveを利用できません：%s"</string>
@@ -2737,17 +2737,17 @@
     <string name="l_f8a97c7d230f" formatted="false">"のウィンドウを使用中"</string>
     <string name="l_f8ca9098aaeb" formatted="false">"Hermesが連絡先を変更したがっています"</string>
     <string name="l_f8f8163dcf4b" formatted="false">"現在のセッションの状態を表示"</string>
-    <string name="l_f90ae3d712f7" formatted="false">"ConduitはHermesに接続されていません。自動的に再接続するので、しばらくしてからもう一度お試しください。"</string>
+    <string name="l_f90ae3d712f7" formatted="false">"CollaborativeIAはHermesに接続されていません。自動的に再接続するので、しばらくしてからもう一度お試しください。"</string>
     <string name="l_f9197b55df13" formatted="false">"この写真について質問中"</string>
     <string name="l_f922f483c919" formatted="false">"このアカウントの接続を解除しますか？"</string>
-    <string name="l_f92607d1cefd" formatted="false">"ConduitがTailscaleをインストールしたり設定したりすることはなく、アドレスやポートを推測することもありません。使用する値はHermesが案内します。"</string>
+    <string name="l_f92607d1cefd" formatted="false">"CollaborativeIAがTailscaleをインストールしたり設定したりすることはなく、アドレスやポートを推測することもありません。使用する値はHermesが案内します。"</string>
     <string name="l_f92e7fa78a7e" formatted="false">"レポートを全文で開く"</string>
     <string name="l_f9312169efb2" formatted="false">"ピン固定済み"</string>
     <string name="l_f94225dae379" formatted="false">"身分証明書"</string>
     <string name="l_f9442961fd8c" formatted="false">"しばらく誰も触れていないチャットをアーカイブします。ピン留めしたチャットは残り、何も削除されません。"</string>
     <string name="l_f9504a1a3370" formatted="false">"新規ボット"</string>
     <string name="l_f9765235a857" formatted="false">"ボットチャットと同じ"</string>
-    <string name="l_f98f1e90a700" formatted="false">"Conduitはその画像を読み込めませんでした。「画面についてHermesに質問」にはスクリーンショットまたはほかの画像が必要です。"</string>
+    <string name="l_f98f1e90a700" formatted="false">"CollaborativeIAはその画像を読み込めませんでした。「画面についてHermesに質問」にはスクリーンショットまたはほかの画像が必要です。"</string>
     <string name="l_f9a0ebd4c8a8" formatted="false">"セッションがありません"</string>
     <string name="l_f9cf0fb32204" formatted="false">"HermesにHTTPSアドレスの確認を依頼"</string>
     <string name="l_f9d504bc5c82" formatted="false">"このチャットのファイル、ページ、リンクは Hermes が保存するとここに表示されます。"</string>
@@ -2807,7 +2807,7 @@
     <string name="l_feb5bead8e90_other" formatted="false">"残り%s件"</string>
     <string name="l_feb6253f94e6" formatted="false">"ダッシュボードのポート番号がわかっています。"</string>
     <string name="l_febf99538481" formatted="false">"%s が見つけたこと"</string>
-    <string name="l_fef65d00fb30" formatted="false">"システムブラウザ経由のサインインは Authorization ヘッダ自体を使うため、そのリクエストにはこのヘッダは含まれません。このヘッダを必要とするプロキシの背後では、パスワードでサインインするか、Hermes ホストに HERMES_DASHBOARD_SESSION_TOKEN を設定してください。Conduit は代わりにそのトークンを尋ねます。"</string>
+    <string name="l_fef65d00fb30" formatted="false">"システムブラウザ経由のサインインは Authorization ヘッダ自体を使うため、そのリクエストにはこのヘッダは含まれません。このヘッダを必要とするプロキシの背後では、パスワードでサインインするか、Hermes ホストに HERMES_DASHBOARD_SESSION_TOKEN を設定してください。CollaborativeIA は代わりにそのトークンを尋ねます。"</string>
     <string name="l_feff708248d9" formatted="false">"ボットに電話"</string>
     <string name="l_ff1937b7c565" formatted="false">"%s プロファイル"</string>
     <string name="l_ff4fc0276e96" formatted="false">"プロファイル"</string>

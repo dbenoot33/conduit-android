@@ -297,7 +297,7 @@ class ScreenCaptureService : Service() {
         if (completionSignaled.compareAndSet(false, true)) {
             completeCapture(this, activeCaptureId, ready = false)
             Handler(Looper.getMainLooper()).post {
-                Toast.makeText(applicationContext, tr("Conduit couldn't take the screenshot. Try again."), Toast.LENGTH_LONG).show()
+                Toast.makeText(applicationContext, tr("CollaborativeIA couldn't take the screenshot. Try again."), Toast.LENGTH_LONG).show()
             }
         }
         val h: Handler?
@@ -484,7 +484,7 @@ class ScreenCaptureService : Service() {
             val notification = NotificationCompat.Builder(context, CHANNEL_SCREEN_CAPTURE)
                 .setSmallIcon(R.drawable.ic_stat_conduit)
                 .setContentTitle(tr("Ask Hermes About Screen"))
-                .setContentText(tr("Tap to open Conduit with your screenshot."))
+                .setContentText(tr("Tap to open CollaborativeIA with your screenshot."))
                 .setAutoCancel(true)
                 .setContentIntent(pi)
                 .setPriority(NotificationCompat.PRIORITY_DEFAULT)

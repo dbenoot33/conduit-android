@@ -283,7 +283,7 @@ fun CallsSettingsScreen(
                                     ConduitHairlineDivider(insetStart = 14.dp)
                                     SettingsBadgeRow(
                                         title = tr("Ringtone"),
-                                        subtitle = tr("Each bot can ring with its own tone, any sound on this phone."),
+                                        subtitle = tr("Each agent can ring with its own tone, any sound on this phone."),
                                         icon = Icons.Rounded.MusicNote,
                                         iconTint = ConduitColors.Voice,
                                         trailingValue = ringtoneTitle(context, ringtoneAll),
@@ -296,7 +296,7 @@ fun CallsSettingsScreen(
                                             icon = Icons.Rounded.SmartToy,
                                             iconTint = ConduitColors.Accent,
                                             trailingValue = if (ringtoneOwn == null) {
-                                                tr("Same as other bots")
+                                                tr("Same as other agents")
                                             } else {
                                                 ringtoneTitle(context, ringtoneOwn)
                                             },
@@ -305,7 +305,7 @@ fun CallsSettingsScreen(
                                         if (ringtoneOwn != null) {
                                             Box(modifier = Modifier.padding(horizontal = 14.dp, vertical = 6.dp)) {
                                                 ConduitAccentButton(
-                                                    label = tr("Use the same ringtone as other bots"),
+                                                    label = tr("Use the same ringtone as other agents"),
                                                     style = AccentButtonStyle.TONAL,
                                                     onClick = {
                                                         ringtoneOwn = null
@@ -355,7 +355,7 @@ fun CallsSettingsScreen(
                                     ConduitHairlineDivider(insetStart = 14.dp)
                                     SettingsToggleRow(
                                         title = tr("Start on the speaker"),
-                                        subtitle = tr("A call you answer starts on the speaker instead of the earpiece, unless headphones or a car are connected. For every bot, on this phone. Takes effect once live voice is added."),
+                                        subtitle = tr("A call you answer starts on the speaker instead of the earpiece, unless headphones or a car are connected. For every agent, on this phone. Takes effect once live voice is added."),
                                         icon = Icons.AutoMirrored.Rounded.VolumeUp,
                                         iconTint = ConduitColors.Accent,
                                         checked = speaker,
@@ -432,7 +432,7 @@ fun CallsSettingsScreen(
                                     ConduitHairlineDivider(insetStart = 14.dp)
                                     SettingsToggleRow(
                                         title = tr("Wait while I'm at a screen"),
-                                        subtitle = tr("When this is on, Hermes waits longer before calling, up to 10 minutes, while you're talking to it in Hermes Desktop, the dashboard or a terminal, or have the chat open in Conduit, and a failed request there only sends a notification."),
+                                        subtitle = tr("When this is on, Hermes waits longer before calling, up to 10 minutes, while you're talking to it in Hermes Desktop, the dashboard or a terminal, or have the chat open in CollaborativeIA, and a failed request there only sends a notification."),
                                         icon = Icons.Rounded.Timer,
                                         iconTint = ConduitColors.AuraText,
                                         checked = draft.quietAtScreen == true,

@@ -266,7 +266,7 @@ private fun ReplySpeedCard() {
                     title = tr("Show reply speed"),
                     subtitle = tr(
                         "Shows how fast each reply was written, in tokens per second, at the start of its row. " +
-                            "The Conduit plugin measures it from your provider's token counts and the time the model " +
+                            "The CollaborativeIA plugin measures it from your provider's token counts and the time the model " +
                             "spent writing, so replies from before plugin 0.204.0 show none.",
                     ),
                     icon = Icons.Rounded.Speed,

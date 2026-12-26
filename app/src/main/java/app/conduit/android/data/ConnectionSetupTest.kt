@@ -59,19 +59,19 @@ enum class ConnectionSetupTestFailure {
     val message: String
         get() = when (this) {
             NETWORK -> tr("Couldn't reach that address. Check the URL and your network.")
-            CERTIFICATE_UNTRUSTED -> tr("Conduit reached the server, but Android does not trust its TLS certificate. If you use your own certificate authority, make sure its root certificate is installed on this phone.")
+            CERTIFICATE_UNTRUSTED -> tr("CollaborativeIA reached the server, but Android does not trust its TLS certificate. If you use your own certificate authority, make sure its root certificate is installed on this phone.")
             CERTIFICATE_DATE -> tr("The dashboard certificate is expired or not yet valid. Check the certificate dates and this device’s date and time.")
-            CERTIFICATE_NAME -> tr("Conduit reached the server, but its TLS certificate isn’t issued for this address. Connect with a name or IP address the certificate lists, or add this address to the certificate.")
-            TLS -> tr("Conduit could not establish a secure connection to the dashboard. The server’s TLS certificate may be misconfigured.") +
+            CERTIFICATE_NAME -> tr("CollaborativeIA reached the server, but its TLS certificate isn’t issued for this address. Connect with a name or IP address the certificate lists, or add this address to the certificate.")
+            TLS -> tr("CollaborativeIA could not establish a secure connection to the dashboard. The server’s TLS certificate may be misconfigured.") +
                 " " + tr("If the dashboard doesn’t use HTTPS, start its address with http://.")
             NOT_HERMES -> tr("That address isn't a Hermes dashboard.")
             BAD_CREDENTIALS -> tr("Wrong username or password.")
-            ACCESS_DENIED -> tr("Conduit reached the server, but it refused this device. If a proxy, firewall or access list only lets in some networks, connect from one it allows, such as your VPN, Tailscale or home Wi-Fi.")
+            ACCESS_DENIED -> tr("CollaborativeIA reached the server, but it refused this device. If a proxy, firewall or access list only lets in some networks, connect from one it allows, such as your VPN, Tailscale or home Wi-Fi.")
             RATE_LIMITED -> tr("Too many attempts. Try again shortly.")
             SERVER -> tr("The dashboard returned an error.")
             SESSION_EXPIRED -> tr("Your sign-in expired. Sign in again.")
-            NO_SIGN_IN_METHOD -> tr("This dashboard offers no sign-in Conduit can use.")
-            LEGACY_BROWSER_SIGN_IN -> tr("This dashboard uses an older browser sign-in that Conduit for Android doesn't support yet.")
+            NO_SIGN_IN_METHOD -> tr("This dashboard offers no sign-in CollaborativeIA can use.")
+            LEGACY_BROWSER_SIGN_IN -> tr("This dashboard uses an older browser sign-in that CollaborativeIA for Android doesn't support yet.")
             UNEXPECTED -> tr("The dashboard answered unexpectedly. Try again.")
         }
 
@@ -261,7 +261,7 @@ data class ConnectionSetupTestState(
             failedFailure != null -> failedFailure?.message
             requiresCredentials -> tr("This dashboard uses username and password sign-in. Enter your credentials to finish testing the connection.")
             interactiveSignIn != null ->
-                tr("This dashboard uses browser-based sign-in. Conduit will open the sign-in page after you return to the login screen.")
+                tr("This dashboard uses browser-based sign-in. CollaborativeIA will open the sign-in page after you return to the login screen.")
             signInChoice != null ->
                 tr("This dashboard offers more than one way to sign in. Choose one on the login screen, or enter your username and password to test them now.")
             requiresSessionToken ->

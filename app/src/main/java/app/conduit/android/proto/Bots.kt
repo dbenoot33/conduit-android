@@ -20,7 +20,7 @@ import kotlinx.serialization.json.intOrNull
  */
 object BotMode {
     /** A wire constant, never a user-facing literal (iOS `canonicalChatTitle`). */
-    const val CANONICAL_CHAT_TITLE = "Bot Chat"
+    const val CANONICAL_CHAT_TITLE = "Agent Chat"
 
     /** Upper bound for the per-profile exact-title lookup (iOS `lookupSessionLimit`). */
     const val LOOKUP_SESSION_LIMIT = 200
@@ -241,7 +241,7 @@ sealed interface BotChatResolution {
 }
 
 /** The lookup answered empty while the roster still confirms a canonical chat: never mint. */
-class BotChatUnconfirmedAbsence : Exception("This bot's chat could not be confirmed. Try again.")
+class BotChatUnconfirmedAbsence : Exception("This agent's chat could not be confirmed. Try again.")
 
 object BotChatResolver {
     /** iOS `BotChatResolver.resolve`: open the confirmed row, or create only once absence is confirmed. */

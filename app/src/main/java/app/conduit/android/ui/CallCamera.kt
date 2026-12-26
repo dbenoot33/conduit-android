@@ -261,7 +261,7 @@ internal suspend fun addCallPhoto(
     }
 }
 
-internal fun photoNotSavedMessage(): String = tr("Conduit couldn't save the photo. Try again.")
+internal fun photoNotSavedMessage(): String = tr("CollaborativeIA couldn't save the photo. Try again.")
 
 /** compress() answers false when writing stops halfway, as on a full disk: the cut file isn't a photo. */
 internal fun writePhoto(photo: Bitmap, to: OutputStream) =

@@ -139,8 +139,8 @@ internal fun AssistantOverlay(activity: AssistantActivity) {
     ) {
         Crossfade(targetState = gate, animationSpec = ConduitMotion.settleSpec(reduceMotion), label = "assistantStage") { g ->
             when (g) {
-                AssistantGate.SignedOut -> AssistantGateBody(tr("Conduit isn't signed in"), tr("Sign in to Conduit to use the assistant."), tr("Open Conduit"), activity::openInConduit, requestDismiss)
-                AssistantGate.Locked -> AssistantGateBody(tr("Unlock Conduit"), tr("Unlock with biometrics to use the assistant."), tr("Unlock Conduit"), activity::unlock, requestDismiss, enabled = !activity.unlocking)
+                AssistantGate.SignedOut -> AssistantGateBody(tr("CollaborativeIA isn't signed in"), tr("Sign in to CollaborativeIA to use the assistant."), tr("Open CollaborativeIA"), activity::openInConduit, requestDismiss)
+                AssistantGate.Locked -> AssistantGateBody(tr("Unlock CollaborativeIA"), tr("Unlock with biometrics to use the assistant."), tr("Unlock CollaborativeIA"), activity::unlock, requestDismiss, enabled = !activity.unlocking)
                 AssistantGate.Ready -> AssistantReadyContent(activity, reduceMotion, leavesBubble, requestDismiss, requestMinimise)
                 AssistantGate.Checking -> Unit
             }
@@ -555,10 +555,10 @@ internal fun AssistantReadyStage(
                     if (state.mode == AssistantMode.Keyboard) AssistantChip(tr("Speak replies"), if (state.speakTypedReplies) Icons.AutoMirrored.Outlined.VolumeUp else Icons.AutoMirrored.Outlined.VolumeOff, state.speakTypedReplies, reduce, actions.onToggleSpeakTyped)
                 }
             }
-            if (needsAttention) SettingsNoticeBanner(VoiceStatusCopy.named("Hermes is waiting for your approval or input.", state.botName), trailing = { ConduitAccentButton(tr("Open in Conduit"), actions.onOpenInConduit, Modifier.heightIn(min = 44.dp), style = AccentButtonStyle.TONAL) })
+            if (needsAttention) SettingsNoticeBanner(VoiceStatusCopy.named("Hermes is waiting for your approval or input.", state.botName), trailing = { ConduitAccentButton(tr("Open in CollaborativeIA"), actions.onOpenInConduit, Modifier.heightIn(min = 44.dp), style = AccentButtonStyle.TONAL) })
             state.errorMessage?.let { SettingsNoticeBanner(message = it, isError = true) }
             state.chatState.error?.let { SettingsNoticeBanner(message = it, isError = true) }
-            if (state.permissionDenied) SettingsNoticeBanner(message = tr("Allow Microphone for Conduit to use voice."))
+            if (state.permissionDenied) SettingsNoticeBanner(message = tr("Allow Microphone for CollaborativeIA to use voice."))
 
             AssistantConversationStream(state)
             if (!state.lockScreenMode) {
@@ -743,7 +743,7 @@ private fun DictationOrbDock(state: AssistantStageState, actions: AssistantStage
     LaunchedEffect(listeningLive && state.isListeningReady) { if (listeningLive && state.isListeningReady) Haptics.selection(view) }
 
     val (orbState, orbOpacity, statusText) = when {
-        state.permissionDenied -> Triple(LiquidOrbState.IDLE, 0.72f, tr("Allow Microphone for Conduit to use voice."))
+        state.permissionDenied -> Triple(LiquidOrbState.IDLE, 0.72f, tr("Allow Microphone for CollaborativeIA to use voice."))
         phase is AssistantDictationPhase.Failed -> Triple(LiquidOrbState.IDLE, 0.90f, tr(phase.detail))
         atReply -> Triple(speechOrb(state.speech), speechOrbAlpha(state.speech), speechStatus(state.speech))
         phase == AssistantDictationPhase.Thinking && state.isManuallyMuted -> Triple(LiquidOrbState.IDLE, 0.72f, tr("Thinking · Mic muted"))
@@ -799,7 +799,7 @@ private fun DictationOrbDock(state: AssistantStageState, actions: AssistantStage
                         if (atReply && paused) PausedMark(40.dp)
                     }
                 }
-                OrbSideButton(Icons.Rounded.GraphicEq, tr("Live"), tr("Open live call in Conduit"), ConduitColors.Accent.copy(0.16f), ConduitColors.Accent.copy(0.44f), ConduitColors.Accent, state.reduceMotion, Modifier.triggerSide(motion, state.reduceMotion, -rtlSign)) { Haptics.tap(view); actions.onOpenLiveCall() }
+                OrbSideButton(Icons.Rounded.GraphicEq, tr("Live"), tr("Open live call in CollaborativeIA"), ConduitColors.Accent.copy(0.16f), ConduitColors.Accent.copy(0.44f), ConduitColors.Accent, state.reduceMotion, Modifier.triggerSide(motion, state.reduceMotion, -rtlSign)) { Haptics.tap(view); actions.onOpenLiveCall() }
             }
         }
         AssistantStatusText(statusText, if (phase is AssistantDictationPhase.Failed) ConduitColors.Destructive else ConduitColors.TextSecondary, announce = atReply && paused, state.reduceMotion)
@@ -892,7 +892,7 @@ private fun SwipeUpConduitHint(reduceMotion: Boolean, onClick: () -> Unit) {
             Box(Modifier.width(32.dp).height(3.dp).clip(CircleShape).background(ConduitColors.TextTertiary.copy(0.7f)))
             Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(4.dp)) {
                 Icon(ConduitIcons.ArrowUp, null, tint = ConduitColors.TextSecondary, modifier = Modifier.size(13.dp))
-                Text(tr("Swipe up to open in Conduit"), style = MaterialTheme.typography.labelSmall, color = ConduitColors.TextSecondary, maxLines = 1, overflow = TextOverflow.Ellipsis)
+                Text(tr("Swipe up to open in CollaborativeIA"), style = MaterialTheme.typography.labelSmall, color = ConduitColors.TextSecondary, maxLines = 1, overflow = TextOverflow.Ellipsis)
             }
         }
     }

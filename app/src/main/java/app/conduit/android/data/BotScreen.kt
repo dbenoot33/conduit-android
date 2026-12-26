@@ -217,7 +217,7 @@ class BotScreenApi(
 
     /** Take over: the person's keyboard and pointer drive the screen; the bot's screen tools are refused. */
     suspend fun acquire(profile: String, viewerId: String): BotScreenLease =
-        BotScreenLease.parse(call("display.lease.acquire", profile, buildJsonObject { put("viewer_id", viewerId); put("reason", "Conduit") })["lease"])
+        BotScreenLease.parse(call("display.lease.acquire", profile, buildJsonObject { put("viewer_id", viewerId); put("reason", "CollaborativeIA") })["lease"])
 
     /** Hand back: the bot has control again; [force] takes it from whoever holds it. */
     suspend fun release(profile: String, viewerId: String?, force: Boolean = false): BotScreenLease =

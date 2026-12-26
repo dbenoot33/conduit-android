@@ -273,7 +273,7 @@ fun BotEditorScreen(
         }
     }
 
-    InfoPage(title = if (isCreating) tr("New Bot") else tr("Edit Bot"), onBack = { onClose(null) }) {
+    InfoPage(title = if (isCreating) tr("New Agent") else tr("Edit Agent"), onBack = { onClose(null) }) {
         error?.takeIf { it.isNotEmpty() }?.let { Text(it, color = ConduitColors.Attention, fontSize = 13.sp, lineHeight = 17.sp) }
 
         // --- Picture ---
@@ -343,7 +343,7 @@ fun BotEditorScreen(
                 )
                 when {
                     identity == null || draft.name.isBlank() ->
-                        Footnote(tr("The bot gets its own Hermes profile, chat, memory and skills."))
+                        Footnote(tr("The agent gets its own Hermes profile, chat, memory and skills."))
                     !identity.second -> Text(tr("Use at least one letter or number."), color = ConduitColors.Attention, fontSize = 13.sp)
                     identity.third -> Text(trf("A profile named %s already exists.", identity.first), color = ConduitColors.Attention, fontSize = 13.sp)
                     else -> Footnote(trf("Profile ID: %s", identity.first))
@@ -369,7 +369,7 @@ fun BotEditorScreen(
             OutlinedTextField(
                 value = draft.description,
                 onValueChange = { draft = draft.copy(description = it) },
-                placeholder = { Text(tr("What this bot is for")) },
+                placeholder = { Text(tr("What this agent is for")) },
                 minLines = 2,
                 maxLines = 5,
                 colors = sheetFieldColors(),
@@ -398,7 +398,7 @@ fun BotEditorScreen(
                     }
                 },
             )
-            Footnote(tr("Bots Home shows the bot under this heading."))
+            Footnote(tr("Agents Home shows the agent under this heading."))
         }
 
         // --- Personality (SOUL) ---
@@ -418,12 +418,12 @@ fun BotEditorScreen(
                         if (isCreating) {
                             tr("Optional. Leave empty to start from a short identity built from the name and description.")
                         } else {
-                            tr("Saved as the bot's SOUL.md.")
+                            tr("Saved as the agent's SOUL.md.")
                         },
                     )
                 }
                 detailsFailed -> {
-                    Text(tr("Could not load this bot's personality."), color = ConduitColors.Attention, fontSize = 13.sp)
+                    Text(tr("Could not load this agent's personality."), color = ConduitColors.Attention, fontSize = 13.sp)
                     ActionButton(tr("Try Again"), ConduitColors.Accent) { reloadDetails += 1 }
                 }
                 else -> CircularProgressIndicator(color = ConduitColors.Accent, strokeWidth = 2.dp, modifier = Modifier.size(22.dp))
@@ -465,7 +465,7 @@ fun BotEditorScreen(
                     }
                     Footnote(
                         trf(
-                            "How %s hands tasks to workstreams and keeps track of them in its Bot Chat.",
+                            "How %s hands tasks to workstreams and keeps track of them in its Agent Chat.",
                             bot.displayLabel,
                         ),
                     )
@@ -538,9 +538,9 @@ fun BotEditorScreen(
                     SwitchRow(tr("Skip Bundled Skills"), draft.noSkills) { draft = draft.copy(noSkills = it) }
                     Footnote(
                         if (draft.cloneFrom.isBlank()) {
-                            tr("A fresh profile starts with Hermes' bundled skills and default tools. Edit the bot afterwards to change them.")
+                            tr("A fresh profile starts with Hermes' bundled skills and default tools. Edit the agent afterwards to change them.")
                         } else {
-                            "The bot copies the skills, tools and MCP servers of the profile it starts from."
+                            "The agent copies the skills, tools and MCP servers of the profile it starts from."
                         },
                     )
                 }

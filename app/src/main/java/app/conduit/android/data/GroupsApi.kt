@@ -55,7 +55,7 @@ class GroupsApi(private val rpc: GroupsRpc) {
     suspend fun create(roomId: String, name: String, bots: List<BotProfile>): GroupRoom {
         val handles = GroupMentions.roomHandles(bots)
             ?: throw IllegalArgumentException(
-                tr("Two of these bots would claim the same @handle. Rename one bot's title, then try again."),
+                tr("Two of these agents would claim the same @handle. Rename one agent's title, then try again."),
             )
         val members = buildJsonArray {
             bots.zip(handles).forEach { (bot, handle) ->
@@ -191,6 +191,6 @@ class GroupsApi(private val rpc: GroupsRpc) {
 
     private companion object {
         const val METHOD_NOT_FOUND = -32601
-        const val INVALID = "Hermes sent a group chat reply Conduit didn't understand. Updating Hermes and Conduit usually fixes this."
+        const val INVALID = "Hermes sent a group chat reply CollaborativeIA didn't understand. Updating Hermes and CollaborativeIA usually fixes this."
     }
 }

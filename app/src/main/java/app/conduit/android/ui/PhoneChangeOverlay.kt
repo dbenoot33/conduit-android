@@ -148,7 +148,7 @@ object PhoneChangeWording {
         val title = prompt.calendarTitle ?: return null
         if (!prompt.change.kind.isAddition) return null
         return if (prompt.change.kind == PhoneChange.Kind.ADD_REMINDER) {
-            trf("In Conduit · %s (Settings > Calendar & phone)", title)
+            trf("In CollaborativeIA · %s (Settings > Calendar & phone)", title)
         } else trf("In %s", title)
     }
 
@@ -433,7 +433,7 @@ fun PhoneAutoAddedBanner(
                     added.isTimer -> tr("Timer started")
                     added.isAlarm -> tr("Alarm set")
                     added.isEvent -> tr("Added to your calendar")
-                    else -> tr("Added to Conduit reminders")
+                    else -> tr("Added to CollaborativeIA reminders")
                 },
                 style = MaterialTheme.typography.labelMedium, color = ConduitColors.TextSecondary,
                 maxLines = 1, overflow = TextOverflow.Ellipsis,

@@ -9,15 +9,15 @@
     <string name="l_003b44f55ed9" formatted="false">"Hermes geçersiz yedek ses döndürdü."</string>
     <string name="l_004fe838fee9" formatted="false">"Panel girişinin süresi dolduğu veya buna izin vermediği için Hermes bunu reddetti. Yeniden giriş yapın, ardından bir kez daha deneyin."</string>
     <string name="l_0066160dc521" formatted="false">"Zamanlanmış iş sürdürülemedi: %s"</string>
-    <string name="l_007c43e9eea7" formatted="false">"Hiçbir şey çalmadı: bu profille eşleştirilmiş cihaz yok ve aramalarını bekleyen Conduit çalışan bir bilgisayar da yok."</string>
+    <string name="l_007c43e9eea7" formatted="false">"Hiçbir şey çalmadı: bu profille eşleştirilmiş cihaz yok ve aramalarını bekleyen CollaborativeIA çalışan bir bilgisayar da yok."</string>
     <string name="l_0084e8faecb6" formatted="false">"Daraltıldı"</string>
     <string name="l_008afff0dc58" formatted="false">"Ekranın kontrolünü başka biri aldı."</string>
     <string name="l_009bf6b90cde" formatted="false">"Yeni sohbet"</string>
     <string name="l_00b463b5016f" formatted="false">"Henüz bağlayıcı yok"</string>
-    <string name="l_00ca39f94dce" formatted="false">"Şu an bot ekranını kullanıyor"</string>
-    <string name="l_00e24c3eb806" formatted="false">"Bu profil başka bir Hermes panosunda. Önce Conduit'te o panoya geçin, sonra bunu yeniden çalıştırın."</string>
+    <string name="l_00ca39f94dce" formatted="false">"Şu an agent ekranını kullanıyor"</string>
+    <string name="l_00e24c3eb806" formatted="false">"Bu profil başka bir Hermes panosunda. Önce CollaborativeIA'te o panoya geçin, sonra bunu yeniden çalıştırın."</string>
     <string name="l_00fa4519c9b6" formatted="false">"Pulse size yazmadan önce takviminizi, anımsatıcılarınızı, kişilerinizi ve alarmlarınızı kontrol edebilir, Haritalar'da yer arayabilir ve bir sözün takibini yaparken web'de arama yapabilir. Telefonunuzda hiçbir şeyi değiştirmez."</string>
-    <string name="l_0121d0993be6" formatted="false">"Bot ekranı için Linux bir sunucuda güncel bir Hermes gerekir."</string>
+    <string name="l_0121d0993be6" formatted="false">"Agent ekranı için Linux bir sunucuda güncel bir Hermes gerekir."</string>
     <string name="l_01373e9208b8" formatted="false">"Alarmı iptal et"</string>
     <string name="l_013c82924ca6" formatted="false">"Henüz kayıtlı bir şey yok. %s, başka bir botun ihtiyaç duyabileceği şeyleri ekler."</string>
     <string name="l_013ec284eed0" formatted="false">"Triyaj"</string>
@@ -30,7 +30,7 @@
     <string name="l_0231ebddd908" formatted="false">"Henüz kayıtlı bir şey yok. Bir şey eklemeniz gerekmez: Hermes ilk kez ihtiyaç duyduğunda giriş bilgisini sorar. Önceden girmek için Ekle'yi kullanın."</string>
     <string name="l_023726754e0b" formatted="false">"Konuşma sunucunuza bağlanıldı."</string>
     <string name="l_02375ffd52f6" formatted="false">"Zamanlanmış iş çalıştırılamadı: %s"</string>
-    <string name="l_0254237e0466" formatted="false">"Olayları kaydetmek için Hermes sunucunuzdaki Conduit eklentisini güncelleyin. Bu olay telefonda tutuldu ve güncellemeden sonra gönderilecek."</string>
+    <string name="l_0254237e0466" formatted="false">"Olayları kaydetmek için Hermes sunucunuzdaki CollaborativeIA eklentisini güncelleyin. Bu olay telefonda tutuldu ve güncellemeden sonra gönderilecek."</string>
     <string name="l_027cc15a004b" formatted="false">"Bu grup sohbeti yüklenemedi: %s"</string>
     <string name="l_029d918e8922" formatted="false">"Varsayılan (%s)"</string>
     <string name="l_02ad59e77cd2" formatted="false">"Yeni profil"</string>
@@ -57,7 +57,7 @@
     <string name="l_04512cb42b3e" formatted="false">"%s her iş akışının bulduklarını ve değiştirdiklerini izler. Biri diğerini etkilediğinde ne önerdiğini söyler ve bir işi başlatmadan, durdurmadan veya yönlendirmeden önce sorar."</string>
     <string name="l_04ab6eeeb865" formatted="false">"Eşleşen beceri yok"</string>
     <string name="l_04b7b26c8ca2" formatted="false">"Kritik"</string>
-    <string name="l_04cb0c292504" formatted="false">"Bot Ekranı"</string>
+    <string name="l_04cb0c292504" formatted="false">"Agent Ekranı"</string>
     <string name="l_04e4cb1a9207" formatted="false">"%s size bir soru soruyor."</string>
     <string name="l_04fcd2bfb790" formatted="false">"İstendiğinde"</string>
     <string name="l_054ef65d763c" formatted="false">"Sonraki çalıştırma %s"</string>
@@ -79,7 +79,7 @@
     <string name="l_06d96d6f189a" formatted="false">"Bağlantı kurduğunuz biri"</string>
     <string name="l_072e6e195a1e" formatted="false">"Hermes kuruluşunuzun kurallarını şu anda okuyamadı, bu yüzden %s uygulamasına izin verilip verilmediğini henüz bilemiyor."</string>
     <string name="l_073b7423f6db" formatted="false">"Bu Hermes’in Gelen Kutusu yok."</string>
-    <string name="l_073e1f32be8e" formatted="false">"Zamanlanmış bir görevin Bot Sohbeti'nde gösterdiği rapor, siz açana kadar ilk satırlarına katlanır. Her raporu tam göstermek için bunu açın; Daha az göster yine de birini katlar."</string>
+    <string name="l_073e1f32be8e" formatted="false">"Zamanlanmış bir görevin Agent Sohbeti'nde gösterdiği rapor, siz açana kadar ilk satırlarına katlanır. Her raporu tam göstermek için bunu açın; Daha az göster yine de birini katlar."</string>
     <string name="l_07573e5791ec" formatted="false">"Hermes'in betik klasöründeki bir dosya. Çıktısı isteme eklenir veya ajan yokken ileti olarak gönderilir."</string>
     <string name="l_075dd030d831" formatted="false">"Lider"</string>
     <string name="l_079bfa9b9ea9" formatted="false">"%s artık buna sahip olmadığını söyledi"</string>
@@ -99,8 +99,8 @@
     <string name="l_08a139a9bf51" formatted="false">"Sormadan çalıştır"</string>
     <string name="l_08cdfcd5e675" formatted="false">"Seni arar"</string>
     <string name="l_08de98d81472" formatted="false">"Mikrofon duraklatıldı"</string>
-    <string name="l_08e86860d654" formatted="false">"Conduit tahminleri"</string>
-    <string name="l_08ec71b3c46c" formatted="false">"Conduit aramayı başlatamadı. Yeniden deneyin."</string>
+    <string name="l_08e86860d654" formatted="false">"CollaborativeIA tahminleri"</string>
+    <string name="l_08ec71b3c46c" formatted="false">"CollaborativeIA aramayı başlatamadı. Yeniden deneyin."</string>
     <string name="l_090ec5f560fc" formatted="false">"Görevler"</string>
     <string name="l_0911cce79bf0" formatted="false">"Tamamlandı olarak işaretle"</string>
     <string name="l_091bd72f5876" formatted="false">"Son tarihler"</string>
@@ -130,7 +130,7 @@
     <string name="l_0aa1dddfe22c" formatted="false">"Önceki çalıştırmanın çıktısını kullan"</string>
     <string name="l_0aa701170603" formatted="false">"Mevcut HTTPS alan adınızı kullanın"</string>
     <string name="l_0b09326eddde" formatted="false">"Bir arama sürüyor, bu yüzden ekran görüntüsü kestirmenin istediği profilde değil, bu profilde."</string>
-    <string name="l_0b1580469d34" formatted="false">"Conduit bunu göndermeden önce süresi doldu. Hiçbir şey gönderilmedi; tekrar deneyin."</string>
+    <string name="l_0b1580469d34" formatted="false">"CollaborativeIA bunu göndermeden önce süresi doldu. Hiçbir şey gönderilmedi; tekrar deneyin."</string>
     <string name="l_0b1d6c0b1a56" formatted="false">"Hazırlanıyor…"</string>
     <string name="l_0b58a99403fd" formatted="false">"Bildirimler kapalı"</string>
     <string name="l_0b5c2e93ebcf" formatted="false">"İş akışları, bu botun Hermes’teki sohbetleri gibi onay ister."</string>
@@ -144,7 +144,7 @@
     <string name="l_0c22eab2908b" formatted="false">"%s dk"</string>
     <string name="l_0c2a93009914" formatted="false">"Profiller"</string>
     <string name="l_0c2b8a08d205" formatted="false">"Hermes sunucunuza bir Gemini API anahtarı ekleyin."</string>
-    <string name="l_0c474fd24fbf" formatted="false">"Bot ekranında size ihtiyaç var"</string>
+    <string name="l_0c474fd24fbf" formatted="false">"Agent ekranında size ihtiyaç var"</string>
     <string name="l_0c6b2dc04008" formatted="false">"Tarayıcıda giriş gerekli"</string>
     <string name="l_0cb9572fce90" formatted="false">"Onun Yerine Geri Ver"</string>
     <string name="l_0cbcc93e03ab" formatted="false">"Ödeme kartı"</string>
@@ -154,7 +154,7 @@
     <string name="l_0d54b8391cd9" formatted="false">"Sıkıştırma zaman aşımı"</string>
     <string name="l_0d5970601d13" formatted="false">"Yükle: %s"</string>
     <string name="l_0d9d0df1102b" formatted="false">"Seni bekliyor"</string>
-    <string name="l_0db80c25cc40" formatted="false">"Conduit sunucuya ulaştı ancak TLS sertifikası bu adres için verilmemiş. Sertifikada listelenen bir ad veya IP adresiyle bağlanın ya da bu adresi sertifikaya ekleyin."</string>
+    <string name="l_0db80c25cc40" formatted="false">"CollaborativeIA sunucuya ulaştı ancak TLS sertifikası bu adres için verilmemiş. Sertifikada listelenen bir ad veya IP adresiyle bağlanın ya da bu adresi sertifikaya ekleyin."</string>
     <string name="l_0dc3807292e2" formatted="false">"Tüm Canlı Sayfalar"</string>
     <string name="l_0dd1383a0b6d" formatted="false">"Bu işlem %s projesini Hermes'ten kaldırır. Klasörleri, dosyaları ve konuşmaları korunur."</string>
     <string name="l_0ddc476fd94b" formatted="false">"Hermes'in arama ayarları okunamadı."</string>
@@ -172,17 +172,17 @@
     <string name="l_0f0973483d91" formatted="false">"Sessiz"</string>
     <string name="l_0f12d53a010b" formatted="false">"Beceriler, araçlar veya MCP sunucuları yüklenemedi."</string>
     <string name="l_0f14985f9579" formatted="false">"%s, %s üzerinde etkili olabilir"</string>
-    <string name="l_0f2716302863" formatted="false">"Canlı Sayfalar için Hermes sunucunuzda daha yeni bir Conduit eklentisi gerekir."</string>
+    <string name="l_0f2716302863" formatted="false">"Canlı Sayfalar için Hermes sunucunuzda daha yeni bir CollaborativeIA eklentisi gerekir."</string>
     <string name="l_0f2bd6372af1" formatted="false">"%1$s tarihinden beri · %2$s"</string>
-    <string name="l_0f3799e4f23d" formatted="false">"Duraklatıldı: bu panele yeniden giriş yapın. Conduit'i açtığınızda paylaşım kaldığı yerden devam eder."</string>
+    <string name="l_0f3799e4f23d" formatted="false">"Duraklatıldı: bu panele yeniden giriş yapın. CollaborativeIA'i açtığınızda paylaşım kaldığı yerden devam eder."</string>
     <string name="l_0f509c8bc4f6" formatted="false">"Hermes devam etmek için onayınızı bekliyor: %s. Bir kez izin vermek için evet, vermemek için hayır deyin."</string>
     <string name="l_0f53911eaa4e" formatted="false">"Zaten biliyordum"</string>
     <string name="l_0f6afd173e88" formatted="false">"Yeni bir Kanban görevinin ayrıntılarını doldurur."</string>
     <string name="l_0f7169e8aa96" formatted="false">"Hermes giriş sayfasını açamadı. Yeniden dene."</string>
     <string name="l_0f729c8a388f" formatted="false">"Odak ve iPhone durumu"</string>
     <string name="l_0f90fc62a582" formatted="false">"Sohbetlerde göster"</string>
-    <string name="l_10038ecb1efc" formatted="false">"Kartlar, haritalar, bildirimler, anılar ve sana soruları dışında her şey arka planda çalışır, böylece bot sohbeti konuşmak için hep boş kalır."</string>
-    <string name="l_101f5a419317" formatted="false">"Önce izleyici çalışır; bot yalnızca çıktısı değiştiğinde çalışır."</string>
+    <string name="l_10038ecb1efc" formatted="false">"Kartlar, haritalar, bildirimler, anılar ve sana soruları dışında her şey arka planda çalışır, böylece agent sohbeti konuşmak için hep boş kalır."</string>
+    <string name="l_101f5a419317" formatted="false">"Önce izleyici çalışır; agent yalnızca çıktısı değiştiğinde çalışır."</string>
     <string name="l_1020f7cd1339" formatted="false">"Yeni fotoğraf seçildi"</string>
     <string name="l_1025c4fa2e0e" formatted="false">"İsteğe bağlı, giriş gerektiren bir sunucu için"</string>
     <string name="l_105272f6633d" formatted="false">"Ana profil"</string>
@@ -197,7 +197,7 @@
     <string name="l_10e0ab4c7b68" formatted="false">"· onay gerekiyor"</string>
     <string name="l_10e144b35710" formatted="false">"Döngüyü Durdur"</string>
     <string name="l_10eeedd1ae22" formatted="false">"Bu benim “%1$s” sohbetimde geçti (oturum %2$s). Konuşulanlardan daha fazlası gerekirse oraya bak."</string>
-    <string name="l_10f19ca8e968" formatted="false">"Conduit bu sohbeti Hermes'te doğrulayamadı, bu yüzden hiçbir şey gönderilmedi. Tekrar deneyin."</string>
+    <string name="l_10f19ca8e968" formatted="false">"CollaborativeIA bu sohbeti Hermes'te doğrulayamadı, bu yüzden hiçbir şey gönderilmedi. Tekrar deneyin."</string>
     <string name="l_1105f64ce0f5" formatted="false">"Diğer panolar"</string>
     <string name="l_114f63780c16" formatted="false">"Beklemede (çalışmaz)"</string>
     <string name="l_1153a58d5762" formatted="false">"Buradaki sohbetler Filtre &gt; Kaynaklar &gt; Sohbetlerde göster’de gizli. Göstermek için yeniden işaretleyin."</string>
@@ -231,7 +231,7 @@
     <string name="l_13d11abaa7f2" formatted="false">"Hermes paneline giriş yapabiliyorsunuz."</string>
     <string name="l_13eb268f942a" formatted="false">"Pulse, Kestirmeler Gelen Kutusu'ndan sakladığı son tarihleri unutur."</string>
     <string name="l_13ff188c9be1" formatted="false">"Hermes yanıtlar"</string>
-    <string name="l_1405ef01d206" formatted="false">"%s adlı botun bot dizinine bildirdiği, sahip olduğu, güncel tuttuğu ya da edinebildiği şeyler; böylece diğer botların ona sorması gerektiğini bilir. Yalnızca başlıklar, kısa açıklamalar ve konumlar, asla içerik değil."</string>
+    <string name="l_1405ef01d206" formatted="false">"%s adlı botun agent dizinine bildirdiği, sahip olduğu, güncel tuttuğu ya da edinebildiği şeyler; böylece diğer botların ona sorması gerektiğini bilir. Yalnızca başlıklar, kısa açıklamalar ve konumlar, asla içerik değil."</string>
     <string name="l_142c6b7d32ef" formatted="false">"Tüm ölçütler kaldırılsın mı?"</string>
     <string name="l_143184228984" formatted="false">"Hermes kuralları şu anda okuyamadı, bu yüzden bu anahtarlar değiştirilemez."</string>
     <string name="l_1434a0bbe82f" formatted="false">"Kaldırılamadı. Tekrar dene."</string>
@@ -307,7 +307,7 @@
     <string name="l_19adc47be34b" formatted="false">"Klasörler"</string>
     <string name="l_19b941598861" formatted="false">"Her saat, %s. dakikada"</string>
     <string name="l_19bd8b599a9d" formatted="false">"Bu kartın kodu durdu, bu yüzden geldiği gibi gösteriliyor."</string>
-    <string name="l_19c9afeb4907" formatted="false">"Conduit'i evde, Hermes makinesiyle aynı ağda mı kullanıyorsunuz? “Hermes ile aynı ağdayım” seçeneğini seçin."</string>
+    <string name="l_19c9afeb4907" formatted="false">"CollaborativeIA'i evde, Hermes makinesiyle aynı ağda mı kullanıyorsunuz? “Hermes ile aynı ağdayım” seçeneğini seçin."</string>
     <string name="l_19cce7d86ab3" formatted="false">"Bu uygulama araç getirmiyor."</string>
     <string name="l_19d568426860" formatted="false">"%s: Akşamları bildirim yok"</string>
     <string name="l_19da0059b988" formatted="false">"%s üzerindeki konum verilerini sil"</string>
@@ -354,7 +354,7 @@
     <string name="l_1d9e9f4bfd77" formatted="false">"Kategorisi gibi"</string>
     <string name="l_1dd6a17cb403" formatted="false">"Nasıl çalışır"</string>
     <string name="l_1e52c6aa2b18" formatted="false">"Döngüyü Sürdür"</string>
-    <string name="l_1e5c10ab599c" formatted="false">"Lütfen Hermes web uygulamasını Conduit için hazırla. Hermes ağ geçidi web uygulamasını zaten sunuyorsa (config.yaml içinde webapp.enabled) onu kullan. Bağımsız bir `hermes dashboard` zaten çalışıyorsa onu kullanmaya devam et. Aksi halde ayrı bir `hermes dashboard` başlatmak yerine web uygulamasını ağ geçidinde aç. Kimlik doğrulama gerektirdiğinden emin ol ve hazır olduğunda hangi bağlantı noktasını kullandığını söyle. Kimlik doğrulamayı devre dışı bırakma."</string>
+    <string name="l_1e5c10ab599c" formatted="false">"Lütfen Hermes web uygulamasını CollaborativeIA için hazırla. Hermes ağ geçidi web uygulamasını zaten sunuyorsa (config.yaml içinde webapp.enabled) onu kullan. Bağımsız bir `hermes dashboard` zaten çalışıyorsa onu kullanmaya devam et. Aksi halde ayrı bir `hermes dashboard` başlatmak yerine web uygulamasını ağ geçidinde aç. Kimlik doğrulama gerektirdiğinden emin ol ve hazır olduğunda hangi bağlantı noktasını kullandığını söyle. Kimlik doğrulamayı devre dışı bırakma."</string>
     <string name="l_1ebb58147e38" formatted="false">"Görev bitti"</string>
     <string name="l_1edcc940f9a3" formatted="false">"%s adlı bota soruldu"</string>
     <string name="l_1edd0e01f355_one" formatted="false">"%s tane daha bekliyor"</string>
@@ -387,7 +387,7 @@
     <string name="l_20677f93a0b9" formatted="false">"Qwen Live isteği başarısız oldu. Modeli, çalışma alanını ve kotayı kontrol edin."</string>
     <string name="l_2067ad74d3e0" formatted="false">"Kısa ad 1-64 küçük harf veya rakamdan oluşmalıdır; ilk karakterden sonra kısa çizgi veya alt çizgi kullanılabilir."</string>
     <string name="l_20716e9262a7" formatted="false">"Kullanımda"</string>
-    <string name="l_207330c5b99d" formatted="false">"Duraklatıldı: bu panoya tekrar giriş yap. Conduit'i açtığında konum yeniden gönderilir."</string>
+    <string name="l_207330c5b99d" formatted="false">"Duraklatıldı: bu panoya tekrar giriş yap. CollaborativeIA'i açtığında konum yeniden gönderilir."</string>
     <string name="l_207f8ed67257" formatted="false">"Bir aramayı reddeder ya da kaçırırsanız, o sohbete bir sonraki yazışınızda Hermes bunu öğrenir."</string>
     <string name="l_20c0143ac2ee" formatted="false">"Grok Live bu Hermes sunucusunda kullanılamıyor."</string>
     <string name="l_20c7c5522fc2" formatted="false">"Hazır"</string>
@@ -397,7 +397,7 @@
     <string name="l_2181f599443f" formatted="false">"Başarısız"</string>
     <string name="l_21850300fb85" formatted="false">"Otomatik yanıtla"</string>
     <string name="l_218b76b78ede" formatted="false">"Beceriler ve uzantılar"</string>
-    <string name="l_21923cbe6568" formatted="false">"Burada Conduit'in bir sohbete ekleyebileceği bir şey yok."</string>
+    <string name="l_21923cbe6568" formatted="false">"Burada CollaborativeIA'in bir sohbete ekleyebileceği bir şey yok."</string>
     <string name="l_219f3bcc3900" formatted="false">"%s sütununa taşı"</string>
     <string name="l_2210cbe5913b" formatted="false">"Her gün saat %s"</string>
     <string name="l_221ca63005ea" formatted="false">"Eşzamanlanıyor…"</string>
@@ -412,7 +412,7 @@
     <string name="l_22cbded621a1" formatted="false">"Bu olay Hermes'in tuttuğu 30 günden eski olduğu için kaydedilmedi."</string>
     <string name="l_22e02947d7be" formatted="false">"Panel kimlik bilgileri"</string>
     <string name="l_2302763846d4" formatted="false">"Sesli konuşmalarda telefonu uyanık tut"</string>
-    <string name="l_230f2c76d893" formatted="false">"Botun bir resmi olana kadar gösterilir. Rengi, botun Conduit'teki rengidir."</string>
+    <string name="l_230f2c76d893" formatted="false">"Botun bir resmi olana kadar gösterilir. Rengi, botun CollaborativeIA'teki rengidir."</string>
     <string name="l_23337a30c041" formatted="false">"Kaydedilenleri görmek için Hermes panonuza bağlanın."</string>
     <string name="l_233840374b17" formatted="false">"Gün değişti"</string>
     <string name="l_236a2cabd072" formatted="false">"Kayıtlı Paneller"</string>
@@ -450,7 +450,7 @@
     <string name="l_2745debaa64a" formatted="false">"Bölge"</string>
     <string name="l_27550c4e6dac" formatted="false">"Hedefi Duraklat"</string>
     <string name="l_27a01d477203" formatted="false">"Kehribar"</string>
-    <string name="l_27b42150e42a" formatted="false">"Conduit arayüzünün kullanacağı dili seçin. Konuşma, transkripsiyon ve sağlayıcı dil ayarları etkilenmez."</string>
+    <string name="l_27b42150e42a" formatted="false">"CollaborativeIA arayüzünün kullanacağı dili seçin. Konuşma, transkripsiyon ve sağlayıcı dil ayarları etkilenmez."</string>
     <string name="l_27bed13a88c6" formatted="false">"Sinyal"</string>
     <string name="l_280576578484" formatted="false">"Hermes'e yeniden bağlanıldı."</string>
     <string name="l_283aec408bab" formatted="false">"Aynı anda dinleyip konuşabilmesi için iki işlem hattıyla çalıştırın."</string>
@@ -474,7 +474,7 @@
     <string name="l_29a10ae9cad4" formatted="false">"Hermes sunucuda bir sorunla karşılaştı. Hermes günlüklerini denetleyip yeniden deneyin."</string>
     <string name="l_29c5ff60169d" formatted="false">"Yer ekle"</string>
     <string name="l_29cd078c8acb" formatted="false">"Hermes bu sohbetteki önceki isteklerinizle hâlâ ilgileniyor. Bunlar bittiğinde yeniden sorun."</string>
-    <string name="l_29fbf39c8c62" formatted="false">"Hermes Conduit, sizin (veya asistanınızın) kendi çalıştırdığı bir Hermes paneline bağlanır. Conduit'in ona ulaşabilmesi için panelin çalışıyor olması gerekir."</string>
+    <string name="l_29fbf39c8c62" formatted="false">"Hermes CollaborativeIA, sizin (veya asistanınızın) kendi çalıştırdığı bir Hermes paneline bağlanır. CollaborativeIA'in ona ulaşabilmesi için panelin çalışıyor olması gerekir."</string>
     <string name="l_2a20c7503389" formatted="false">"Konuşma"</string>
     <string name="l_2a343badeac3" formatted="false">"Sürekli Konuşma"</string>
     <string name="l_2a37335eebda" formatted="false">"Kalp"</string>
@@ -499,13 +499,13 @@
     <string name="l_2b83a6d4a0b2" formatted="false">"Ön betikli ajan"</string>
     <string name="l_2b884e0d61b4" formatted="false">"Hermes ile aynı ağdayım"</string>
     <string name="l_2b9006411831" formatted="false">"Sertifikanın parmak izini Hermes’e sor"</string>
-    <string name="l_2bac3dd7a263" formatted="false">"Predictive hızlı modeli kullandığında Conduit'teki önerilen yanıtlar ve taslak tahminleri."</string>
+    <string name="l_2bac3dd7a263" formatted="false">"Predictive hızlı modeli kullandığında CollaborativeIA'teki önerilen yanıtlar ve taslak tahminleri."</string>
     <string name="l_2bcd86ebcdb0" formatted="false">"Soru zaman aşımı"</string>
     <string name="l_2bce55299a07" formatted="false">"Bekliyor: Veriler yalnızca paylaşımın açıldığı panele gider. Eşzamanlamak için o panele geri geçin."</string>
     <string name="l_2bd382248ebe" formatted="false">"%s oluşturuldu, %s botunun tam kopyası, ancak görünümü kopyalanmadı."</string>
     <string name="l_2bd9d932d7b4" formatted="false">"Bildiklerinizi doldurun, gerisini boş bırakın."</string>
     <string name="l_2c3cafa4db3f" formatted="false">"Dosya"</string>
-    <string name="l_2c3d680a580b" formatted="false">"Conduit"</string>
+    <string name="l_2c3d680a580b" formatted="false">"CollaborativeIA"</string>
     <string name="l_2c52af856ad5" formatted="false">"Birlikte başlatılan devredilen ajanların, önbelleğe alınmış istemi paylaşmak için ilkinin yanıt vermeye başlamasını beklediği saniye. 0 kapalı demektir."</string>
     <string name="l_2c68736c5d8e" formatted="false">"Başka bir Kanban değişikliği hâlâ kaydediliyor."</string>
     <string name="l_2c924e308820" formatted="false">"Not"</string>
@@ -537,7 +537,7 @@
     <string name="l_2eb56be3c2d9" formatted="false">"Kaynaklar"</string>
     <string name="l_2eb67a6d3ffe" formatted="false">"Sabah bildirim yok"</string>
     <string name="l_2eba6a03b89a" formatted="false">"Sabitlemeyi Kaldır"</string>
-    <string name="l_2edf5461af4b" formatted="false">"Hermes, GPT-Live'ı ChatGPT aboneliğiyle başlatmadı; bu nedenle Conduit bağlanmadı."</string>
+    <string name="l_2edf5461af4b" formatted="false">"Hermes, GPT-Live'ı ChatGPT aboneliğiyle başlatmadı; bu nedenle CollaborativeIA bağlanmadı."</string>
     <string name="l_2f077421dd1f" formatted="false">"Canlı Sayfa"</string>
     <string name="l_2f282dabaa38" formatted="false">"Her üyenin aklında tutması gereken bilgiler"</string>
     <string name="l_2f2e89d6027c" formatted="false">"Merkezdeki becerilere göz atmak ve yüklemek için Hermes'i güncelle."</string>
@@ -556,7 +556,7 @@
     <string name="l_301386bd1708_one" formatted="false">"%s sürüm"</string>
     <string name="l_301386bd1708_other" formatted="false">"%s sürüm"</string>
     <string name="l_302190228652" formatted="false">"Daha küçük"</string>
-    <string name="l_3023052e77fe" formatted="false">"Bot dizini"</string>
+    <string name="l_3023052e77fe" formatted="false">"Agent dizini"</string>
     <string name="l_304a27041d47" formatted="false">"Sessiz zamanlar"</string>
     <string name="l_30744b88fd55" formatted="false">"web"</string>
     <string name="l_3082bbc66d17" formatted="false">"Pulse henüz konumunuzu okuyamıyor: Ayarlar &gt; Konum'da Arka planda paylaş'ı açın ya da duraklatıldıysa Paylaşımı sürdür'e dokunun."</string>
@@ -585,7 +585,7 @@
     <string name="l_3293ee238a0e" formatted="false">"Geçerli bir panel URL'si girin."</string>
     <string name="l_329ebb03f51b" formatted="false">"%s ajanlarınızı çıkardı"</string>
     <string name="l_32b8d54a489f" formatted="false">"Ana makine bir anahtar döndürmedi."</string>
-    <string name="l_32c83a5cf104" formatted="false">"“%s” gibi en az iki sözcük kullanın. Conduit bir adı yanlış duyuyorsa ikinci bir yazım ekleyin."</string>
+    <string name="l_32c83a5cf104" formatted="false">"“%s” gibi en az iki sözcük kullanın. CollaborativeIA bir adı yanlış duyuyorsa ikinci bir yazım ekleyin."</string>
     <string name="l_32c996ba80ec" formatted="false">"1 saatliğine"</string>
     <string name="l_32d7fe4cc820" formatted="false">"Grup sohbetini aç"</string>
     <string name="l_32e973b03be0" formatted="false">"Hermes bir etkinlik ekliyor"</string>
@@ -621,7 +621,7 @@
     <string name="l_3585cd0a0266" formatted="false">"Buradan başlattığınızda başlar, bir süre kimse kullanmazsa durur."</string>
     <string name="l_3587fb25480c" formatted="false">"Akışı Sil…"</string>
     <string name="l_35c56cb4c1ee" formatted="false">"%s sizi davet etti, son yanıt: %s"</string>
-    <string name="l_35d83eb13d42" formatted="false">"Windows PC’nizde veya Mac’inizde hiçbir şey yazmadan Conduit’e giriş yapın. Orada Conduit’i açın, “iPhone’unuzla eşleyin” seçeneğini seçin ve gösterilen kodu tarayın."</string>
+    <string name="l_35d83eb13d42" formatted="false">"Windows PC’nizde veya Mac’inizde hiçbir şey yazmadan CollaborativeIA’e giriş yapın. Orada CollaborativeIA’i açın, “iPhone’unuzla eşleyin” seçeneğini seçin ve gösterilen kodu tarayın."</string>
     <string name="l_35f49dcfbfb2" formatted="false">"Gönderildi"</string>
     <string name="l_35fbb7ab67f7" formatted="false">"Giriş gerekli"</string>
     <string name="l_3606d0275a9e" formatted="false">"Hermes bir anımsatıcı eklemek istiyor"</string>
@@ -680,7 +680,7 @@
     <string name="l_3b2eb5131055" formatted="false">"Her gün"</string>
     <string name="l_3b3b27278273" formatted="false">"Hermes Index'ten popüler beceriler. Hermes her beceriyi yüklemeden önce tarar."</string>
     <string name="l_3b4b291f0122" formatted="false">"İşi Koordine Et"</string>
-    <string name="l_3b4d34ecd061" formatted="false">"Bu sohbet başka bir Hermes panosunda. Önce Conduit'te o panoya geçin, sonra bunu yeniden çalıştırın."</string>
+    <string name="l_3b4d34ecd061" formatted="false">"Bu sohbet başka bir Hermes panosunda. Önce CollaborativeIA'te o panoya geçin, sonra bunu yeniden çalıştırın."</string>
     <string name="l_3b4dfc971393" formatted="false">"Çalışıyor"</string>
     <string name="l_3bb6c0b4b0d7" formatted="false">"Bu değişikliği kaydetmek için ses ayarları yüklenemedi."</string>
     <string name="l_3c12d8b2eee5" formatted="false">"Heartbeat'i Duraklat"</string>
@@ -707,7 +707,7 @@
     <string name="l_3db64d73bf4e" formatted="false">"Hermes bunu yazıya dökemedi: %s"</string>
     <string name="l_3db85cf60035" formatted="false">"Hermes'in size bir sorusu var."</string>
     <string name="l_3dcbecf2519e" formatted="false">"Sabah özeti"</string>
-    <string name="l_3de95d8028a4" formatted="false">"Conduit, Hermes sunucunuzdaki gelen kutusuna ulaşamadı. Birazdan tekrar deneyin."</string>
+    <string name="l_3de95d8028a4" formatted="false">"CollaborativeIA, Hermes sunucunuzdaki gelen kutusuna ulaşamadı. Birazdan tekrar deneyin."</string>
     <string name="l_3e0113493e87" formatted="false">"Döngü Takibi"</string>
     <string name="l_3e0d4b36fa8c" formatted="false">"Kapalı, girişi korur ama uygulamanın araçlarını gizler."</string>
     <string name="l_3e22e58258a5" formatted="false">"Bulut tarayıcı kurulu olsa bile özel ağ adreslerini yerel bir tarayıcıda aç."</string>
@@ -728,11 +728,11 @@
     <string name="l_3fdb400de05c" formatted="false">"tarayıcıda giriş gerekli"</string>
     <string name="l_3fdfdede01f7" formatted="false">"Bu sohbetin klasörü"</string>
     <string name="l_3fea948b49f8" formatted="false">"Zamanlanmış işler"</string>
-    <string name="l_3fec8f491f88" formatted="false">"Hermes, Conduit'in anlamadığı bir Kanban yanıtı gönderdi. Hermes'i ve Conduit'i güncellemek genellikle sorunu çözer."</string>
+    <string name="l_3fec8f491f88" formatted="false">"Hermes, CollaborativeIA'in anlamadığı bir Kanban yanıtı gönderdi. Hermes'i ve CollaborativeIA'i güncellemek genellikle sorunu çözer."</string>
     <string name="l_4029703e9194" formatted="false">"Duraklatıldı: %s"</string>
     <string name="l_402a93d1164b" formatted="false">"Squircle"</string>
     <string name="l_40343dab3a33" formatted="false">"Koru"</string>
-    <string name="l_4046f3bc0ca5" formatted="false">"Conduit panelle güvenli bir bağlantı kuramadı. Sunucunun TLS sertifikası yanlış yapılandırılmış olabilir."</string>
+    <string name="l_4046f3bc0ca5" formatted="false">"CollaborativeIA panelle güvenli bir bağlantı kuramadı. Sunucunun TLS sertifikası yanlış yapılandırılmış olabilir."</string>
     <string name="l_408620e7bf04" formatted="false">"Hermes devam edebilmek için yanıtınıza ihtiyaç duyuyor."</string>
     <string name="l_40ab5f0b0879" formatted="false">"Hiçbir şey çalmadı: aktarıcı bu profilin cihazlarını artık tanımıyor. Bu profili Ayarlar &gt; Bildirimler’de yeniden eşleştirin."</string>
     <string name="l_40bef7570dd2" formatted="false">"Boş bırak"</string>
@@ -758,7 +758,7 @@
     <string name="l_43182644bba4" formatted="false">"%s hakkında fark edilen"</string>
     <string name="l_4321629840a1" formatted="false">"Bitti olarak işaretlendi"</string>
     <string name="l_434dddc1ba0e" formatted="false">"%s değerinden düştü, daha iyi"</string>
-    <string name="l_436b02bc9900" formatted="false">"Conduit'in kendi barındırdığınız Hermes paneline nasıl ulaşacağını seçin. Bunu daha sonra değiştirebilirsiniz."</string>
+    <string name="l_436b02bc9900" formatted="false">"CollaborativeIA'in kendi barındırdığınız Hermes paneline nasıl ulaşacağını seçin. Bunu daha sonra değiştirebilirsiniz."</string>
     <string name="l_437736fdb5bb" formatted="false">"İşler"</string>
     <string name="l_438071b39990" formatted="false">"Hermes bir anımsatıcıyı değiştirmek istiyor"</string>
     <string name="l_4399afd8bf1e" formatted="false">"Konuşma tur sınırına ulaştı."</string>
@@ -795,10 +795,10 @@
     <string name="l_45e36dd93e0f" formatted="false">"Yardımsever"</string>
     <string name="l_465f236cd387" formatted="false">"%s sohbetinde söyledikleriniz"</string>
     <string name="l_468011883f77" formatted="false">"Takviminizden kaldırıldı"</string>
-    <string name="l_468231b16e82" formatted="false">"Conduit bu görüntüyü okuyamadı. Yeniden kopyalamayı deneyin."</string>
+    <string name="l_468231b16e82" formatted="false">"CollaborativeIA bu görüntüyü okuyamadı. Yeniden kopyalamayı deneyin."</string>
     <string name="l_4683c21fd204" formatted="false">"Değiştir"</string>
     <string name="l_4692078ca087" formatted="false">"Botlar ana ekranı botu bu başlığın altında gösterir."</string>
-    <string name="l_469601856d28" formatted="false">"Conduit Hermes'e ulaşamadı. Conduit'i açıp bağlantıyı kontrol edin."</string>
+    <string name="l_469601856d28" formatted="false">"CollaborativeIA Hermes'e ulaşamadı. CollaborativeIA'i açıp bağlantıyı kontrol edin."</string>
     <string name="l_46a6668888b8" formatted="false">"Daha uzun satırlar bu karakter sayısına kısaltılır."</string>
     <string name="l_46abe2961fed" formatted="false">"Arka plan ajanının işi bitti"</string>
     <string name="l_46b885d1d712" formatted="false">"Akıllı"</string>
@@ -821,7 +821,7 @@
     <string name="l_48103ea908c9" formatted="false">"Bir bağlayıcı kullanıyor"</string>
     <string name="l_4813b678b8c8" formatted="false">"SSH arka ucu: dışa aktarılan değişkenleri komutlar arasında koru. Çalışma dizini her zaman korunur."</string>
     <string name="l_48755adafe81" formatted="false">"Shakespeare"</string>
-    <string name="l_48cbea558455" formatted="false">"Hermes hâlâ üzerinde çalışıyor. Yanıt Conduit'teki sohbette olacak."</string>
+    <string name="l_48cbea558455" formatted="false">"Hermes hâlâ üzerinde çalışıyor. Yanıt CollaborativeIA'teki sohbette olacak."</string>
     <string name="l_48e324256331" formatted="false">"Görsellerle çalışıyor"</string>
     <string name="l_48e601a6ec20" formatted="false">"Saatte arama: %s"</string>
     <string name="l_48f34421916b" formatted="false">"Her turun başında"</string>
@@ -831,11 +831,11 @@
     <string name="l_4908f008e96b_one" formatted="false">"%s arka plan işlemi"</string>
     <string name="l_4908f008e96b_other" formatted="false">"%s arka plan işlemi"</string>
     <string name="l_490fd462becf" formatted="false">"Birini seç"</string>
-    <string name="l_492c90509272" formatted="false">"Bu bot için Hermes’te onaylar kapalı, bu yüzden onay kartı gelmez. İş akışlarına, geri alınamayan bir adımdan önce sizin onayınızı beklemeleri söylenir."</string>
+    <string name="l_492c90509272" formatted="false">"Bu agent için Hermes’te onaylar kapalı, bu yüzden onay kartı gelmez. İş akışlarına, geri alınamayan bir adımdan önce sizin onayınızı beklemeleri söylenir."</string>
     <string name="l_4932342a1de4" formatted="false">"%s odayı kapattı"</string>
     <string name="l_4946792d2016" formatted="false">"Beklemeyi Durdur"</string>
     <string name="l_4965587ae567" formatted="false">"Kestirmeler Gelen Kutusu"</string>
-    <string name="l_49a5ef12fd4e" formatted="false">"%s her şeyi bot sohbetinde yapar; işi yalnızca sen istediğinde ya da açıkça uzun sürecekse arka planda çalıştırır. Çalışırken sohbet meşgul olur."</string>
+    <string name="l_49a5ef12fd4e" formatted="false">"%s her şeyi agent sohbetinde yapar; işi yalnızca sen istediğinde ya da açıkça uzun sürecekse arka planda çalıştırır. Çalışırken sohbet meşgul olur."</string>
     <string name="l_49ea3bc96399" formatted="false">"Yazılanı Göster"</string>
     <string name="l_4a22732e7f45" formatted="false">"Yan soru"</string>
     <string name="l_4a83c683afdd" formatted="false">"Akşam bildirim yok"</string>
@@ -859,10 +859,10 @@
     <string name="l_4bed336194a9" formatted="false">"Çıktı"</string>
     <string name="l_4bf18e376494" formatted="false">"YANIT GÖNDERİLİYOR"</string>
     <string name="l_4bf2cc96cb54" formatted="false">"Dosya Yükle"</string>
-    <string name="l_4bf64225ada5" formatted="false">"Bir uygulamayı bir kez bağla, Hermes her sohbette senin için içinde okuyup işlem yapabilsin. Girişi uygulamanın kendi sayfasında yaparsın; girişi Conduit değil, Hermes ve Nous Portal saklar."</string>
+    <string name="l_4bf64225ada5" formatted="false">"Bir uygulamayı bir kez bağla, Hermes her sohbette senin için içinde okuyup işlem yapabilsin. Girişi uygulamanın kendi sayfasında yaparsın; girişi CollaborativeIA değil, Hermes ve Nous Portal saklar."</string>
     <string name="l_4c078126d382" formatted="false">"Eşleşen eklenti yok"</string>
     <string name="l_4c1accf2c5bd" formatted="false">"Pulse bunu gündeme getirdi: %s\n\nDaha fazla anlat."</string>
-    <string name="l_4c21f75bc670" formatted="false">"Bot oluşturulamadı: %s"</string>
+    <string name="l_4c21f75bc670" formatted="false">"Agent oluşturulamadı: %s"</string>
     <string name="l_4c4a2e80cc87" formatted="false">"Sorumluluk reddi"</string>
     <string name="l_4c4c1f7e0f11" formatted="false">"Nous Portal üzerinden giriş yapıldı. Girişleri Hermes saklar; değişiklikler yeni sohbetlerde geçerli olur."</string>
     <string name="l_4c852b26d1b7" formatted="false">"Daha az göster"</string>
@@ -871,7 +871,7 @@
     <string name="l_4ca88ea465a9" formatted="false">"Botlar"</string>
     <string name="l_4ca981da138c" formatted="false">"Ortam değişkeni aktarımı"</string>
     <string name="l_4cbcb8afed8a" formatted="false">"%s ile sohbet et"</string>
-    <string name="l_4ccbf1846297" formatted="false">"Masaüstü için Conduit bu Hermes ile kullanıldı."</string>
+    <string name="l_4ccbf1846297" formatted="false">"Masaüstü için CollaborativeIA bu Hermes ile kullanıldı."</string>
     <string name="l_4ccd7517f50f" formatted="false">"Hermes, ekran görüntüsü için bir sohbet başlatamadı. Görüntü saklanıyor ve Hermes hazır olduğunda eklenecek."</string>
     <string name="l_4cd5be38c664" formatted="false">"Oturum açma"</string>
     <string name="l_4cead28b31d2" formatted="false">"Hermes geçen haftanın ve seçtiğiniz dönemin etkinliklerini okur ancak ekleyemez, değiştiremez veya silemez. Başkalarıyla paylaştığınız takvimler için uygundur."</string>
@@ -950,7 +950,7 @@
     <string name="l_52904ea45b35" formatted="false">"Yok — tarayıcıda giriş"</string>
     <string name="l_52c5a82d4687" formatted="false">"%1$s değerinden %2$s değerine"</string>
     <string name="l_52f4420f5708" formatted="false">"Bu cihaz aynı erişilebilir ağda."</string>
-    <string name="l_53004e70d3ee" formatted="false">"Her yanıtın satırının başında, yanıtın ne kadar hızlı yazıldığını saniyedeki token sayısıyla gösterir. Conduit eklentisi bunu sağlayıcınızın token sayılarından ve modelin yazmaya harcadığı süreden ölçer; bu yüzden eklenti 0.204.0 öncesindeki yanıtlarda gösterilmez."</string>
+    <string name="l_53004e70d3ee" formatted="false">"Her yanıtın satırının başında, yanıtın ne kadar hızlı yazıldığını saniyedeki token sayısıyla gösterir. CollaborativeIA eklentisi bunu sağlayıcınızın token sayılarından ve modelin yazmaya harcadığı süreden ölçer; bu yüzden eklenti 0.204.0 öncesindeki yanıtlarda gösterilmez."</string>
     <string name="l_5301648dcf6b" formatted="false">"Düzenle"</string>
     <string name="l_53274d3a05de" formatted="false">"Bu projede henüz hiç konuşma yok."</string>
     <string name="l_532c67fe1b5a" formatted="false">"Masaüstü"</string>
@@ -961,8 +961,8 @@
     <string name="l_538e35d4dfcb" formatted="false">"Tailscale, önerilen Tailscale Serve yolu da dahil olmak üzere her yerden güvenli erişim sağlar:"</string>
     <string name="l_5397e0583f14" formatted="false">"Evet"</string>
     <string name="l_539bf0a01b61" formatted="false">"Geçerli bir ana bilgisayar adı veya IP adresi girin."</string>
-    <string name="l_53aad7526c6d" formatted="false">"Conduit Hermes'e ulaşamadı, bu yüzden bu tutulmadı. Conduit'i bir kez açın, sonra tekrar deneyin."</string>
-    <string name="l_53c9544eb946" formatted="false">"Conduit bildirimden yanıt veremedi. Sohbette yanıtlamak için dokunun."</string>
+    <string name="l_53aad7526c6d" formatted="false">"CollaborativeIA Hermes'e ulaşamadı, bu yüzden bu tutulmadı. CollaborativeIA'i bir kez açın, sonra tekrar deneyin."</string>
+    <string name="l_53c9544eb946" formatted="false">"CollaborativeIA bildirimden yanıt veremedi. Sohbette yanıtlamak için dokunun."</string>
     <string name="l_53cc6d1c0d9e" formatted="false">"Eski anahtarı kullananlar, anahtar geçerliliğini yitirince reddedilir."</string>
     <string name="l_53e890d5f0ff" formatted="false">"Projeler"</string>
     <string name="l_54076359fdc7" formatted="false">"Pembe"</string>
@@ -975,7 +975,7 @@
     <string name="l_54908ce9e498" formatted="false">"Bilgi arama"</string>
     <string name="l_54a2cf5e634d" formatted="false">"Tarayıcı"</string>
     <string name="l_54ac8eb3adf4" formatted="false">"Sekmeleri Sıfırla"</string>
-    <string name="l_54b50c708cc3" formatted="false">"Conduit her sağlayıcı için bir kez sorar. İzni Ayarlar &gt; Ses bölümünden geri alabilirsiniz."</string>
+    <string name="l_54b50c708cc3" formatted="false">"CollaborativeIA her sağlayıcı için bir kez sorar. İzni Ayarlar &gt; Ses bölümünden geri alabilirsiniz."</string>
     <string name="l_54c45c033f5e" formatted="false">"Engellediği"</string>
     <string name="l_54ec03f5849c" formatted="false">"“%s” ile eşleşen ayar yok"</string>
     <string name="l_54eebea3536f" formatted="false">"Canlı Sayfalarda Ara"</string>
@@ -1035,12 +1035,12 @@
     <string name="l_5a4988bf345b" formatted="false">"%s şunu bildirdi"</string>
     <string name="l_5a723b0fa07d" formatted="false">"Yanıt hızını göster"</string>
     <string name="l_5a7834eab78f" formatted="false">"%s öğesini kaldır"</string>
-    <string name="l_5aba73ef0c37" formatted="false">"Conduit, bağlanırken hemen açılabilmesi için sohbet listelerinizi, son konuşmalarınızı ve her ekranın en son gösterdiklerini bu cihazda saklar. Her panel kendi kopyalarını, oturumu kapatana ya da paneli kaldırana kadar tutar."</string>
+    <string name="l_5aba73ef0c37" formatted="false">"CollaborativeIA, bağlanırken hemen açılabilmesi için sohbet listelerinizi, son konuşmalarınızı ve her ekranın en son gösterdiklerini bu cihazda saklar. Her panel kendi kopyalarını, oturumu kapatana ya da paneli kaldırana kadar tutar."</string>
     <string name="l_5ad07a022c15" formatted="false">"Önceki yarım saatte %s panosunda olanlar."</string>
     <string name="l_5ad0cd68ae2d" formatted="false">"GÖNDERİLDİ"</string>
     <string name="l_5aff0e6b6979" formatted="false">"Anımsatıcılarınızdan kaldırıldı"</string>
     <string name="l_5b0821a484df" formatted="false">"Beceri Merkezi'ne göz at"</string>
-    <string name="l_5b3c65b3e539" formatted="false">"Bot Sohbetinden gönderildi"</string>
+    <string name="l_5b3c65b3e539" formatted="false">"Agent Sohbetinden gönderildi"</string>
     <string name="l_5b524389015a" formatted="false">"%s çaldırıldı. Bu profilin aramaları o cihaza gider."</string>
     <string name="l_5b75f8a6b2c5" formatted="false">"Arama başına süre sınırı"</string>
     <string name="l_5b9999758913" formatted="false">"Kontrolü Al"</string>
@@ -1064,18 +1064,18 @@
     <string name="l_5d7a94699a2a" formatted="false">"Hermes sunucunuz %2$s yerine %1$s sesini kullandı."</string>
     <string name="l_5d7ee768bed5" formatted="false">"Hermes'in gönderdiği veya yazdığı dosyalar, çizdiği sayfalar, eklediğiniz dosyalar ve bağlantılar burada görünür."</string>
     <string name="l_5dafb1879add" formatted="false">"Hedef kalır; yalnızca ek ölçütleri kaldırılır."</string>
-    <string name="l_5dc80069a64b" formatted="false">"Açıkken Conduit her yanıttan sonra otomatik olarak yeniden dinler ve siz mikrofonu duraklatana kadar uzun sessizliklerde de dinlemeye devam eder. Kapalıyken oturum açık kalır ve sonraki dinleme turunu elle başlatırsınız. Bu ayar Mikrofonu duraklat, Yarıda Kes, Kapat veya uyandırma sözcüğü ayarlarını değiştirmez."</string>
+    <string name="l_5dc80069a64b" formatted="false">"Açıkken CollaborativeIA her yanıttan sonra otomatik olarak yeniden dinler ve siz mikrofonu duraklatana kadar uzun sessizliklerde de dinlemeye devam eder. Kapalıyken oturum açık kalır ve sonraki dinleme turunu elle başlatırsınız. Bu ayar Mikrofonu duraklat, Yarıda Kes, Kapat veya uyandırma sözcüğü ayarlarını değiştirmez."</string>
     <string name="l_5dcbf4948caa" formatted="false">"Tam Ekrandan Çık"</string>
     <string name="l_5df275689fa6" formatted="false">"Bu Hermes sürümü projeleri yeniden adlandıramaz veya silemez."</string>
     <string name="l_5df638ca13b6" formatted="false">"Bağlantıyı Bilgisayarınıza Gönderin"</string>
     <string name="l_5e080b23571b" formatted="false">"%s devam edebilmek için yanıtınıza ihtiyaç duyuyor."</string>
     <string name="l_5e29a6ad1ad5" formatted="false">"Hermes bu ayarları değiştirmek istedi. Siz uygulayana kadar hiçbir şey değişmez."</string>
-    <string name="l_5e5bbf1923ff" formatted="false">"Giriş tamamlanmadı. Conduit'e dönebilirsiniz."</string>
+    <string name="l_5e5bbf1923ff" formatted="false">"Giriş tamamlanmadı. CollaborativeIA'e dönebilirsiniz."</string>
     <string name="l_5e70ebefb3ad" formatted="false">"Hermes'in alarm ve zamanlayıcı kurmasına izin ver"</string>
-    <string name="l_5eb007611152" formatted="false">"Bot çoğaltılamadı: %s"</string>
+    <string name="l_5eb007611152" formatted="false">"Agent çoğaltılamadı: %s"</string>
     <string name="l_5edc9ea7d3f7" formatted="false">"Biri sizi %s odasına davet etti"</string>
     <string name="l_5ef41300d2c8" formatted="false">"Kontrol sizde"</string>
-    <string name="l_5ef52d0c75bb" formatted="false">"Masaüstü için Conduit"</string>
+    <string name="l_5ef52d0c75bb" formatted="false">"Masaüstü için CollaborativeIA"</string>
     <string name="l_5f0f97714f31" formatted="false">"Projeleri Sırala"</string>
     <string name="l_5f2d0adb5e00" formatted="false">"%s yanıtlandı"</string>
     <string name="l_5f5f8758f5f2" formatted="false">"başarısız"</string>
@@ -1085,7 +1085,7 @@
     <string name="l_5fcebbab81d5" formatted="false">"Algılanan kimlik bilgilerini mümkün olduğunda araç çıktısından gizle."</string>
     <string name="l_5fcebeefad3c" formatted="false">"Temel Bilgiler"</string>
     <string name="l_5fd7559407c4" formatted="false">"Kim yanıtlar"</string>
-    <string name="l_5fddfc2cbc86" formatted="false">"Hermes, GPT-Live'ı API anahtarıyla başlatmadı; bu nedenle Conduit bağlanmadı. Hermes bildirim eklentisini güncelleyin."</string>
+    <string name="l_5fddfc2cbc86" formatted="false">"Hermes, GPT-Live'ı API anahtarıyla başlatmadı; bu nedenle CollaborativeIA bağlanmadı. Hermes bildirim eklentisini güncelleyin."</string>
     <string name="l_600584c2d5cc" formatted="false">"Sayfalar"</string>
     <string name="l_601dcc1c87c3" formatted="false">"Yalnızca okuma"</string>
     <string name="l_603508d5bc4f" formatted="false">"Metin dosyası değil"</string>
@@ -1101,7 +1101,7 @@
     <string name="l_611a74dfa63a" formatted="false">"Botlar yükleniyor…"</string>
     <string name="l_612e12d29278" formatted="false">"Sonuçlar"</string>
     <string name="l_614171f9c3dd" formatted="false">"Hermes'in her seferinde yapacağı şey"</string>
-    <string name="l_614be2968a5b" formatted="false">"Bot kaydedilemedi: %s"</string>
+    <string name="l_614be2968a5b" formatted="false">"Agent kaydedilemedi: %s"</string>
     <string name="l_61852524b8f8" formatted="false">"Resim"</string>
     <string name="l_61b85e533cbe" formatted="false">"Bas konuş açıkken kullanılmaz: her sıra düğmeyi basılı tuttuğunuzda başlar."</string>
     <string name="l_61cc55aa0453" formatted="false">"Ekle"</string>
@@ -1115,7 +1115,7 @@
     <string name="l_62214f9147b0" formatted="false">"Panel sertifikasının süresi dolmuş veya henüz geçerli değil. Sertifika tarihlerini ve bu cihazın tarih ve saatini denetleyin."</string>
     <string name="l_62256a20aecf" formatted="false">"Aynı anda çalışabilecek en fazla alt ajan sayısı."</string>
     <string name="l_624eff69f51a" formatted="false">"Sunucuya Kur"</string>
-    <string name="l_628eea4682a0" formatted="false">"Lütfen Hermes panelinin yerel ağımdaki diğer cihazlardan erişilebilir olduğundan emin ol, ardından Hermes Conduit ile kullanmam gereken makinenin yerel IP adresini ve panel bağlantı noktasını söyle. Panel kimlik doğrulamasını etkin tut."</string>
+    <string name="l_628eea4682a0" formatted="false">"Lütfen Hermes panelinin yerel ağımdaki diğer cihazlardan erişilebilir olduğundan emin ol, ardından Hermes CollaborativeIA ile kullanmam gereken makinenin yerel IP adresini ve panel bağlantı noktasını söyle. Panel kimlik doğrulamasını etkin tut."</string>
     <string name="l_6290c66216c7" formatted="false">"Rahat"</string>
     <string name="l_62cd1b05ab6c" formatted="false">"ChatGPT planı"</string>
     <string name="l_62ddaf7e7e90" formatted="false">"Sesli yanıtlar"</string>
@@ -1127,8 +1127,8 @@
     <string name="l_635bf2cb801f" formatted="false">"Aramaya dön"</string>
     <string name="l_636dcca964fb" formatted="false">"Bunun arkasındakiler"</string>
     <string name="l_6395d82a9c63" formatted="false">"Codex sıkıştırmasını otomatik yükselt"</string>
-    <string name="l_63aa17c2aa0a" formatted="false">"Bot kendi Hermes profilini, sohbetini, belleğini ve becerilerini alır."</string>
-    <string name="l_63ca140610a3" formatted="false">"%s görevleri iş akışlarına nasıl verir ve Bot Sohbeti’nde nasıl takip eder."</string>
+    <string name="l_63aa17c2aa0a" formatted="false">"Agent kendi Hermes profilini, sohbetini, belleğini ve becerilerini alır."</string>
+    <string name="l_63ca140610a3" formatted="false">"%s görevleri iş akışlarına nasıl verir ve Agent Sohbeti’nde nasıl takip eder."</string>
     <string name="l_63e8ac4fce29" formatted="false">"Bu kod değiştirildi veya süresi doldu. Bilgisayarda yeni bir kod oluşturup tekrar tarayın."</string>
     <string name="l_63f34dd21172" formatted="false">"Daha eski"</string>
     <string name="l_6403f2b7eb2a" formatted="false">"Yeni"</string>
@@ -1186,10 +1186,10 @@
     <string name="l_6988b16a8fd2" formatted="false">"Yeniden Bağlan"</string>
     <string name="l_6988ce5021b0" formatted="false">"Sunucuya kuruluyor…"</string>
     <string name="l_699f6800d4fa" formatted="false">"Kimlik Bilgilerini Düzenle"</string>
-    <string name="l_69bbb6aa2742" formatted="false">"Conduit, kestirmenin istediği profili açamadı; bu nedenle ekran görüntüsü bu profilde."</string>
+    <string name="l_69bbb6aa2742" formatted="false">"CollaborativeIA, kestirmenin istediği profili açamadı; bu nedenle ekran görüntüsü bu profilde."</string>
     <string name="l_6a1cb9bc67a5" formatted="false">"Kestirme bir hatayla durdu: %s"</string>
     <string name="l_6a598ceaaabf" formatted="false">"Sınır %s"</string>
-    <string name="l_6a6fee240369" formatted="false">"Ana makinenin yanıtı okunamadı. Conduit eklentisini güncelleyip tekrar dene."</string>
+    <string name="l_6a6fee240369" formatted="false">"Ana makinenin yanıtı okunamadı. CollaborativeIA eklentisini güncelleyip tekrar dene."</string>
     <string name="l_6a72085653e4" formatted="false">"Tümü"</string>
     <string name="l_6a76cd5e945e" formatted="false">"Her saat"</string>
     <string name="l_6a978bb57a60" formatted="false">"İşiniz sona erdi."</string>
@@ -1255,17 +1255,17 @@
     <string name="l_6f7882548358" formatted="false">"Yalnızca dinler"</string>
     <string name="l_6f8474abce6a" formatted="false">"Sadece beğenmedim"</string>
     <string name="l_6fad7f3181b9" formatted="false">"Eşleşen Proje Yok"</string>
-    <string name="l_6fb8fd7d3003" formatted="false">"Conduit'in Kilidini Aç"</string>
+    <string name="l_6fb8fd7d3003" formatted="false">"CollaborativeIA'in Kilidini Aç"</string>
     <string name="l_6fcad72ef0e2" formatted="false">"Arama ayarları yükleniyor…"</string>
     <string name="l_6fe05e838ea9" formatted="false">"Hermes'in devam edebilmesi için sohbette yanıtınıza ihtiyacı var."</string>
     <string name="l_700600f73710" formatted="false">"Hermes bir alarmı iptal etmek istiyor"</string>
     <string name="l_701c483f813c" formatted="false">"Izgara"</string>
     <string name="l_7044c3104095" formatted="false">"Sesi Aç"</string>
-    <string name="l_7046ff705b7b" formatted="false">"Yalnızca onu kaydeden bot ve sen."</string>
-    <string name="l_707268248b24" formatted="false">"Conduit bu üstbilgiyi kendisi yönetir; bu nedenle burada ayarlanamaz."</string>
+    <string name="l_7046ff705b7b" formatted="false">"Yalnızca onu kaydeden agent ve sen."</string>
+    <string name="l_707268248b24" formatted="false">"CollaborativeIA bu üstbilgiyi kendisi yönetir; bu nedenle burada ayarlanamaz."</string>
     <string name="l_708d37e62c27" formatted="false">"İstendiğinde"</string>
     <string name="l_709a23220f2c" formatted="false">"Ad"</string>
-    <string name="l_70a1dc490cac" formatted="false">"Hermes bu isteği kabul etmedi. Hermes'i ve Conduit'i güncellemek genellikle sorunu çözer."</string>
+    <string name="l_70a1dc490cac" formatted="false">"Hermes bu isteği kabul etmedi. Hermes'i ve CollaborativeIA'i güncellemek genellikle sorunu çözer."</string>
     <string name="l_70afe9eff3f2" formatted="false">"Kapat"</string>
     <string name="l_70c0f5ac7a14" formatted="false">"Yarıda kesilen tur sürdürüldü"</string>
     <string name="l_70dc41d7bc7c" formatted="false">"Para ve finans"</string>
@@ -1311,7 +1311,7 @@
     <string name="l_751a3e9771aa" formatted="false">"Qwen Live bu Hermes sunucusunda kullanılamıyor."</string>
     <string name="l_753634ab5bce" formatted="false">"Edinebilir"</string>
     <string name="l_753a22b2eb61" formatted="false">"Bildirimler"</string>
-    <string name="l_756b506608ff" formatted="false">"Gelen Kutusuna iletilen zamanlanmış görevler Bot Chat’i doldurmadan burada görünür."</string>
+    <string name="l_756b506608ff" formatted="false">"Gelen Kutusuna iletilen zamanlanmış görevler Agent Chat’i doldurmadan burada görünür."</string>
     <string name="l_757805f3aa3d" formatted="false">"Bir daha gösterme"</string>
     <string name="l_7583804384af" formatted="false">"%2$s üzerindeki %1$s ile paylaşılıyor"</string>
     <string name="l_75bf9111d427" formatted="false">"Katılır"</string>
@@ -1361,21 +1361,21 @@
     <string name="l_79ba5e1b3f99" formatted="false">"Sonra"</string>
     <string name="l_79c29ea850cb_one" formatted="false">"%s tane daha göster"</string>
     <string name="l_79c29ea850cb_other" formatted="false">"%s tane daha göster"</string>
-    <string name="l_79d8089224d7" formatted="false">"Masaüstü için Conduit bu Hermes ile henüz kullanılmadı."</string>
+    <string name="l_79d8089224d7" formatted="false">"Masaüstü için CollaborativeIA bu Hermes ile henüz kullanılmadı."</string>
     <string name="l_79fa249860fb" formatted="false">"Bu model kullanılsın mı?"</string>
     <string name="l_7a0dca10d7ed" formatted="false">"Doğrulayıcı anahtarı (isteğe bağlı)"</string>
     <string name="l_7a14c093169b" formatted="false">"Bu oturumun kalıcı hedefini yönet"</string>
     <string name="l_7ad294253716" formatted="false">"Yedekler"</string>
     <string name="l_7ad3bf2f44b2" formatted="false">"Klasik ses de bu sesle konuşur."</string>
     <string name="l_7b2c7f146aba" formatted="false">"Onayla"</string>
-    <string name="l_7b36e6ce7aab" formatted="false">"%s, bir görevin en fazla %s adımını bot sohbetinde yapar. Daha fazlası gereken görev arka planda sürer."</string>
+    <string name="l_7b36e6ce7aab" formatted="false">"%s, bir görevin en fazla %s adımını agent sohbetinde yapar. Daha fazlası gereken görev arka planda sürer."</string>
     <string name="l_7b38cd40bd0e" formatted="false">"“%s” tamamlandı."</string>
     <string name="l_7b6aa4f83c07" formatted="false">"Hermes sayfayı, tüm sürümlerini ve kaydettiklerini kaldırır."</string>
     <string name="l_7b6d8276984e" formatted="false">"Hermes kaldırmaya başlamadı."</string>
     <string name="l_7b70d6b295c4" formatted="false">"Sesler"</string>
     <string name="l_7b8d9acb8d90" formatted="false">"Kestirmelerden son tarihler kapatılsın mı?"</string>
     <string name="l_7b92a40cd1c0" formatted="false">"Hiçbir satır değişmedi."</string>
-    <string name="l_7b93b86dd7a6" formatted="false">"%s profili için. Hermes'ten bir siteye giriş yapmasını isteyin; giriş bilgisini o anda bir kez sorar, sonra kendisi giriş yapar. Parolalar Hermes bilgisayarında şifreli kalır ve doğrudan sayfaya girilir: model onları asla görmez, Conduit de asla göstermez."</string>
+    <string name="l_7b93b86dd7a6" formatted="false">"%s profili için. Hermes'ten bir siteye giriş yapmasını isteyin; giriş bilgisini o anda bir kez sorar, sonra kendisi giriş yapar. Parolalar Hermes bilgisayarında şifreli kalır ve doğrudan sayfaya girilir: model onları asla görmez, CollaborativeIA de asla göstermez."</string>
     <string name="l_7bb4405cdfc9" formatted="false">"Yüklü"</string>
     <string name="l_7bcbf9376a2d" formatted="false">"Bu sabah için bekletilen: %s"</string>
     <string name="l_7bcc0159564e" formatted="false">"Bu bildirim, bu cihazın tanımadığı bir panele ait. Devam etmek için o paneli yeniden ekleyin."</string>
@@ -1432,9 +1432,9 @@
     <string name="l_80e5b63db804" formatted="false">"Hermes için sağlık verileri"</string>
     <string name="l_80f2f2980f48" formatted="false">"Doğrulama kodu"</string>
     <string name="l_80ff2ee99a22" formatted="false">"Grok Live bağlantıyı reddetti: %s"</string>
-    <string name="l_8109e6b03ffd" formatted="false">"Açıkken Hermes, Hermes Desktop’ta, panoda veya bir terminalde onunla konuşurken ya da sohbet Conduit’te açıkken aramadan önce daha uzun, en fazla 10 dakika bekler; bu durumda başarısız bir istek yalnızca bildirim gönderir."</string>
+    <string name="l_8109e6b03ffd" formatted="false">"Açıkken Hermes, Hermes Desktop’ta, panoda veya bir terminalde onunla konuşurken ya da sohbet CollaborativeIA’te açıkken aramadan önce daha uzun, en fazla 10 dakika bekler; bu durumda başarısız bir istek yalnızca bildirim gönderir."</string>
     <string name="l_8137f9f0343b" formatted="false">"Bir profilin açıklamasını yazar."</string>
-    <string name="l_8159857db65a" formatted="false">"Olayları kaydetmek için Hermes sunucunuzdaki Conduit eklentisini güncelleyin. Bu olay tutulmadı."</string>
+    <string name="l_8159857db65a" formatted="false">"Olayları kaydetmek için Hermes sunucunuzdaki CollaborativeIA eklentisini güncelleyin. Bu olay tutulmadı."</string>
     <string name="l_815c113487a7" formatted="false">"Hermes bu beceriyi yüklemeyecek"</string>
     <string name="l_816c52fd2bdd" formatted="false">"Hayır"</string>
     <string name="l_817165feea39" formatted="false">"Konuşmanız Hermes'e gönderiliyor."</string>
@@ -1460,16 +1460,16 @@
     <string name="l_83024eb858bf" formatted="false">"Fark edilen"</string>
     <string name="l_8324f3399655" formatted="false">"Yanlış zaman dediniz"</string>
     <string name="l_8345d3848c9e" formatted="false">"Hermes artık bunu beklemiyordu. Sohbeti açmak için dokunun."</string>
-    <string name="l_834b52625b1e" formatted="false">"Bu seçenek yalnızca zaten işlettiğiniz HTTPS altyapısı içindir — Conduit, bunu oluşturmanız konusunda size rehberlik etmez."</string>
+    <string name="l_834b52625b1e" formatted="false">"Bu seçenek yalnızca zaten işlettiğiniz HTTPS altyapısı içindir — CollaborativeIA, bunu oluşturmanız konusunda size rehberlik etmez."</string>
     <string name="l_834e52878428" formatted="false">"Kendi Yaptıkları"</string>
-    <string name="l_838decec9174" formatted="false">"Botların sahip oldukları, güncel tuttukları ya da edinebildikleri şeyleri kaydeder; böylece diğerleri kime soracağını bilir. Dizinde yalnızca başlıklar, kısa açıklamalar ve konumlar bulunur, asla içerik değil; bir kaydı bulmak bota hiçbir şey vermez: yine de ona sahip olan bota sorması gerekir. Bir bot kendi kaydını daha özel yapabilir; açabilen yalnızca sensin, burada ya da bir botun sahip olduklarında."</string>
+    <string name="l_838decec9174" formatted="false">"Botların sahip oldukları, güncel tuttukları ya da edinebildikleri şeyleri kaydeder; böylece diğerleri kime soracağını bilir. Dizinde yalnızca başlıklar, kısa açıklamalar ve konumlar bulunur, asla içerik değil; bir kaydı bulmak bota hiçbir şey vermez: yine de ona sahip olan bota sorması gerekir. Bir agent kendi kaydını daha özel yapabilir; açabilen yalnızca sensin, burada ya da bir botun sahip olduklarında."</string>
     <string name="l_83a829e03200" formatted="false">"Kendinden emin"</string>
-    <string name="l_83e86e926459" formatted="false">"Hermes, Conduit sohbetlerinde /%s komutunu çalıştırmaz."</string>
+    <string name="l_83e86e926459" formatted="false">"Hermes, CollaborativeIA sohbetlerinde /%s komutunu çalıştırmaz."</string>
     <string name="l_843e315bb42f" formatted="false">"Düzenle"</string>
     <string name="l_84658f6793c5" formatted="false">"%s değerinden yükseldi"</string>
     <string name="l_846b7091c9a3" formatted="false">"Bugün daha sonra geri gelir"</string>
     <string name="l_847427f517e1" formatted="false">"İşiniz başarısız oldu."</string>
-    <string name="l_847e1da190f4" formatted="false">"Hermes yanıtınızı bekliyor. Sohbeti Conduit'te açın."</string>
+    <string name="l_847e1da190f4" formatted="false">"Hermes yanıtınızı bekliyor. Sohbeti CollaborativeIA'te açın."</string>
     <string name="l_84add5b29527" formatted="false">"E-posta"</string>
     <string name="l_84c29015de33" formatted="false">"Kullanıcı adı"</string>
     <string name="l_84c5e4d90b39" formatted="false">"Sıkıştırılıyor…"</string>
@@ -1499,13 +1499,13 @@
     <string name="l_8665aed3624f" formatted="false">"Yapılacak"</string>
     <string name="l_866be12cd814" formatted="false">"Hermes bunu şu anda alamadı."</string>
     <string name="l_868c46689c39" formatted="false">"Bilgisayarınız aynı dört kelimeyi göstermeli. Gösteriyorsa orada panoları seçip Eşleşiyor, gönder’e tıklayın."</string>
-    <string name="l_869044846d3e" formatted="false">"Paylaşım kapalı. Ana bilgisayara ulaşılamadı; Conduit bir sonraki bağlantıda verileri orada silecek."</string>
+    <string name="l_869044846d3e" formatted="false">"Paylaşım kapalı. Ana bilgisayara ulaşılamadı; CollaborativeIA bir sonraki bağlantıda verileri orada silecek."</string>
     <string name="l_8696e4a6a355" formatted="false">"GIF veya Video Seç"</string>
     <string name="l_87044d520094" formatted="false">"%s dosya vardı"</string>
     <string name="l_87291b2404ae" formatted="false">"Windows PC, Mac veya Linux bilgisayarınızda aynı sohbetler, botlar ve aramalar; kodlama için bir çalışma alanıyla."</string>
     <string name="l_87417380dc65" formatted="false">"Yüklü becerileri yeniden tara"</string>
     <string name="l_874dafee9c7a" formatted="false">"Kaydedilecek bir şey yok. Hermes'e Kaydet eylemine birkaç ayrıntı verin."</string>
-    <string name="l_8791fc4ffbc4" formatted="false">"Bu bot için Hermes’te onaylar kapalı, bu yüzden sohbetleri ve iş akışları sormadan çalışır."</string>
+    <string name="l_8791fc4ffbc4" formatted="false">"Bu agent için Hermes’te onaylar kapalı, bu yüzden sohbetleri ve iş akışları sormadan çalışır."</string>
     <string name="l_879451e08d71" formatted="false">"Birkaç turda bir sohbete dönüp bakar; neyin belleğe gireceğine ve hangi becerilerin iyileştirileceğine karar verir. Akıl yürütme ayarı yalnızca ayrı bir modelde geçerlidir; o model sohbetin istem önbelleği olmadan başlar."</string>
     <string name="l_879e32326c52" formatted="false">"Yıl"</string>
     <string name="l_87c3324dc481" formatted="false">"Kısa"</string>
@@ -1527,7 +1527,7 @@
     <string name="l_892f4660c17d" formatted="false">"Hermes sunucunuzun oturum açtığı ChatGPT aboneliğinden ücretlendirilir. Bir arama hiçbir zaman kendiliğinden API anahtarına geçmez."</string>
     <string name="l_893321ce2c6f" formatted="false">"Mevcut İmajı Koru"</string>
     <string name="l_897ac855f273" formatted="false">"Kısa ad oluşturulduktan sonra değiştirilemez."</string>
-    <string name="l_898770871c9b" formatted="false">"Bu sunucuda Hermes yanıtlar, bu yüzden sunucuda ayarlanacak bir şey yok. Conduit eklentisi her turu yürütür ve yanıtı sunucuya sesli okutur."</string>
+    <string name="l_898770871c9b" formatted="false">"Bu sunucuda Hermes yanıtlar, bu yüzden sunucuda ayarlanacak bir şey yok. CollaborativeIA eklentisi her turu yürütür ve yanıtı sunucuya sesli okutur."</string>
     <string name="l_89b86ab0e66f" formatted="false">"Dil"</string>
     <string name="l_89c4d5ec5e72" formatted="false">"Hermes son haftanın ve seçtiğiniz ileri dönemin etkinliklerini okur; etkinlik eklemeyi veya değiştirmeyi isteyebilir."</string>
     <string name="l_89c8a2851d17" formatted="false">"Bellek"</string>
@@ -1541,12 +1541,12 @@
     <string name="l_8ad26ecef693" formatted="false">"Sayfa artık sunucuda değil"</string>
     <string name="l_8ad2b7db7a08" formatted="false">"Şu an kimse kullanmıyor. Son kullanan: %s, %s."</string>
     <string name="l_8b02f3de3906" formatted="false">"Bağlı değil"</string>
-    <string name="l_8b2fcbe2fd94" formatted="false">"%s hızlı işleri bot sohbetinde kendisi yapar ve yanıtlar. Daha uzun sürenler arka planda çalışır ve bittiğinde orada haber verilir."</string>
+    <string name="l_8b2fcbe2fd94" formatted="false">"%s hızlı işleri agent sohbetinde kendisi yapar ve yanıtlar. Daha uzun sürenler arka planda çalışır ve bittiğinde orada haber verilir."</string>
     <string name="l_8b748ee8da3a" formatted="false">"Hermes ana makinesindeki tek bir alıcı tüm akışların raporlarını alır. Yalnızca ana makinenin sahibi değiştirebilir."</string>
     <string name="l_8b7bff3cc959" formatted="false">"Takviminiz, anımsatıcılarınız ya da zamanlanmış bir iş bunu zaten kapsıyor"</string>
     <string name="l_8b9ac89dc0a1" formatted="false">"Değeri göster"</string>
     <string name="l_8bac9125019b" formatted="false">"Ağ"</string>
-    <string name="l_8be16584ee76" formatted="false">"Conduit iş izleme"</string>
+    <string name="l_8be16584ee76" formatted="false">"CollaborativeIA iş izleme"</string>
     <string name="l_8be3c943b160" formatted="false">"Parola"</string>
     <string name="l_8be5cc2c5ba0" formatted="false">"Bu botlar onu dizinde bulabilir. Bulmak içeriği vermez: yine de istemeleri gerekir."</string>
     <string name="l_8bfcdf73c54d" formatted="false">"Pano gibi"</string>
@@ -1555,7 +1555,7 @@
     <string name="l_8c479a97f06a" formatted="false">"Reddedilmedi"</string>
     <string name="l_8c484472950f" formatted="false">"Singularity imajı"</string>
     <string name="l_8c4cd1ca2a7f" formatted="false">"İşaretlenmedi"</string>
-    <string name="l_8c785c854a15" formatted="false">"Conduit Hermes'e ulaşamadı, bu yüzden bu telefonda tutuldu. Bir sonraki olayla gönderilecek ya da Conduit'i açın."</string>
+    <string name="l_8c785c854a15" formatted="false">"CollaborativeIA Hermes'e ulaşamadı, bu yüzden bu telefonda tutuldu. Bir sonraki olayla gönderilecek ya da CollaborativeIA'i açın."</string>
     <string name="l_8cd9373697bb" formatted="false">"Belirtiler"</string>
     <string name="l_8cf63898826c" formatted="false">"%s girişin kaydedilsin mi?"</string>
     <string name="l_8d029cd15e79" formatted="false">"Pulse bunu gündeme getirdi: %s\n\nHadi buna bir bakalım."</string>
@@ -1594,7 +1594,7 @@
     <string name="l_8f937028824a" formatted="false">"Grok Live bu Hermes sunucusunda kullanılamıyor: %s"</string>
     <string name="l_8f9e2614e124" formatted="false">"Bu cihaz kod tarayamıyor."</string>
     <string name="l_8fe4468cfeca" formatted="false">"⚠️ Takma ad hedefi başarısız oldu: %s"</string>
-    <string name="l_9001ac2d5ce1" formatted="false">"Masaüstü için Conduit edinin"</string>
+    <string name="l_9001ac2d5ce1" formatted="false">"Masaüstü için CollaborativeIA edinin"</string>
     <string name="l_90104a2d3d6c" formatted="false">"Hermes bu yanıtı almadı."</string>
     <string name="l_905cb326c779" formatted="false">"Siz"</string>
     <string name="l_9062621a7a2a" formatted="false">"· başarısız"</string>
@@ -1618,12 +1618,12 @@
     <string name="l_91b8396d82c1" formatted="false">"Önbellek okumaları"</string>
     <string name="l_91e490478662" formatted="false">"Tüm botlar"</string>
     <string name="l_92020dc477cd" formatted="false">"Tarayıcıyı kullanıyor"</string>
-    <string name="l_92038f97bef5" formatted="false">"Ses sunucunuz yanıtı okumak yerine kendisi yanıt verdi. Model adresini Conduit'in ses ayarlarındaki adres olarak ayarlayın."</string>
+    <string name="l_92038f97bef5" formatted="false">"Ses sunucunuz yanıtı okumak yerine kendisi yanıt verdi. Model adresini CollaborativeIA'in ses ayarlarındaki adres olarak ayarlayın."</string>
     <string name="l_9204ef26ef47" formatted="false">"Yalnızca ekleme"</string>
     <string name="l_920dd742c46f" formatted="false">"Bildirilmemiş olabilir"</string>
     <string name="l_92185dc52f71" formatted="false">"Eksik"</string>
     <string name="l_922f2408f356" formatted="false">"Satır uzunluğu sınırı"</string>
-    <string name="l_923cc60d8a42" formatted="false">"Bot ekranını bekliyor"</string>
+    <string name="l_923cc60d8a42" formatted="false">"Agent ekranını bekliyor"</string>
     <string name="l_9259b200ecdf" formatted="false">"Komut zaman aşımı"</string>
     <string name="l_9283bfdfbd11" formatted="false">"Hub becerileri güncel."</string>
     <string name="l_92bfa50b567e" formatted="false">"Bu adres yalnızca Hermes'in çalıştığı bilgisayarda çalışır."</string>
@@ -1636,7 +1636,7 @@
     <string name="l_933bf21afdd5" formatted="false">"Yeşil"</string>
     <string name="l_93518ad78350" formatted="false">"Hermes'e Tailscale ile ulaşın"</string>
     <string name="l_939fb0d09c72" formatted="false">"Aynı ağ"</string>
-    <string name="l_93bb199745fd" formatted="false">"Conduit bu sohbeti Hermes'te bulamadı, bu yüzden hiçbir şey gönderilmedi. Başka bir sohbet seçin."</string>
+    <string name="l_93bb199745fd" formatted="false">"CollaborativeIA bu sohbeti Hermes'te bulamadı, bu yüzden hiçbir şey gönderilmedi. Başka bir sohbet seçin."</string>
     <string name="l_93c2b8ab1cd4" formatted="false">"Hermes ses akışı başarısız oldu."</string>
     <string name="l_93d73d16fa6f" formatted="false">"Bu varsayılanlar bu profildeki yeni oturumlar için geçerlidir."</string>
     <string name="l_93eafca5466f" formatted="false">"Seçili botlar"</string>
@@ -1645,7 +1645,7 @@
     <string name="l_941999cfd7f1_one" formatted="false">"%s uygulama"</string>
     <string name="l_941999cfd7f1_other" formatted="false">"%s uygulama"</string>
     <string name="l_942a564d1698" formatted="false">"Hermes'in notları"</string>
-    <string name="l_942aed887e19" formatted="false">"Bot dizini okunamadı."</string>
+    <string name="l_942aed887e19" formatted="false">"Agent dizini okunamadı."</string>
     <string name="l_943d2be86c2f" formatted="false">"Yalnızca sohbet"</string>
     <string name="l_9457bb82a8b5" formatted="false">"Kestirme: %s"</string>
     <string name="l_945e0cbf924b" formatted="false">"Değeri gizle"</string>
@@ -1658,13 +1658,13 @@
     <string name="l_94e9278d73e1" formatted="false">"Sesiniz %s şirketine gönderilsin mi?"</string>
     <string name="l_952f375412e8" formatted="false">"Başlat"</string>
     <string name="l_956bfe263fad" formatted="false">"Hermes'in sesli konuşmada size yanıt verirken kullandığı model. Yanıtlar daha erken başlasın diye akıl yürütme varsayılan olarak kapalıdır; yazılı mesajlar sohbetin modelini kullanmaya devam eder. Hermes Desktop da bu ayarı kullanır."</string>
-    <string name="l_9586ee780fc2" formatted="false">"Local Live'ı kullanmak için Hermes sunucunuzdaki Conduit eklentisini güncelleyin."</string>
+    <string name="l_9586ee780fc2" formatted="false">"Local Live'ı kullanmak için Hermes sunucunuzdaki CollaborativeIA eklentisini güncelleyin."</string>
     <string name="l_95a1092eac6f" formatted="false">"Tüm Ekranı Göster"</string>
     <string name="l_95a50fffa4c0" formatted="false">"Süreklilik"</string>
     <string name="l_95a6d018cd69" formatted="false">"Şimdi değil dediğiniz için beklemede"</string>
     <string name="l_95c4564a945f" formatted="false">"Test ediliyor…"</string>
     <string name="l_95ca52899177" formatted="false">"Küçük harf, rakam ve tire kullan, en çok 32, harf veya rakamla başlasın."</string>
-    <string name="l_95e21e9bf01c" formatted="false">"Conduit yalnızca etkinlik ekleyebildiği için mevcut etkinlikleri bulamaz."</string>
+    <string name="l_95e21e9bf01c" formatted="false">"CollaborativeIA yalnızca etkinlik ekleyebildiği için mevcut etkinlikleri bulamaz."</string>
     <string name="l_9622c995367a" formatted="false">"Bildirimler geldikleri sohbeti, projeyi, zamanlanmış görevi veya iş akışını ve botu gösterir, Hermes’in söylediklerini de gösterir. Bir onay isteği komutunu gösterir, böylece bildirimden onaylayabilirsiniz."</string>
     <string name="l_9631af52c66f" formatted="false">"Teslim"</string>
     <string name="l_965069197d66" formatted="false">"%s güncellenemedi."</string>
@@ -1672,14 +1672,14 @@
     <string name="l_965d24c21bf2" formatted="false">"Hermes “%s” öğesini unutur. Bu geri alınamaz."</string>
     <string name="l_966144309e30" formatted="false">"Grup Ayarları"</string>
     <string name="l_96675163bff7" formatted="false">"Sıkıştırma hedefi"</string>
-    <string name="l_96aa3c949efc" formatted="false">"Bot ve profil resimlerinin ve grup sohbeti simgelerinin şeklini seçin. Kişilerin kendi resimleri yuvarlak kalır."</string>
+    <string name="l_96aa3c949efc" formatted="false">"Agent ve profil resimlerinin ve grup sohbeti simgelerinin şeklini seçin. Kişilerin kendi resimleri yuvarlak kalır."</string>
     <string name="l_96ad53f13938" formatted="false">"Dikteyi durdur"</string>
     <string name="l_96d52dac6c3f" formatted="false">"Yine de göster"</string>
     <string name="l_96d9e027ee25" formatted="false">"İzleniyor"</string>
     <string name="l_96e57917745f" formatted="false">"Yanıt yerine mesaj yazdınız, bu yüzden Hermes bu soruları beklemeyi bıraktı."</string>
     <string name="l_970f06eea756" formatted="false">"Siler"</string>
     <string name="l_972d57379db3" formatted="false">"Çoğalt"</string>
-    <string name="l_973146b3acf7" formatted="false">"Sesiniz kendi çalıştırdığınız bir sunucu tarafından tanınır; örneğin Hugging Face speech-to-speech ya da Hermes Live Voice'un başlattığı sunucu. Hermes, Conduit adına ona bağlanır, bu yüzden ağınızdaki başka bir makinede çalışabilir."</string>
+    <string name="l_973146b3acf7" formatted="false">"Sesiniz kendi çalıştırdığınız bir sunucu tarafından tanınır; örneğin Hugging Face speech-to-speech ya da Hermes Live Voice'un başlattığı sunucu. Hermes, CollaborativeIA adına ona bağlanır, bu yüzden ağınızdaki başka bir makinede çalışabilir."</string>
     <string name="l_97379502368d" formatted="false">"Aramalar nasıl kullanılır"</string>
     <string name="l_976d8457a79e" formatted="false">"Tek sözcükten oluşan ifadeler yok sayılır."</string>
     <string name="l_97876b8380ad" formatted="false">"Denetleniyor"</string>
@@ -1699,7 +1699,7 @@
     <string name="l_9869e506c38f" formatted="false">"Genişlet"</string>
     <string name="l_98954a18e69a" formatted="false">"Hermes'in sizi ne zaman arayabileceği"</string>
     <string name="l_989cbcc768ef" formatted="false">"Nerede olduğunu Hermes ile paylaş"</string>
-    <string name="l_989feea01990" formatted="false">"%s uzun görevler için kendi sohbetini açar, arka planda üzerinde çalışır ve bitince Bot Sohbeti’nde size söyler."</string>
+    <string name="l_989feea01990" formatted="false">"%s uzun görevler için kendi sohbetini açar, arka planda üzerinde çalışır ve bitince Agent Sohbeti’nde size söyler."</string>
     <string name="l_98f2445ad3d4" formatted="false">"Yeni bir anahtar oluşturulsun mu?"</string>
     <string name="l_992039ae89c7" formatted="false">"Hermes'ten cevapsız arama"</string>
     <string name="l_9920ca2fa6ec" formatted="false">"Çok geç"</string>
@@ -1762,12 +1762,12 @@
     <string name="l_9d3ce6ff976b_one" formatted="false">"%s panel"</string>
     <string name="l_9d3ce6ff976b_other" formatted="false">"%s panel"</string>
     <string name="l_9d43505e8ce8" formatted="false">"Kullanılacak Dizin"</string>
-    <string name="l_9d464a01aaab" formatted="false">"Conduit fotoğrafı kaydedemedi. Yeniden deneyin."</string>
-    <string name="l_9d4caa014be8" formatted="false">"Kaydedilenleri görmek ve silmek için Hermes sunucunuzdaki Conduit eklentisini güncelleyin."</string>
+    <string name="l_9d464a01aaab" formatted="false">"CollaborativeIA fotoğrafı kaydedemedi. Yeniden deneyin."</string>
+    <string name="l_9d4caa014be8" formatted="false">"Kaydedilenleri görmek ve silmek için Hermes sunucunuzdaki CollaborativeIA eklentisini güncelleyin."</string>
     <string name="l_9d4fa861b857" formatted="false">"Küçük değişiklikleri sormadan yap"</string>
-    <string name="l_9d6f96f4eeda" formatted="false">"Barındırılan bir gerçek zamanlı model gibi kendi modeli olan bir sunucu için: sunucu o zaman yalnızca dinler ve Hermes'in yanıtlarını sesli okur. speech-to-speech gibi Conduit'e yönlendirdiğin bir sunucu için kapalı bırak."</string>
+    <string name="l_9d6f96f4eeda" formatted="false">"Barındırılan bir gerçek zamanlı model gibi kendi modeli olan bir sunucu için: sunucu o zaman yalnızca dinler ve Hermes'in yanıtlarını sesli okur. speech-to-speech gibi CollaborativeIA'e yönlendirdiğin bir sunucu için kapalı bırak."</string>
     <string name="l_9d7163be7057" formatted="false">"Bu sohbette henüz hiçbir şey çalışmadı."</string>
-    <string name="l_9d8376ecda47" formatted="false">"Conduit konumunu, seçtiğin ayrıntı düzeyinde, %s profiline (%s) uçtan uca şifreli olarak gönderir. Konum asla Conduit'in bildirim aktarıcısından geçmez ve Conduit'in geliştiricisi onu göremez."</string>
+    <string name="l_9d8376ecda47" formatted="false">"CollaborativeIA konumunu, seçtiğin ayrıntı düzeyinde, %s profiline (%s) uçtan uca şifreli olarak gönderir. Konum asla CollaborativeIA'in bildirim aktarıcısından geçmez ve CollaborativeIA'in geliştiricisi onu göremez."</string>
     <string name="l_9d8778367013" formatted="false">"Kullanılabilir (%s, ses %s)"</string>
     <string name="l_9d8e401790cb" formatted="false">"Bu dosya açılamadı."</string>
     <string name="l_9d9cec22f36f" formatted="false">"Zamanlayıcı"</string>
@@ -1815,7 +1815,7 @@
     <string name="l_a1e73952d420" formatted="false">"Hermes onayınızı bekliyor."</string>
     <string name="l_a1f52cdcb3f2" formatted="false">"Terminal"</string>
     <string name="l_a1fffaaafb7c" formatted="false">"Liste"</string>
-    <string name="l_a212d061afd7" formatted="false">"Conduit, yapılandırdığınız panele ve ağ geçidine bağlanır. Konuşmalar ve ekler o Hermes kurulumu tarafından işlenir."</string>
+    <string name="l_a212d061afd7" formatted="false">"CollaborativeIA, yapılandırdığınız panele ve ağ geçidine bağlanır. Konuşmalar ve ekler o Hermes kurulumu tarafından işlenir."</string>
     <string name="l_a233f21d8cae" formatted="false">"Hermes bir kişi eklemek istiyor"</string>
     <string name="l_a23a66018240" formatted="false">"%1$s zaten %2$s projesinin klasörü."</string>
     <string name="l_a2615ee91240" formatted="false">"Hermes ana bilgisayarınız anahtar göndermedi."</string>
@@ -1843,12 +1843,12 @@
     <string name="l_a4af3b2ceab3" formatted="false">"Sohbetlerle aynı"</string>
     <string name="l_a4e29452eacd" formatted="false">"Hiçbir şey çalmadı: anlık bildirim aktarıcısının önündeki bir şey, örneğin güvenlik duvarı veya engel listesi, Hermes sunucunuzu reddetti."</string>
     <string name="l_a4eb7cdda5cc" formatted="false">"Yeni Anahtar…"</string>
-    <string name="l_a5034a6be7d2" formatted="false">"Birleştirilmiş paneller Conduit açıldığında aynı anda en fazla dört tane bağlanır ve başka birini kullanırken bağlı kalır, böylece aralarında hızlıca geçiş yapılır. Oturum açmanızı gerektiren bir panel, siz açana kadar bekler. İki veya daha fazlasını açın."</string>
+    <string name="l_a5034a6be7d2" formatted="false">"Birleştirilmiş paneller CollaborativeIA açıldığında aynı anda en fazla dört tane bağlanır ve başka birini kullanırken bağlı kalır, böylece aralarında hızlıca geçiş yapılır. Oturum açmanızı gerektiren bir panel, siz açana kadar bekler. İki veya daha fazlasını açın."</string>
     <string name="l_a52c203d8fee" formatted="false">"Hermes %s ayarını değiştirmek istiyor"</string>
     <string name="l_a56516589a39" formatted="false">"Eklenmedi"</string>
     <string name="l_a56961d6ca74" formatted="false">"· durduruldu"</string>
     <string name="l_a56ac0171b8c" formatted="false">"Ana makinenin varsayılan Chromium tarayıcı profilinin bir kopyasıyla, oturum açma bilgileri dahil gezinin."</string>
-    <string name="l_a588d9225187" formatted="false">"Uyandırma ifadesi kullanmak için Ayarlar'da Conduit'e Mikrofon ve Konuşma Tanıma izni verin."</string>
+    <string name="l_a588d9225187" formatted="false">"Uyandırma ifadesi kullanmak için Ayarlar'da CollaborativeIA'e Mikrofon ve Konuşma Tanıma izni verin."</string>
     <string name="l_a58ddf50c5ea" formatted="false">"Genişlik"</string>
     <string name="l_a58ffb48a6cf" formatted="false">"Rapor bunu atladı"</string>
     <string name="l_a5aa418e2e7d" formatted="false">"Aç"</string>
@@ -1866,7 +1866,7 @@
     <string name="l_a68ba60896fb" formatted="false">"Mevcut bir uzaktan erişiminiz olmadan evden uzakta erişim mi gerekiyor? En basit güvenli seçenek olan Tailscale'i seçin."</string>
     <string name="l_a69fcdcb8891" formatted="false">"Bellek ve görev devri"</string>
     <string name="l_a6af5376d76d" formatted="false">"Bellek sağlayıcısı"</string>
-    <string name="l_a6b377bc1ba9" formatted="false">"Hermes bilgisayarında şifreli olarak saklanır. Conduit hiçbirini tutmaz ve bir daha göstermez."</string>
+    <string name="l_a6b377bc1ba9" formatted="false">"Hermes bilgisayarında şifreli olarak saklanır. CollaborativeIA hiçbirini tutmaz ve bir daha göstermez."</string>
     <string name="l_a6d5ef8021f7" formatted="false">"Bu oda dağıtıldı."</string>
     <string name="l_a6e0858cbd5b" formatted="false">"Yapıtları göster"</string>
     <string name="l_a6f66c0adfa9" formatted="false">"Bu grup sohbeti silinsin mi?"</string>
@@ -1906,11 +1906,11 @@
     <string name="l_aa1f58e3a845" formatted="false">"Hermes ses akışı zaman aşımına uğradı."</string>
     <string name="l_aa635ccc5316" formatted="false">"Hermes ağ geçidiniz için dokunmaya öncelik veren yerel bir istemci."</string>
     <string name="l_aa7efffd67c6" formatted="false">"Orta etki"</string>
-    <string name="l_aa8d2a2f1770" formatted="false">"Hermes, Conduit ayarlarını açıklayabilir ama değiştiremez."</string>
+    <string name="l_aa8d2a2f1770" formatted="false">"Hermes, CollaborativeIA ayarlarını açıklayabilir ama değiştiremez."</string>
     <string name="l_aa9d2e30ab02" formatted="false">"Hermes beni arayabilir"</string>
     <string name="l_aa9de34f83f5" formatted="false">"%s yeniden ona mesaj gönderebilir veya onu durdurabilir."</string>
     <string name="l_aaab6c32ad7d" formatted="false">"Göremeyen bir sohbet modeli için resimleri ve ekran görüntülerini okur."</string>
-    <string name="l_aab6042454d8" formatted="false">"Hermes, Conduit’in bu sürümünün anlamadığı bir yanıt verdi. Conduit’i güncelleyip yeniden deneyin."</string>
+    <string name="l_aab6042454d8" formatted="false">"Hermes, CollaborativeIA’in bu sürümünün anlamadığı bir yanıt verdi. CollaborativeIA’i güncelleyip yeniden deneyin."</string>
     <string name="l_aacc7f59e36f" formatted="false">"takviminiz"</string>
     <string name="l_aad068b57785" formatted="false">"Hesaplar ve erişim"</string>
     <string name="l_aae59f9dbbc0" formatted="false">"Fitness"</string>
@@ -1961,7 +1961,7 @@
     <string name="l_adfd86d26444" formatted="false">"Geri almak için tutulan en fazla dosya anlık görüntüsü."</string>
     <string name="l_ae087d69d189" formatted="false">"Kimlik Bilgilerini Girin"</string>
     <string name="l_ae1ef0143294" formatted="false">"Koyu"</string>
-    <string name="l_ae2264f82aa8" formatted="false">"Bot oluşturuldu ancak resmi veya görünümü kaydedilmedi. Yeniden denemek için botu düzenleyin."</string>
+    <string name="l_ae2264f82aa8" formatted="false">"Agent oluşturuldu ancak resmi veya görünümü kaydedilmedi. Yeniden denemek için botu düzenleyin."</string>
     <string name="l_ae2f98a099fe" formatted="false">"Plan"</string>
     <string name="l_ae300a672aa3" formatted="false">"Sürüm %s, salt okunur"</string>
     <string name="l_ae31ad5d6f76" formatted="false">"Öne çıkanlar"</string>
@@ -1988,8 +1988,8 @@
     <string name="l_afea59a3523b" formatted="false">"Arka plan işlemi bitti"</string>
     <string name="l_b013d0796330_one" formatted="false">"%s ajan çalışıyor"</string>
     <string name="l_b013d0796330_other" formatted="false">"%s ajan çalışıyor"</string>
-    <string name="l_b0180962e790" formatted="false">"Hermes Conduit bağımsız bir istemcidir; Nous Research ile bağlantılı değildir ve Nous Research tarafından onaylanmamıştır. © 2026 Hermes Conduit."</string>
-    <string name="l_b0555bc229ec" formatted="false">"Conduit'i yerel ağınız üzerinden bağlamak için gerekenler:"</string>
+    <string name="l_b0180962e790" formatted="false">"Hermes CollaborativeIA bağımsız bir istemcidir; Nous Research ile bağlantılı değildir ve Nous Research tarafından onaylanmamıştır. © 2026 Hermes CollaborativeIA."</string>
+    <string name="l_b0555bc229ec" formatted="false">"CollaborativeIA'i yerel ağınız üzerinden bağlamak için gerekenler:"</string>
     <string name="l_b06792894d44" formatted="false">"Sunucu adresi"</string>
     <string name="l_b09bc0a0243c" formatted="false">"Otomasyonlarınızın Hermes için kaydettikleri"</string>
     <string name="l_b0ae61778d5c" formatted="false">"Bu dosyalar, başka kişilerin ajanlarının olduğu bir odanın onlarla paylaşabileceği %1$s MB'tan büyük: %2$s."</string>
@@ -2030,12 +2030,12 @@
     <string name="l_b3cc660b9187" formatted="false">"Pulse"</string>
     <string name="l_b3da70258296" formatted="false">"Kilidi açık"</string>
     <string name="l_b3f85420876d" formatted="false">"Tümünü Göster"</string>
-    <string name="l_b419ca65a423" formatted="false">"Kendi konuşma sunucunuzu kullanmak için Hermes ana makinenizdeki Conduit eklentisini güncelleyin."</string>
-    <string name="l_b42dee244598" formatted="false">"Kendi mesajlarınızın ve Conduit vurgularının rengini seçin."</string>
+    <string name="l_b419ca65a423" formatted="false">"Kendi konuşma sunucunuzu kullanmak için Hermes ana makinenizdeki CollaborativeIA eklentisini güncelleyin."</string>
+    <string name="l_b42dee244598" formatted="false">"Kendi mesajlarınızın ve CollaborativeIA vurgularının rengini seçin."</string>
     <string name="l_b43624f6f46c" formatted="false">"Hermes ile konuşurken"</string>
     <string name="l_b4477a754717" formatted="false">"Bu konuşmayı yeni bir sohbete dallandır"</string>
     <string name="l_b45410999343" formatted="false">"Sokak"</string>
-    <string name="l_b459bfbb9d79" formatted="false">"Eşleşen bot yok"</string>
+    <string name="l_b459bfbb9d79" formatted="false">"Eşleşen agent yok"</string>
     <string name="l_b4a1b782d619" formatted="false">"İş ve kariyer"</string>
     <string name="l_b4ddc39ce36d" formatted="false">"Ekran akışı koptu."</string>
     <string name="l_b4f57cd0cd5c" formatted="false">"Yukarı taşı"</string>
@@ -2063,18 +2063,18 @@
     <string name="l_b71314adf1d5" formatted="false">"Hermes kapalı bir aracı kullanamaz."</string>
     <string name="l_b7132a7ae678" formatted="false">"Ekrana yaz"</string>
     <string name="l_b71c421a710c" formatted="false">"Posta adresi"</string>
-    <string name="l_b7372871c73a" formatted="false">"Conduit'in bu cihazda nasıl görüneceğini seçin."</string>
+    <string name="l_b7372871c73a" formatted="false">"CollaborativeIA'in bu cihazda nasıl görüneceğini seçin."</string>
     <string name="l_b74c7f2dabb6" formatted="false">"Zamanlanmış iş silinsin mi?"</string>
     <string name="l_b76151e6b3b2" formatted="false">"Return tuşu gönderir"</string>
     <string name="l_b77044236620" formatted="false">"Sormadan ekle"</string>
-    <string name="l_b77a751c451b" formatted="false">"Bu sohbetin token ve maliyetini görmek için bu ana bilgisayardaki Conduit eklentisini güncelleyin."</string>
+    <string name="l_b77a751c451b" formatted="false">"Bu sohbetin token ve maliyetini görmek için bu ana bilgisayardaki CollaborativeIA eklentisini güncelleyin."</string>
     <string name="l_b77e3eeab7be" formatted="false">"Gemini Live bu Hermes sunucusunda kullanılamıyor: %s"</string>
     <string name="l_b791ea672338" formatted="false">"Hermes onayınızı bekliyor."</string>
     <string name="l_b7b01a856b23" formatted="false">"Sahip"</string>
     <string name="l_b7ba994b98a0" formatted="false">"At"</string>
     <string name="l_b7caebb3a0d2" formatted="false">"Fotoğraf yok"</string>
     <string name="l_b7fcc14eaf84" formatted="false">"Tamam, Devam Et"</string>
-    <string name="l_b826e3401c95" formatted="false">"Conduit, Hermes'e ulaşamadı. Ekran görüntünüz saklanıyor ve Hermes geri geldiğinde bir sohbete eklenecek."</string>
+    <string name="l_b826e3401c95" formatted="false">"CollaborativeIA, Hermes'e ulaşamadı. Ekran görüntünüz saklanıyor ve Hermes geri geldiğinde bir sohbete eklenecek."</string>
     <string name="l_b83031b76e0a" formatted="false">"· pas geçti"</string>
     <string name="l_b8499d467d11" formatted="false">"Sesli arama"</string>
     <string name="l_b871b58dad5e" formatted="false">"Uzun bir sohbeti modelin bağlamına sığması için özetler."</string>
@@ -2082,13 +2082,13 @@
     <string name="l_b885f32fa728" formatted="false">"Hermes yanıt vermedi. Aşağı çekin veya yeniden deneyin."</string>
     <string name="l_b88cd8a24201" formatted="false">"Yanıtları sesli oku"</string>
     <string name="l_b88ef825a060" formatted="false">"%1$s adlı botun işi · %2$s · %3$s"</string>
-    <string name="l_b8a0bdb38678" formatted="false">"Conduit Hermes'e ulaşamadı, bu yüzden Hermes'in tuttukları silinmedi. Bağlandığınızda tekrar deneyin."</string>
+    <string name="l_b8a0bdb38678" formatted="false">"CollaborativeIA Hermes'e ulaşamadı, bu yüzden Hermes'in tuttukları silinmedi. Bağlandığınızda tekrar deneyin."</string>
     <string name="l_b8b33a9c2f6f" formatted="false">"Arka plan görevi bitti"</string>
     <string name="l_b8be089f214e" formatted="false">"Sunucuya ulaşılamadı."</string>
-    <string name="l_b8cf23fad51c" formatted="false">"Duraklatıldı: konumunu paylaşmak için bu sunucudaki Conduit eklentisini güncelle."</string>
+    <string name="l_b8cf23fad51c" formatted="false">"Duraklatıldı: konumunu paylaşmak için bu sunucudaki CollaborativeIA eklentisini güncelle."</string>
     <string name="l_b8d012c2004f" formatted="false">"Onay gerekli"</string>
     <string name="l_b8d7acaede1f" formatted="false">"Korunan son mesajlar"</string>
-    <string name="l_b8fc01f5df19" formatted="false">"Grup sohbeti için 2 ila 6 bot seçin."</string>
+    <string name="l_b8fc01f5df19" formatted="false">"Grup sohbeti için 2 ila 6 agent seçin."</string>
     <string name="l_b900f246fc47" formatted="false">"Hermes bağlantısı koptuğu için oturum açma durduruldu. Tekrar deneyin."</string>
     <string name="l_b90e486d6ac2" formatted="false">"Bu sohbetin ajanlarını ve arka plan işlemlerini göster"</string>
     <string name="l_b92d51bc9701" formatted="false">"GPT-Live bu Hermes sunucusunda kullanılamıyor: %s"</string>
@@ -2127,7 +2127,7 @@
     <string name="l_bc1cb68bf35f" formatted="false">"%s yanıtla…"</string>
     <string name="l_bc4359231d61" formatted="false">"Spor salonu"</string>
     <string name="l_bc7e56279678" formatted="false">"Ekran bu sunucuda henüz kurulmadı"</string>
-    <string name="l_bc857db07872" formatted="false">"Conduit'e girilecek adresi Hermes size söyler."</string>
+    <string name="l_bc857db07872" formatted="false">"CollaborativeIA'e girilecek adresi Hermes size söyler."</string>
     <string name="l_bce06414177f" formatted="false">"Ara"</string>
     <string name="l_bcfc8dba0808" formatted="false">"Bu, iş akışlarının yapabileceklerini değiştirmez: onayları Güvenlik altında ayarlandığı gibi kalır."</string>
     <string name="l_bd7e5281a806" formatted="false">"Kamerayı Hermes'in gösterdiği koda doğrultun. Metin olarak gösterilen bir adrese dokunun."</string>
@@ -2175,11 +2175,11 @@
     <string name="l_c242e28b953c" formatted="false">"Onaylar ve güvenlik"</string>
     <string name="l_c27ab910edb6" formatted="false">"Arka plan incelemesi"</string>
     <string name="l_c27e0a87b152" formatted="false">"Güncellemeler denetlenemedi: %s"</string>
-    <string name="l_c2a0e7219f5e" formatted="false">"Conduit’i aç"</string>
+    <string name="l_c2a0e7219f5e" formatted="false">"CollaborativeIA’i aç"</string>
     <string name="l_c2a6e3eaf7b9" formatted="false">"Durdurma istendi."</string>
     <string name="l_c2a70544be54" formatted="false">"Henüz kategori yok."</string>
     <string name="l_c2c6abc1f6b0" formatted="false">"Resim kaydedildi ancak görünümü kaydedilmedi."</string>
-    <string name="l_c2da9ec2ab45" formatted="false">"Bu işlem tüm panellerin kayıtlı sohbet listelerini, konuşma kopyalarını, resimlerini, komut notlarını ve her ekranın en son gösterdiklerini siler. Hermes'te hiçbir şey değişmez ve Conduit bunları kullandıkça yeniden kaydeder; Hermes'in saklamadığı komut notları hariç."</string>
+    <string name="l_c2da9ec2ab45" formatted="false">"Bu işlem tüm panellerin kayıtlı sohbet listelerini, konuşma kopyalarını, resimlerini, komut notlarını ve her ekranın en son gösterdiklerini siler. Hermes'te hiçbir şey değişmez ve CollaborativeIA bunları kullandıkça yeniden kaydeder; Hermes'in saklamadığı komut notları hariç."</string>
     <string name="l_c2de18b8621c" formatted="false">"Davetin süresi doldu"</string>
     <string name="l_c2f9b7b4897f" formatted="false">"Bağlandı"</string>
     <string name="l_c30c6e4818e7" formatted="false">"Oda daveti"</string>
@@ -2223,7 +2223,7 @@
     <string name="l_c6b084f600ab" formatted="false">"Henüz araç yok"</string>
     <string name="l_c6ce5de260bc" formatted="false">"İstemi Kopyala"</string>
     <string name="l_c6f71d85aeaa" formatted="false">"Lider"</string>
-    <string name="l_c70aae04fcaa" formatted="false">"Bot Chat"</string>
+    <string name="l_c70aae04fcaa" formatted="false">"Agent Chat"</string>
     <string name="l_c7223629677f" formatted="false">"Hermes bir sorunla karşılaştı: %s. Hermes günlüklerini denetleyip yeniden deneyin."</string>
     <string name="l_c72770b89257" formatted="false">"Açıklama veya kişilik kaydedilmedi."</string>
     <string name="l_c74989991df8" formatted="false">"%s: Günün o saatinde bildirim yok"</string>
@@ -2265,9 +2265,9 @@
     <string name="l_ca2414298ccb" formatted="false">"Kendi ajanlarını başlatabilen devredilen ajan katmanı sayısı. 1, devredilen ajanların başlatamayacağı anlamına gelir."</string>
     <string name="l_ca3ce8f32f77" formatted="false">"Uygulama ara"</string>
     <string name="l_ca4a7357765b" formatted="false">"Ses için ilgilenmeniz gerekiyor"</string>
-    <string name="l_ca4de936f623" formatted="false">"Conduit panel adresini ve panelin giriş yöntemini denetleyecek; kullanıcı adı ve parolayı yalnızca girdiyseniz deneyecek. Hiçbir şey kaydedilmez ve Conduit henüz bağlanmaz — her şeyi İnceleme ekranında onaylayacaksınız."</string>
+    <string name="l_ca4de936f623" formatted="false">"CollaborativeIA panel adresini ve panelin giriş yöntemini denetleyecek; kullanıcı adı ve parolayı yalnızca girdiyseniz deneyecek. Hiçbir şey kaydedilmez ve CollaborativeIA henüz bağlanmaz — her şeyi İnceleme ekranında onaylayacaksınız."</string>
     <string name="l_ca7dec8eec42" formatted="false">"Pulse bir şey fark etti"</string>
-    <string name="l_ca8618d65111" formatted="false">"Conduit ve Hermes makinesi aynı ev veya yerel ağdaysa bunu kullanın."</string>
+    <string name="l_ca8618d65111" formatted="false">"CollaborativeIA ve Hermes makinesi aynı ev veya yerel ağdaysa bunu kullanın."</string>
     <string name="l_caa17a601878" formatted="false">"Duraklatıldı: ana makine yüklemeyi reddetti (%s)."</string>
     <string name="l_caaf33e7992b" formatted="false">"Kart üzerindeki ad (isteğe bağlı)"</string>
     <string name="l_cb0cb170d106" formatted="false">"Sunucu"</string>
@@ -2298,14 +2298,14 @@
     <string name="l_ccfd0406bc45" formatted="false">"Bu akış silinsin mi?"</string>
     <string name="l_cd3e9b3e4476" formatted="false">"Konumunuz"</string>
     <string name="l_cd79df1a2ee0" formatted="false">"Devredilen bir ajanın arka plan komutu bittiğinde veya izlediği şeyle eşleştiğinde sohbete bildir."</string>
-    <string name="l_cd9ed58faf5f" formatted="false">"Bir botun iş akışlarının çalışırken bildirdiklerini okur ve biri diğerini etkileyebilecekse botun Bot Chat'ine söyler."</string>
+    <string name="l_cd9ed58faf5f" formatted="false">"Bir botun iş akışlarının çalışırken bildirdiklerini okur ve biri diğerini etkileyebilecekse botun Agent Chat'ine söyler."</string>
     <string name="l_cdbbe5147945" formatted="false">"%1$s, başka kişilerin ajanlarının olduğu bir odanın onlarla paylaşabileceği %2$s MB'tan büyük."</string>
     <string name="l_cdd7bb2816b7" formatted="false">"Kurulum"</string>
     <string name="l_cde9afba0616" formatted="false">"Yeni anahtar oluştur"</string>
     <string name="l_ce012b3973aa" formatted="false">"%s daveti geri aldı"</string>
     <string name="l_ce96f49e6ed9" formatted="false">"Hermes bir anımsatıcı ekliyor"</string>
     <string name="l_ceacaaf529a3" formatted="false">"Hermes'ten"</string>
-    <string name="l_cec9e3725077" formatted="false">"Bu kod bir Conduit eşleme kodu değil."</string>
+    <string name="l_cec9e3725077" formatted="false">"Bu kod bir CollaborativeIA eşleme kodu değil."</string>
     <string name="l_ced7d4a794fd" formatted="false">"Düzenlemeye Devam Et"</string>
     <string name="l_cedb394bea65" formatted="false">"Metnin açık ve koyu modda okunabilir kalması için renginiz gerektiğinde ayarlanır."</string>
     <string name="l_cef2fe093b68" formatted="false">"Yeniden Dene"</string>
@@ -2317,7 +2317,7 @@
     <string name="l_cf765512cc6d" formatted="false">"Gönderiliyor…"</string>
     <string name="l_cf9b77061f7b" formatted="false">"Aç"</string>
     <string name="l_cfc853bf81c3" formatted="false">"Bağlantı kurduğunuz biri sizi bir odaya davet etti."</string>
-    <string name="l_cfcde694072f" formatted="false">"Conduit sunucuya ulaştı ancak sunucu bu cihazı reddetti. Bir proxy, güvenlik duvarı veya erişim listesi yalnızca bazı ağlara izin veriyorsa VPN'iniz, Tailscale ya da ev Wi-Fi'ınız gibi izin verilen bir ağdan bağlanın."</string>
+    <string name="l_cfcde694072f" formatted="false">"CollaborativeIA sunucuya ulaştı ancak sunucu bu cihazı reddetti. Bir proxy, güvenlik duvarı veya erişim listesi yalnızca bazı ağlara izin veriyorsa VPN'iniz, Tailscale ya da ev Wi-Fi'ınız gibi izin verilen bir ağdan bağlanın."</string>
     <string name="l_cfe1ada89606" formatted="false">"Anahtarlar başka bir yerde değişti. Şu anki ayarları gösteriyorlar; yeniden dene."</string>
     <string name="l_cfea419c3b4e" formatted="false">"Uygula"</string>
     <string name="l_cfece1a3ac07" formatted="false">"Henüz iş yok"</string>
@@ -2360,7 +2360,7 @@
     <string name="l_d2fc73ff49a6" formatted="false">"Panonun proje dizinini devralmak için boş bırakın."</string>
     <string name="l_d323c9b6ca37" formatted="false">"Telefon araması gibi çalsın"</string>
     <string name="l_d325fcd91938" formatted="false">"Sıraya al"</string>
-    <string name="l_d32f82b5edf7" formatted="false">"Conduit'in bakım güncellemelerini Hermes'e göre mi göstereceğini, her zaman mı göstereceğini yoksa hiç mi göstermeyeceğini seçin."</string>
+    <string name="l_d32f82b5edf7" formatted="false">"CollaborativeIA'in bakım güncellemelerini Hermes'e göre mi göstereceğini, her zaman mı göstereceğini yoksa hiç mi göstermeyeceğini seçin."</string>
     <string name="l_d346d1872ebb" formatted="false">"Yanıtı ve arka plan işlemlerini durdur"</string>
     <string name="l_d34cc732a84c" formatted="false">"Bu onay başka bir yerde yanıtlandı."</string>
     <string name="l_d34d1bb4f934" formatted="false">"Ses sunucunuz henüz metin istemedi. Adresi ve anahtarı sunucuda ayarlayıp yeniden başlatın."</string>
@@ -2370,7 +2370,7 @@
     <string name="l_d37b0132e882" formatted="false">"ör. Skunkworks"</string>
     <string name="l_d3ba172374f9" formatted="false">"Modeller yüklenemedi."</string>
     <string name="l_d3f4cb898fbe" formatted="false">"Yeniden Adlandır"</string>
-    <string name="l_d3fac1457ad3" formatted="false">"Kamerayı Conduit’in bilgisayarınızda gösterdiği koda doğrultun."</string>
+    <string name="l_d3fac1457ad3" formatted="false">"Kamerayı CollaborativeIA’in bilgisayarınızda gösterdiği koda doğrultun."</string>
     <string name="l_d404968ea90b" formatted="false">"Orta"</string>
     <string name="l_d405ff78527c" formatted="false">"Hermes, bilgisayarında kurulu bir parola yöneticisini algılar. Ondan ilk kez bir girişe ihtiyaç duyduğunda kilidi açmanızı ister; Hermes'in belleğinde yalnızca yöneticinin oturumu kalır, ana parolanız asla kalmaz."</string>
     <string name="l_d420052d31cc" formatted="false">"Her…"</string>
@@ -2410,7 +2410,7 @@
     <string name="l_d7432cda8e62" formatted="false">"Posta kodu"</string>
     <string name="l_d74340399e2a" formatted="false">"Etkin profil"</string>
     <string name="l_d76d93ecc5d7" formatted="false">"Becerikli"</string>
-    <string name="l_d770442bc5c3" formatted="false">"Bu bot için henüz hazır bir model yok, bu yüzden kendini tanıtmadı. Botu düzenleyip bir model seç."</string>
+    <string name="l_d770442bc5c3" formatted="false">"Bu agent için henüz hazır bir model yok, bu yüzden kendini tanıtmadı. Botu düzenleyip bir model seç."</string>
     <string name="l_d77989c1e3c0" formatted="false">"Neden?"</string>
     <string name="l_d7916bdbafde" formatted="false">"Her %s saat %s"</string>
     <string name="l_d7a94960e34e" formatted="false">"Devretme derinliği"</string>
@@ -2443,7 +2443,7 @@
     <string name="l_d9cd377026b0" formatted="false">"%s: %s"</string>
     <string name="l_d9fb64e46192" formatted="false">"Reddedilemedi: %s"</string>
     <string name="l_da15692ca2d5" formatted="false">"Mikrofonun sesini aç"</string>
-    <string name="l_da166a112623" formatted="false">"Conduit bilgisayarınızda da var"</string>
+    <string name="l_da166a112623" formatted="false">"CollaborativeIA bilgisayarınızda da var"</string>
     <string name="l_da16e5ae58e1" formatted="false">"Okuma ve ekleme"</string>
     <string name="l_da24830f1f70" formatted="false">"Dün"</string>
     <string name="l_da33ddcb584a" formatted="false">"Öğretmen"</string>
@@ -2483,7 +2483,7 @@
     <string name="l_dd4e998b70e8" formatted="false">"Cloudflare İstemci Gizli Anahtarı"</string>
     <string name="l_dd7a517fe12c" formatted="false">"Kimlik bilgileri gerekli"</string>
     <string name="l_dd8a4502f45d" formatted="false">"“%s” kartlarının bildirim zamanı"</string>
-    <string name="l_dda067c949cb" formatted="false">"Hermes'ten bir ayarı değiştirmesini istediğinizde Conduit değişikliği gösterir ve onayınızı bekler."</string>
+    <string name="l_dda067c949cb" formatted="false">"Hermes'ten bir ayarı değiştirmesini istediğinizde CollaborativeIA değişikliği gösterir ve onayınızı bekler."</string>
     <string name="l_ddb64ed3b1df" formatted="false">"Dikte ile aynı"</string>
     <string name="l_de00d27f4bc5" formatted="false">"Geçersiz Qwen Live kimlik bilgisi."</string>
     <string name="l_de1ac042ae63" formatted="false">"Hermes'e soruluyor…"</string>
@@ -2517,7 +2517,7 @@
     <string name="l_e04b3b7089b5" formatted="false">"Zamanlanmış iş çalıştırmaları yüklenemedi: %s"</string>
     <string name="l_e06a33d6a57b" formatted="false">"En alta git"</string>
     <string name="l_e09212c7d3ea" formatted="false">"Beceriler"</string>
-    <string name="l_e0a5da8d7ac3" formatted="false">"Live aramalarını bu sunucunun kendi modeli yanıtlar, diğer tüm aramaların turlarını ise bu sunucuda Conduit eklentisi yürütür; bu yüzden sunucuda ayarlanacak bir şey yok."</string>
+    <string name="l_e0a5da8d7ac3" formatted="false">"Live aramalarını bu sunucunun kendi modeli yanıtlar, diğer tüm aramaların turlarını ise bu sunucuda CollaborativeIA eklentisi yürütür; bu yüzden sunucuda ayarlanacak bir şey yok."</string>
     <string name="l_e0aa7b10d29c" formatted="false">"Bu istek artık etkin değil."</string>
     <string name="l_e0aafffa028c" formatted="false">"Yanıtlandı"</string>
     <string name="l_e0bc10747e6a" formatted="false">"Pulse bunu gündeme getirdi: %s\n\nBuna hazırlanmama yardım et."</string>
@@ -2533,7 +2533,7 @@
     <string name="l_e1bf80114125" formatted="false">"Bundan önce öğrenilen her şey unutuldu"</string>
     <string name="l_e214b8a29923" formatted="false">"Belge"</string>
     <string name="l_e21602583ad0" formatted="false">"Devredilen ajan komut uyarıları"</string>
-    <string name="l_e235cb45b663" formatted="false">"Conduit bu sohbeti yeniden açamadı, bu yüzden hiçbir şey gönderilmedi. Sohbeti Conduit'te açıp tekrar deneyin."</string>
+    <string name="l_e235cb45b663" formatted="false">"CollaborativeIA bu sohbeti yeniden açamadı, bu yüzden hiçbir şey gönderilmedi. Sohbeti CollaborativeIA'te açıp tekrar deneyin."</string>
     <string name="l_e245c1092721" formatted="false">"Raporlar yüklenemedi"</string>
     <string name="l_e25c45d64396" formatted="false">"İlk aramadan önce sorar"</string>
     <string name="l_e25d89fd0695" formatted="false">"Sonraki tur için bir istemi sıraya al"</string>
@@ -2632,15 +2632,15 @@
     <string name="l_ead19fb822ee" formatted="false">"Ultra hızlı"</string>
     <string name="l_eafb556167bc" formatted="false">"Sesli okunuyor"</string>
     <string name="l_eb0c254ec917" formatted="false">"Bu sunucuda sudo yok. Kurulum komutunu sunucuda kendiniz çalıştırın."</string>
-    <string name="l_eb20ab3bfc04" formatted="false">"Conduit eklentisini güncelle"</string>
+    <string name="l_eb20ab3bfc04" formatted="false">"CollaborativeIA eklentisini güncelle"</string>
     <string name="l_eb28210f7a63" formatted="false">"Düz ws:// ev ağı ve Tailscale adreslerinde çalışır. İnternetteki bir sunucu wss:// gerektirir."</string>
     <string name="l_eb5c5fd780b9" formatted="false">"Konuşma sunucunuz Hermes'e sormadan yanıt verdi. Model adresi ile anahtarın Ayarlar &gt; Ses &gt; Local Live ile eşleştiğini denetleyin, sonra sunucuyu yeniden başlatın."</string>
     <string name="l_eb9a4bc1c0c1" formatted="false">"Tarih"</string>
-    <string name="l_eba4d104fa2a" formatted="false">"Conduit, Hermes'e zamanında ulaşamadı. Sohbette yanıtlamak için dokunun."</string>
+    <string name="l_eba4d104fa2a" formatted="false">"CollaborativeIA, Hermes'e zamanında ulaşamadı. Sohbette yanıtlamak için dokunun."</string>
     <string name="l_ebb560fedff4" formatted="false">"Pangolin, Traefik veya nginx gibi bir üstbilgiyi denetleyen ters proxy'ler için. Yalnızca bu sunucuya, HTTPS üzerinden gönderilir."</string>
     <string name="l_ebb617f368dc" formatted="false">"%s kaldırılsın mı?"</string>
     <string name="l_ebb7e14b1c9c" formatted="false">"Grup adı"</string>
-    <string name="l_ebd767809c05" formatted="false">"Sağlık verilerini paylaşmak için Hermes ana makinenizdeki Conduit eklentisini güncelleyin."</string>
+    <string name="l_ebd767809c05" formatted="false">"Sağlık verilerini paylaşmak için Hermes ana makinenizdeki CollaborativeIA eklentisini güncelleyin."</string>
     <string name="l_ebe9e51ee7ca" formatted="false">"Çok fazla deneme. Bir dakika bekleyip tekrar deneyin."</string>
     <string name="l_ebf9b78344e7" formatted="false">"Parçalı bulutlu"</string>
     <string name="l_ebff91eb0fc5" formatted="false">"Hermes bu modeli kullanmadan önce onay istiyor."</string>
@@ -2665,7 +2665,7 @@
     <string name="l_ed642ee377f9" formatted="false">"Parola yöneticileri"</string>
     <string name="l_ed73a79fbd35" formatted="false">"Kart numarasını girin."</string>
     <string name="l_ed7acbbe5b24" formatted="false">"Bu akış artık ana makinesinde yok."</string>
-    <string name="l_ed89630c4cb5" formatted="false">"Conduit, seçtiğiniz sağlık verilerini uçtan uca şifreli olarak %2$s üzerindeki %1$s profiline gönderir. Veriler hiçbir zaman Conduit'in bildirim aktarıcısından geçmez ve Conduit'in geliştiricisi bunları göremez."</string>
+    <string name="l_ed89630c4cb5" formatted="false">"CollaborativeIA, seçtiğiniz sağlık verilerini uçtan uca şifreli olarak %2$s üzerindeki %1$s profiline gönderir. Veriler hiçbir zaman CollaborativeIA'in bildirim aktarıcısından geçmez ve CollaborativeIA'in geliştiricisi bunları göremez."</string>
     <string name="l_ed9b6e3eb7af" formatted="false">"Yeniden Başlatmadan Sonra"</string>
     <string name="l_eda498e89212_one" formatted="false">"%s satırın tümünü göster"</string>
     <string name="l_eda498e89212_other" formatted="false">"%s satırın tümünü göster"</string>
@@ -2703,7 +2703,7 @@
     <string name="l_f0bfa63a41ed" formatted="false">"Uygulamalarını yönetmek için Hermes'e bağlan."</string>
     <string name="l_f0d34fcb855e" formatted="false">"Fotoğraf ayarlandı"</string>
     <string name="l_f0d8b2adf36b" formatted="false">"Son kullanıcı ve asistan alışverişini kaldır"</string>
-    <string name="l_f0e38fba35f3" formatted="false">"Bilgisayarınızdaki Conduit, Hermes oturum bilgilerini bu telefona, aradaki kimsenin okuyamayacağı şekilde mühürleyerek gönderebilir."</string>
+    <string name="l_f0e38fba35f3" formatted="false">"Bilgisayarınızdaki CollaborativeIA, Hermes oturum bilgilerini bu telefona, aradaki kimsenin okuyamayacağı şekilde mühürleyerek gönderebilir."</string>
     <string name="l_f0eb2b1f5ea4" formatted="false">"Görevler"</string>
     <string name="l_f1109d3dbc3c" formatted="false">"Son kullanım"</string>
     <string name="l_f154994af814" formatted="false">"Yanıtlamadan kapattınız"</string>
@@ -2712,10 +2712,10 @@
     <string name="l_f169a8ba960a" formatted="false">"Şablonlar"</string>
     <string name="l_f18d1683ef56" formatted="false">"%s değerinden düştü"</string>
     <string name="l_f1bb84b40649" formatted="false">"Önce en az kullanılanlar"</string>
-    <string name="l_f1de8beca8bc" formatted="false">"Conduit, Hermes panelinize ulaşamadı. Bu cihazın ağ bağlantısını ve panelin çalıştığını denetleyin."</string>
+    <string name="l_f1de8beca8bc" formatted="false">"CollaborativeIA, Hermes panelinize ulaşamadı. Bu cihazın ağ bağlantısını ve panelin çalıştığını denetleyin."</string>
     <string name="l_f2151bf6f4c1" formatted="false">"Bellek, sıkıştırma ve alt ajanlar"</string>
-    <string name="l_f226bef92420" formatted="false">"Conduit'te incelemek için dokunun."</string>
-    <string name="l_f25178a76077" formatted="false">"Duraklatıldı: Takviminizi ve iPhone durumunuzu paylaşmak için bu ana makinedeki Conduit eklentisini güncelleyin."</string>
+    <string name="l_f226bef92420" formatted="false">"CollaborativeIA'te incelemek için dokunun."</string>
+    <string name="l_f25178a76077" formatted="false">"Duraklatıldı: Takviminizi ve iPhone durumunuzu paylaşmak için bu ana makinedeki CollaborativeIA eklentisini güncelleyin."</string>
     <string name="l_f264604373df" formatted="false">"Arka planda"</string>
     <string name="l_f27a59a10c21" formatted="false">"Kimin yanıtlayacağı seçilemedi, bu yüzden herkes yanıtlayacak."</string>
     <string name="l_f2aab6bb5bb7" formatted="false">"Ses sunucunuz yanıtı okuyamadı."</string>
@@ -2729,7 +2729,7 @@
     <string name="l_f341ad9a2b93" formatted="false">"Hatırla"</string>
     <string name="l_f3624da2d495" formatted="false">"Odanın ayarları değişti."</string>
     <string name="l_f3711784577f" formatted="false">"giriş yöntemi seçimi"</string>
-    <string name="l_f386ee535d29" formatted="false">"Bu panel tarayıcıda giriş kullanır. Giriş ekranına döndüğünüzde Conduit giriş sayfasını açar."</string>
+    <string name="l_f386ee535d29" formatted="false">"Bu panel tarayıcıda giriş kullanır. Giriş ekranına döndüğünüzde CollaborativeIA giriş sayfasını açar."</string>
     <string name="l_f39333badc61" formatted="false">"Bu profilin sınırları ve çalışma zamanı varsayılanları. Çoğu profilin bunları değiştirmesi gerekmez."</string>
     <string name="l_f39634c38877" formatted="false">"Onayladınız"</string>
     <string name="l_f397c331a5f1" formatted="false">"Görev kaydedildi, ancak gelişmiş ayarları kaydedilmedi: %s"</string>
@@ -2743,7 +2743,7 @@
     <string name="l_f4847a7718a7" formatted="false">"Sohbetine ulaştı"</string>
     <string name="l_f48b22222c23" formatted="false">"Bu cihaz kod tarayamıyor. Bunun yerine adresi yazın veya yapıştırın."</string>
     <string name="l_f4c61aa67290" formatted="false">"Dikte için mikrofon ve konuşma tanıma erişimi gerekir. Bunlara Ayarlar'dan izin verebilirsiniz."</string>
-    <string name="l_f4d1e555da57" formatted="false">"%1$s araması sırasında Conduit mikrofon sesinizi, dökümü ve Hermes’in eklediği bağlamı ve araç sonuçlarını %2$s şirketine gönderir. Onların koşulları ve gizlilik politikası geçerlidir."</string>
+    <string name="l_f4d1e555da57" formatted="false">"%1$s araması sırasında CollaborativeIA mikrofon sesinizi, dökümü ve Hermes’in eklediği bağlamı ve araç sonuçlarını %2$s şirketine gönderir. Onların koşulları ve gizlilik politikası geçerlidir."</string>
     <string name="l_f4e2c47048f1" formatted="false">"Bağlantınızı test edin, sorunlarını giderin veya değiştirin"</string>
     <string name="l_f50ef880a65e" formatted="false">"Terminal arka ucu Singularity olduğunda kullanılan imaj."</string>
     <string name="l_f53cfc74c3e1" formatted="false">"Proxy'nizin kullandığı herhangi bir yol öneki."</string>
@@ -2755,7 +2755,7 @@
     <string name="l_f5c00d81dc28" formatted="false">"Fotoğraf veya video çekmek için kamera erişimi gerekir. Ayarlar’dan izin verebilirsiniz."</string>
     <string name="l_f5c8d04f7345" formatted="false">"Devredilen bir ajanın kendi ajanlarını başlatıp koordine etmesine izin verin (yukarıdaki derinliğe kadar)."</string>
     <string name="l_f5d332a557db" formatted="false">"\"Her sohbette göster\", Hermes'in düşünmesini her sohbette gösterir. \"İstendiğinde\" onu gizler; bir adım dizisinin menüsünde ve bir yanıtın ⋯ menüsünde \"Düşünmeyi göster\" kalır. \"Kapalı\" her yerde gizler."</string>
-    <string name="l_f5d8e220d146" formatted="false">"Conduit sizden ham bir genel bağlantı noktası açmanızı, güvenlik duvarı kuralları oluşturmanızı veya sertifika denetimlerini atlamanızı istemez."</string>
+    <string name="l_f5d8e220d146" formatted="false">"CollaborativeIA sizden ham bir genel bağlantı noktası açmanızı, güvenlik duvarı kuralları oluşturmanızı veya sertifika denetimlerini atlamanızı istemez."</string>
     <string name="l_f673e54ed40e" formatted="false">"Qwen Live bağlantıyı reddetti: %s"</string>
     <string name="l_f6848cde484b" formatted="false">"Seni bekliyor. Yanıtlamak için sohbeti aç."</string>
     <string name="l_f695225272e0" formatted="false">"Qwen Live bu Hermes sunucusunda kullanılamıyor: %s"</string>
@@ -2780,17 +2780,17 @@
     <string name="l_f8a97c7d230f" formatted="false">"pencere dolu"</string>
     <string name="l_f8ca9098aaeb" formatted="false">"Hermes bir kişiyi değiştirmek istiyor"</string>
     <string name="l_f8f8163dcf4b" formatted="false">"Geçerli oturum durumunu göster"</string>
-    <string name="l_f90ae3d712f7" formatted="false">"Conduit şu anda Hermes'e bağlı değil. Kendiliğinden yeniden bağlanır; biraz sonra yeniden deneyin."</string>
+    <string name="l_f90ae3d712f7" formatted="false">"CollaborativeIA şu anda Hermes'e bağlı değil. Kendiliğinden yeniden bağlanır; biraz sonra yeniden deneyin."</string>
     <string name="l_f9197b55df13" formatted="false">"Bu fotoğraf hakkında soruluyor"</string>
     <string name="l_f922f483c919" formatted="false">"Bu hesabın bağlantısı kesilsin mi?"</string>
-    <string name="l_f92607d1cefd" formatted="false">"Conduit, Tailscale'i asla yüklemez veya yapılandırmaz ve bir adres ya da bağlantı noktası varsaymaz — ne kullanacağınızı Hermes söyler."</string>
+    <string name="l_f92607d1cefd" formatted="false">"CollaborativeIA, Tailscale'i asla yüklemez veya yapılandırmaz ve bir adres ya da bağlantı noktası varsaymaz — ne kullanacağınızı Hermes söyler."</string>
     <string name="l_f92e7fa78a7e" formatted="false">"Raporları tam olarak aç"</string>
     <string name="l_f9312169efb2" formatted="false">"Sabitlenmiş"</string>
     <string name="l_f94225dae379" formatted="false">"Kimlik belgeleri"</string>
     <string name="l_f9442961fd8c" formatted="false">"Bir süredir kimsenin dokunmadığı sohbetleri arşivler. Sabitlenmiş sohbetler kalır ve hiçbir şey silinmez."</string>
-    <string name="l_f9504a1a3370" formatted="false">"Yeni Bot"</string>
-    <string name="l_f9765235a857" formatted="false">"Bot Sohbetiyle Aynı"</string>
-    <string name="l_f98f1e90a700" formatted="false">"Conduit bu görüntüyü okuyamadı. Hermes'e Ekranı Sor için bir ekran görüntüsü veya başka bir görüntü gerekir."</string>
+    <string name="l_f9504a1a3370" formatted="false">"Yeni Agent"</string>
+    <string name="l_f9765235a857" formatted="false">"Agent Sohbetiyle Aynı"</string>
+    <string name="l_f98f1e90a700" formatted="false">"CollaborativeIA bu görüntüyü okuyamadı. Hermes'e Ekranı Sor için bir ekran görüntüsü veya başka bir görüntü gerekir."</string>
     <string name="l_f9a0ebd4c8a8" formatted="false">"Oturum Yok"</string>
     <string name="l_f9cf0fb32204" formatted="false">"Hermes'ten HTTPS adresinizi doğrulamasını isteyin"</string>
     <string name="l_f9d504bc5c82" formatted="false">"Bu sohbetteki dosyalar, sayfalar ve bağlantılar Hermes sohbeti kaydettiğinde burada görünür."</string>
@@ -2820,7 +2820,7 @@
     <string name="l_fbe3c91cce47_one" formatted="false">"Dokunmadığınız %s bildirimden sonra"</string>
     <string name="l_fbe3c91cce47_other" formatted="false">"Dokunmadığınız %s bildirimden sonra"</string>
     <string name="l_fbff21361afe" formatted="false">"Ayrıca: %s"</string>
-    <string name="l_fc14dc3255b8" formatted="false">"%s her şeyi Bot Sohbeti’nde kendisi yapar. Zaten çalışan işler sürer."</string>
+    <string name="l_fc14dc3255b8" formatted="false">"%s her şeyi Agent Sohbeti’nde kendisi yapar. Zaten çalışan işler sürer."</string>
     <string name="l_fc1526abf2f0" formatted="false">"Gemini Live bu Hermes sunucusunda kullanılamıyor."</string>
     <string name="l_fc25b103d7c5" formatted="false">"Eşleşen bağlayıcı yok"</string>
     <string name="l_fc356cd01600" formatted="false">"Konuşmanız sohbette de devam eder. Kapat, bu sesli oturumu sonlandırır."</string>
@@ -2852,7 +2852,7 @@
     <string name="l_feb5bead8e90_other" formatted="false">"%s kaldı"</string>
     <string name="l_feb6253f94e6" formatted="false">"Panel bağlantı noktasını biliyorsunuz."</string>
     <string name="l_febf99538481" formatted="false">"%s şunu buldu"</string>
-    <string name="l_fef65d00fb30" formatted="false">"Sistem tarayıcısı üzerinden giriş, Authorization üstbilgisini kendisi kullanır; bu yüzden bu üstbilgi o isteklerde yer almaz. Bu üstbilgiye ihtiyaç duyan bir proxy’nin arkasında parolayla giriş yapın ya da Hermes ana makinesinde HERMES_DASHBOARD_SESSION_TOKEN ayarlayın; Conduit bunun yerine o belirteci sorar."</string>
+    <string name="l_fef65d00fb30" formatted="false">"Sistem tarayıcısı üzerinden giriş, Authorization üstbilgisini kendisi kullanır; bu yüzden bu üstbilgi o isteklerde yer almaz. Bu üstbilgiye ihtiyaç duyan bir proxy’nin arkasında parolayla giriş yapın ya da Hermes ana makinesinde HERMES_DASHBOARD_SESSION_TOKEN ayarlayın; CollaborativeIA bunun yerine o belirteci sorar."</string>
     <string name="l_feff708248d9" formatted="false">"Bir Botu Ara"</string>
     <string name="l_ff1937b7c565" formatted="false">"%s profili"</string>
     <string name="l_ff4fc0276e96" formatted="false">"Profil"</string>

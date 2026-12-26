@@ -26,11 +26,11 @@ enum class NotificationDetail(private val titleEn: String, private val captionEn
     Generic("Generic", "Notifications say only what happened, like “Response ready”."),
     ChatNames(
         "Chat names",
-        "Notifications name the chat, project, scheduled job or workstream they come from, and the bot, without what Hermes said.",
+        "Notifications name the chat, project, scheduled job or workstream they come from, and the agent, without what Hermes said.",
     ),
     Previews(
         "Full previews",
-        "Notifications name the chat, project, scheduled job or workstream they come from, and the bot, and show what Hermes said. An approval shows its command, so you can approve it from the notification.",
+        "Notifications name the chat, project, scheduled job or workstream they come from, and the agent, and show what Hermes said. An approval shows its command, so you can approve it from the notification.",
     ),;
     val title: String get() = tr(titleEn)
     val caption: String get() = tr(captionEn)

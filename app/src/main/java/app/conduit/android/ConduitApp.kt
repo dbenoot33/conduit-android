@@ -172,7 +172,7 @@ class ConduitApp : Application() {
             store = store,
             http = client(access),
             scope = scope,
-            log = { android.util.Log.i("Conduit", "kept: $it") },
+            log = { android.util.Log.i("CollaborativeIA", "kept: $it") },
             installationId = InstallationId.of(this),
             deviceName = android.os.Build.MODEL.orEmpty(),
             appVersion = appVersionName(),
@@ -659,7 +659,7 @@ class ConduitApp : Application() {
             store = credentialStore,
             http = httpClient,
             scope = appScope,
-            log = { android.util.Log.i("Conduit", it) },
+            log = { android.util.Log.i("CollaborativeIA", it) },
             // What Hermes hears this app can draw, as iOS tells it on connect
             // (AppState+PresentedScreens.swift:24): this install's id, the
             // phone's model (iOS sends the user's device name) and the version.

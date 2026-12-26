@@ -99,7 +99,7 @@ object RoomFiles {
 /** Why a room file didn't go (iOS `GroupRoomFilesClient.Failure`). */
 sealed class RoomFileFailure(message: String) : IOException(message) {
     class Unreadable(name: String) : RoomFileFailure(trf("Could not prepare %s for upload.", name))
-    class Malformed : RoomFileFailure(tr("The host's answer couldn't be read. Update the Conduit plugin and try again."))
+    class Malformed : RoomFileFailure(tr("The host's answer couldn't be read. Update the CollaborativeIA plugin and try again."))
     class NotConnected : RoomFileFailure(tr("Connect to Hermes to send files to this room."))
 }
 

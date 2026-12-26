@@ -92,7 +92,7 @@ class FirebaseMessagingToken(
         private const val NO_FIREBASE_MESSAGE =
             "Notifications need Firebase in this build, and it doesn't have a google-services.json. Install a build that does."
         private const val TOKEN_FAILED_MESSAGE =
-            "Conduit couldn't get this phone's notification token. Check Google Play services and this device's network connection, then try again."
+            "CollaborativeIA couldn't get this phone's notification token. Check Google Play services and this device's network connection, then try again."
 
         // Failed or cancelled Tasks throw on getResult(); read only after success.
         fun resolveTokenTask(

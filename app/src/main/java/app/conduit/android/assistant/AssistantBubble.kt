@@ -74,7 +74,7 @@ internal class AssistantBubble(
             fresh.setFace(picture() ?: monogram(look.name) ?: appIcon())
             place(fresh)
             runCatching { windows.addView(fresh, fresh.params) }
-                .onFailure { Log.w("Conduit", "no assistant bubble: ${it.javaClass.simpleName}"); return }
+                .onFailure { Log.w("CollaborativeIA", "no assistant bubble: ${it.javaClass.simpleName}"); return }
             view = fresh
         }
         shown.show(look)
@@ -127,7 +127,7 @@ internal class AssistantBubble(
     private fun overlayParams(width: Int, height: Int, extraFlags: Int = 0) = WindowManager.LayoutParams(
         width, height, WindowManager.LayoutParams.TYPE_APPLICATION_OVERLAY,
         WindowManager.LayoutParams.FLAG_NOT_FOCUSABLE or extraFlags, PixelFormat.TRANSLUCENT,
-    ).apply { title = "Conduit assistant" }
+    ).apply { title = "CollaborativeIA assistant" }
 
     /** The bot's first letter, for one without a picture; null when the name has none. */
     private fun monogram(name: String): Bitmap? {

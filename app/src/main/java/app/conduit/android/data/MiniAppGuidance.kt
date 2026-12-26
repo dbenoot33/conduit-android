@@ -15,7 +15,7 @@ import app.conduit.android.proto.Role
 object MiniAppGuidance {
     internal const val HEADER = "\n\n[[Conduit mini app guide v1, for the agent; hidden from the user]]\n"
     internal const val END = "\n[[/Conduit mini app guide]]"
-    private const val BODY_START = "Conduit (the user's Android app) can turn your reply into a mini app:"
+    private const val BODY_START = "CollaborativeIA (the user's Android app) can turn your reply into a mini app:"
     private const val MAX_LISTED_APPS = 8
 
     /** The apps saved for a dashboard; set by [app.conduit.android.ConduitApp] (no Context in the view model). */

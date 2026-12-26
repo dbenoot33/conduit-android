@@ -12,7 +12,7 @@
     <string name="l_00403b5080a3" formatted="false">"Gemini Live 憑證留在你的 Hermes 伺服器上，伺服器會為每通通話鑄造短期權杖。金鑰絕不會到達這支手機。"</string>
     <string name="l_004fe838fee9" formatted="false">"儀表板登入已過期或不允許此操作，因此 Hermes 拒絕了此要求。請重新登入，然後再試一次。"</string>
     <string name="l_0066160dc521" formatted="false">"無法繼續排程工作：%s"</string>
-    <string name="l_007c43e9eea7" formatted="false">"沒有響鈴：此設定檔沒有配對的裝置，也沒有執行 Conduit 的電腦在等待它的來電。"</string>
+    <string name="l_007c43e9eea7" formatted="false">"沒有響鈴：此設定檔沒有配對的裝置，也沒有執行 CollaborativeIA 的電腦在等待它的來電。"</string>
     <string name="l_0084e8faecb6" formatted="false">"已收合"</string>
     <string name="l_008afff0dc58" formatted="false">"其他人接管了螢幕控制。"</string>
     <string name="l_009bf6b90cde" formatted="false">"新聊天"</string>
@@ -21,7 +21,7 @@
     <string name="l_00a8d74fc442" formatted="false">"Firebase Cloud Messaging 與你的推播中繼器已就緒。"</string>
     <string name="l_00b463b5016f" formatted="false">"尚無連接器"</string>
     <string name="l_00ca39f94dce" formatted="false">"正在使用機器人螢幕"</string>
-    <string name="l_00e24c3eb806" formatted="false">"該設定檔位於另一個 Hermes 儀表板上。請先在 Conduit 中切換到它，然後再執行一次。"</string>
+    <string name="l_00e24c3eb806" formatted="false">"該設定檔位於另一個 Hermes 儀表板上。請先在 CollaborativeIA 中切換到它，然後再執行一次。"</string>
     <string name="l_00fa4519c9b6" formatted="false">"Pulse 在寫訊息給你之前，可以查看你的行事曆、提醒事項、聯絡人和鬧鐘，在地圖中查詢地點，並在追蹤某個承諾時搜尋網路。它從不更改你手機上的任何內容。"</string>
     <string name="l_0121d0993be6" formatted="false">"機器人的螢幕需要在 Linux 主機上執行較新版本的 Hermes。"</string>
     <string name="l_01373e9208b8" formatted="false">"取消鬧鐘"</string>
@@ -39,7 +39,7 @@
     <string name="l_0231ebddd908" formatted="false">"還沒有儲存任何內容。你不必新增：Hermes 第一次需要登入資訊時會詢問你。如需事先填寫，請使用「新增」。"</string>
     <string name="l_023726754e0b" formatted="false">"已連線到你的語音伺服器。"</string>
     <string name="l_02375ffd52f6" formatted="false">"無法執行排程工作：%s"</string>
-    <string name="l_0254237e0466" formatted="false">"請更新 Hermes 主機上的 Conduit 外掛程式以記錄事件。此事件已保留在手機上，更新後會傳送。"</string>
+    <string name="l_0254237e0466" formatted="false">"請更新 Hermes 主機上的 CollaborativeIA 外掛程式以記錄事件。此事件已保留在手機上，更新後會傳送。"</string>
     <string name="l_027cc15a004b" formatted="false">"無法載入此群組聊天：%s"</string>
     <string name="l_029d918e8922" formatted="false">"預設（%s）"</string>
     <string name="l_02ad59e77cd2" formatted="false">"全新設定檔"</string>
@@ -67,7 +67,7 @@
     <string name="l_044b852f30b6" formatted="false">"顯示密碼"</string>
     <string name="l_04512cb42b3e" formatted="false">"%s 會留意每個工作流程的發現和變更。當一個工作流程影響到另一個時，它會告訴你它的建議，並在啟動、停止或調整工作方向前先詢問你。"</string>
     <string name="l_047d80f66d5a" formatted="false">"UnifiedPush 分發器"</string>
-    <string name="l_0498412d1361" formatted="false">"Conduit 將停止傳送健康資料。也要刪除主機已保存的資料嗎？"</string>
+    <string name="l_0498412d1361" formatted="false">"CollaborativeIA 將停止傳送健康資料。也要刪除主機已保存的資料嗎？"</string>
     <string name="l_04a76bce9eba" formatted="false">"這支手機的聲音無法朗讀該內容。"</string>
     <string name="l_04ab6eeeb865" formatted="false">"沒有符合的技能"</string>
     <string name="l_04b7b26c8ca2" formatted="false">"危急"</string>
@@ -123,8 +123,8 @@
     <string name="l_08a139a9bf51" formatted="false">"執行前不詢問"</string>
     <string name="l_08cdfcd5e675" formatted="false">"打電話給你"</string>
     <string name="l_08de98d81472" formatted="false">"麥克風已暫停"</string>
-    <string name="l_08e86860d654" formatted="false">"Conduit 預測"</string>
-    <string name="l_08ec71b3c46c" formatted="false">"Conduit 無法開始通話。請再試一次。"</string>
+    <string name="l_08e86860d654" formatted="false">"CollaborativeIA 預測"</string>
+    <string name="l_08ec71b3c46c" formatted="false">"CollaborativeIA 無法開始通話。請再試一次。"</string>
     <string name="l_090ec5f560fc" formatted="false">"任務"</string>
     <string name="l_0911cce79bf0" formatted="false">"標示為已完成"</string>
     <string name="l_091bd72f5876" formatted="false">"截止日期"</string>
@@ -138,7 +138,7 @@
     <string name="l_0998613233b9" formatted="false">"Hermes 到達了這個登入頁面,但沒有它的登入資訊。登入資訊會加密儲存在 Hermes 執行的地方並填入頁面;模型永遠看不到密碼。"</string>
     <string name="l_099c2a49b1f5" formatted="false">"%s MB"</string>
     <string name="l_09b781f2fe03" formatted="false">"誰能找到你的機器人擁有的內容"</string>
-    <string name="l_09bcfa7a300d" formatted="false">"快速通道的位址在重啟後會改變，而且任何人找到它都能試著登入，請保持主控台密碼夠強。自有網域的命名通道（可再加上 Cloudflare Access）更穩定。Conduit 本身不會對外公開你的電腦；通道是在 Hermes 電腦上運行的。"</string>
+    <string name="l_09bcfa7a300d" formatted="false">"快速通道的位址在重啟後會改變，而且任何人找到它都能試著登入，請保持主控台密碼夠強。自有網域的命名通道（可再加上 Cloudflare Access）更穩定。CollaborativeIA 本身不會對外公開你的電腦；通道是在 Hermes 電腦上運行的。"</string>
     <string name="l_09c1caa32452" formatted="false">"仍要使用"</string>
     <string name="l_09c9c7e5ed0f" formatted="false">"Firebase 傳送者 ID"</string>
     <string name="l_09ca55ca52d2" formatted="false">"分享"</string>
@@ -164,7 +164,7 @@
     <string name="l_0af9d1d9d310" formatted="false">"%s 位於 %s"</string>
     <string name="l_0b081a8ef476" formatted="false">"免費使用"</string>
     <string name="l_0b09326eddde" formatted="false">"正在通話，所以截圖在目前的設定檔中，而不是捷徑要求的那個。"</string>
-    <string name="l_0b1580469d34" formatted="false">"Conduit 在傳送前已逾時。未傳送任何內容，請再試一次。"</string>
+    <string name="l_0b1580469d34" formatted="false">"CollaborativeIA 在傳送前已逾時。未傳送任何內容，請再試一次。"</string>
     <string name="l_0b1d6c0b1a56" formatted="false">"正在準備…"</string>
     <string name="l_0b58a99403fd" formatted="false">"通知已關閉"</string>
     <string name="l_0b5c2e93ebcf" formatted="false">"工作流程會像這個機器人在 Hermes 中的聊天一樣要求核准。"</string>
@@ -198,7 +198,7 @@
     <string name="l_0d5970601d13" formatted="false">"安裝 %s"</string>
     <string name="l_0d9d0df1102b" formatted="false">"需要你處理"</string>
     <string name="l_0db3b071497f" formatted="false">"心肺功能（VO2 max）"</string>
-    <string name="l_0db80c25cc40" formatted="false">"Conduit 已連上伺服器，但其 TLS 憑證並非為此位址簽發。請使用憑證列出的名稱或 IP 位址連線，或將此位址加入憑證。"</string>
+    <string name="l_0db80c25cc40" formatted="false">"CollaborativeIA 已連上伺服器，但其 TLS 憑證並非為此位址簽發。請使用憑證列出的名稱或 IP 位址連線，或將此位址加入憑證。"</string>
     <string name="l_0dc3807292e2" formatted="false">"所有即時頁面"</string>
     <string name="l_0dd1383a0b6d" formatted="false">"這會從 Hermes 移除「%s」。其資料夾、檔案和對話都會保留。"</string>
     <string name="l_0ddc476fd94b" formatted="false">"無法讀取 Hermes 的來電設定。"</string>
@@ -213,15 +213,15 @@
     <string name="l_0e3121bc5f06" formatted="false">"較長"</string>
     <string name="l_0e5ae727ba97" formatted="false">"對話標題"</string>
     <string name="l_0e806ddf6580" formatted="false">"你的表情回應未儲存。%s"</string>
-    <string name="l_0e8731308d72" formatted="false">"Conduit 開啟時，你的指紋、臉部或螢幕鎖定會解鎖已保存的登入。"</string>
+    <string name="l_0e8731308d72" formatted="false">"CollaborativeIA 開啟時，你的指紋、臉部或螢幕鎖定會解鎖已保存的登入。"</string>
     <string name="l_0ea5e4bc8a79" formatted="false">"終端機後端為 Docker 時使用的映像檔。"</string>
     <string name="l_0ec0533bc512" formatted="false">"需要輸入"</string>
     <string name="l_0f0973483d91" formatted="false">"靜音"</string>
     <string name="l_0f12d53a010b" formatted="false">"無法載入技能、工具或 MCP 伺服器。"</string>
     <string name="l_0f14985f9579" formatted="false">"%s 可能影響 %s"</string>
-    <string name="l_0f2716302863" formatted="false">"即時頁面需要 Hermes 主機上更新的 Conduit 外掛。"</string>
+    <string name="l_0f2716302863" formatted="false">"即時頁面需要 Hermes 主機上更新的 CollaborativeIA 外掛。"</string>
     <string name="l_0f2bd6372af1" formatted="false">"自 %1$s 起 · %2$s"</string>
-    <string name="l_0f3799e4f23d" formatted="false">"已暫停：請重新登入此儀表板。打開 Conduit 後，分享會補上未傳送的資料。"</string>
+    <string name="l_0f3799e4f23d" formatted="false">"已暫停：請重新登入此儀表板。打開 CollaborativeIA 後，分享會補上未傳送的資料。"</string>
     <string name="l_0f509c8bc4f6" formatted="false">"Hermes 需要你同意才能繼續：%s。說「是」允許這一次，或說「不」。"</string>
     <string name="l_0f53911eaa4e" formatted="false">"我已經知道了"</string>
     <string name="l_0f6afd173e88" formatted="false">"補全新 Kanban 工作的詳細資料。"</string>
@@ -245,7 +245,7 @@
     <string name="l_10e0ab4c7b68" formatted="false">"· 需要批准"</string>
     <string name="l_10e144b35710" formatted="false">"停止循環"</string>
     <string name="l_10eeedd1ae22" formatted="false">"這是在我的聊天「%1$s」裡提到的（工作階段 %2$s）。如需更多當時的內容，請去那裡查看。"</string>
-    <string name="l_10f19ca8e968" formatted="false">"Conduit 無法在 Hermes 上確認該聊天，因此未傳送任何內容。請再試一次。"</string>
+    <string name="l_10f19ca8e968" formatted="false">"CollaborativeIA 無法在 Hermes 上確認該聊天，因此未傳送任何內容。請再試一次。"</string>
     <string name="l_1105f64ce0f5" formatted="false">"其他儀表板"</string>
     <string name="l_1120986f4553" formatted="false">"無法建立更新快取目錄"</string>
     <string name="l_114f63780c16" formatted="false">"擱置（不會執行）"</string>
@@ -300,7 +300,7 @@
     <string name="l_14a15542b86e" formatted="false">"此檔案已不在你的 Hermes 主機上。"</string>
     <string name="l_14be139366e2" formatted="false">"你的 Hermes 主機"</string>
     <string name="l_14cbfebd070b_other" formatted="false">"在 %s 個房間中"</string>
-    <string name="l_14d4e5c3ff1a" formatted="false">"版本 %s 已下載並驗證。請在 Android 設定中為 Conduit 啟用「允許來自此來源」，以完成安裝。"</string>
+    <string name="l_14d4e5c3ff1a" formatted="false">"版本 %s 已下載並驗證。請在 Android 設定中為 CollaborativeIA 啟用「允許來自此來源」，以完成安裝。"</string>
     <string name="l_14ea6bd176be" formatted="false">"刪除此事件"</string>
     <string name="l_14ecb8434668" formatted="false">"其餘內容在你的螢幕上。"</string>
     <string name="l_150724929f48" formatted="false">"私人區域網路 IP 位址"</string>
@@ -338,7 +338,7 @@
     <string name="l_171723ac5dbc" formatted="false">"選擇登入方式"</string>
     <string name="l_172aea0f66ed_other" formatted="false">"%s 位成員"</string>
     <string name="l_173b2eaf25c7" formatted="false">"這會從 Hermes 移除 %s，它將不再執行。以往執行的聊天會保留。"</string>
-    <string name="l_174efe336cb7" formatted="false">"已暫停：請再次登入這個主控台。你開啟 Conduit 後，健康資料會再次傳送。"</string>
+    <string name="l_174efe336cb7" formatted="false">"已暫停：請再次登入這個主控台。你開啟 CollaborativeIA 後，健康資料會再次傳送。"</string>
     <string name="l_1759be7d1ee5" formatted="false">"未核准"</string>
     <string name="l_175e35b3743e" formatted="false">"端點已啟用"</string>
     <string name="l_17657ca0c0d4" formatted="false">"名稱或顏色未儲存。"</string>
@@ -379,7 +379,7 @@
     <string name="l_19adc47be34b" formatted="false">"資料夾"</string>
     <string name="l_19b941598861" formatted="false">"每小時第 %s 分鐘"</string>
     <string name="l_19bd8b599a9d" formatted="false">"此卡片的程式碼已停止，因此按收到時的樣子顯示。"</string>
-    <string name="l_19c9afeb4907" formatted="false">"在家中使用 Conduit，且與 Hermes 電腦位於同一個網路？請選擇「我和 Hermes 在同一個網路上」。"</string>
+    <string name="l_19c9afeb4907" formatted="false">"在家中使用 CollaborativeIA，且與 Hermes 電腦位於同一個網路？請選擇「我和 Hermes 在同一個網路上」。"</string>
     <string name="l_19cce7d86ab3" formatted="false">"這個 App 不提供工具。"</string>
     <string name="l_19d568426860" formatted="false">"%s：晚上不發通知"</string>
     <string name="l_19da0059b988" formatted="false">"刪除 %s 上的位置資料"</string>
@@ -439,7 +439,7 @@
     <string name="l_1e138bf814eb" formatted="false">"自動更新"</string>
     <string name="l_1e4b52317e40" formatted="false">"你的 Hermes 伺服器用來發聲及朗讀回覆的聲音。當改用此手機發聲時，會使用 Android 本身的聲音，此設定不影響該聲音。"</string>
     <string name="l_1e52c6aa2b18" formatted="false">"恢復循環"</string>
-    <string name="l_1e5c10ab599c" formatted="false">"請為 Conduit 準備好 Hermes 的網頁應用程式。如果 Hermes 的閘道已經在提供它的網頁應用程式（config.yaml 中的 webapp.enabled），就用它。如果已經有獨立執行的 `hermes dashboard`，就繼續用它。否則請在閘道上開啟網頁應用程式，而不要另外啟動一個 `hermes dashboard`。確保它需要身分驗證，並在準備好後告訴我它使用哪個連接埠。不要停用身分驗證。"</string>
+    <string name="l_1e5c10ab599c" formatted="false">"請為 CollaborativeIA 準備好 Hermes 的網頁應用程式。如果 Hermes 的閘道已經在提供它的網頁應用程式（config.yaml 中的 webapp.enabled），就用它。如果已經有獨立執行的 `hermes dashboard`，就繼續用它。否則請在閘道上開啟網頁應用程式，而不要另外啟動一個 `hermes dashboard`。確保它需要身分驗證，並在準備好後告訴我它使用哪個連接埠。不要停用身分驗證。"</string>
     <string name="l_1ebb58147e38" formatted="false">"任務已完成"</string>
     <string name="l_1edcc940f9a3" formatted="false">"已詢問 %s"</string>
     <string name="l_1edd0e01f355_other" formatted="false">"還有 %s 項等待處理"</string>
@@ -474,7 +474,7 @@
     <string name="l_20677f93a0b9" formatted="false">"Qwen Live 請求失敗。請檢查模型、業務空間和配額。"</string>
     <string name="l_2067ad74d3e0" formatted="false">"代稱必須是 1 到 64 個小寫字母或數字，第一個字元之後可使用連字號或底線。"</string>
     <string name="l_20716e9262a7" formatted="false">"使用中"</string>
-    <string name="l_207330c5b99d" formatted="false">"已暫停：請重新登入此控制台。打開 Conduit 後會再次傳送位置。"</string>
+    <string name="l_207330c5b99d" formatted="false">"已暫停：請重新登入此控制台。打開 CollaborativeIA 後會再次傳送位置。"</string>
     <string name="l_207f8ed67257" formatted="false">"如果你拒接或錯過來電，下次你在該聊天中傳訊息時，Hermes 就會知道。"</string>
     <string name="l_20a32bc870bf" formatted="false">"飽和度"</string>
     <string name="l_20c0143ac2ee" formatted="false">"無法在此 Hermes 伺服器上使用 Grok Live。"</string>
@@ -489,7 +489,7 @@
     <string name="l_2181f599443f" formatted="false">"失敗中"</string>
     <string name="l_21850300fb85" formatted="false">"自動接聽"</string>
     <string name="l_218b76b78ede" formatted="false">"技能與擴充功能"</string>
-    <string name="l_21923cbe6568" formatted="false">"這裡沒有 Conduit 可以加入聊天的內容。"</string>
+    <string name="l_21923cbe6568" formatted="false">"這裡沒有 CollaborativeIA 可以加入聊天的內容。"</string>
     <string name="l_219f3bcc3900" formatted="false">"移到「%s」"</string>
     <string name="l_2210cbe5913b" formatted="false">"每天 %s"</string>
     <string name="l_221ca63005ea" formatted="false">"正在同步…"</string>
@@ -504,7 +504,7 @@
     <string name="l_22cbded621a1" formatted="false">"此事件早於 Hermes 保留的 30 天，因此未記錄。"</string>
     <string name="l_22e02947d7be" formatted="false">"儀表板認證資訊"</string>
     <string name="l_2302763846d4" formatted="false">"語音對話期間讓螢幕保持開啟"</string>
-    <string name="l_230f2c76d893" formatted="false">"在機器人有圖片之前顯示。它的顏色就是機器人在 Conduit 中的顏色。"</string>
+    <string name="l_230f2c76d893" formatted="false">"在機器人有圖片之前顯示。它的顏色就是機器人在 CollaborativeIA 中的顏色。"</string>
     <string name="l_23337a30c041" formatted="false">"連線到你的 Hermes 儀表板以查看已記錄的內容。"</string>
     <string name="l_233840374b17" formatted="false">"日期已更改"</string>
     <string name="l_23656da869ea" formatted="false">"開始引導式設定"</string>
@@ -559,7 +559,7 @@
     <string name="l_27a01d477203" formatted="false">"琥珀色"</string>
     <string name="l_27a74c8318b6" formatted="false">"技能中心更新"</string>
     <string name="l_27b03160d8db" formatted="false">"已保存，留空即可保留"</string>
-    <string name="l_27b42150e42a" formatted="false">"選擇 Conduit 介面使用的語言。語音、轉寫和供應商的語言設定不受影響。"</string>
+    <string name="l_27b42150e42a" formatted="false">"選擇 CollaborativeIA 介面使用的語言。語音、轉寫和供應商的語言設定不受影響。"</string>
     <string name="l_27bed13a88c6" formatted="false">"信號"</string>
     <string name="l_280576578484" formatted="false">"已重新連線到 Hermes。"</string>
     <string name="l_282097feb492" formatted="false">"Cloudflare 登入沒有完成，請再試一次。"</string>
@@ -592,7 +592,7 @@
     <string name="l_29c4ebb45106" formatted="false">"解散群組聊天"</string>
     <string name="l_29c5ff60169d" formatted="false">"新增地點"</string>
     <string name="l_29cd078c8acb" formatted="false">"Hermes 仍在處理你在此聊天中先前的請求。請在完成後再問一次。"</string>
-    <string name="l_29fbf39c8c62" formatted="false">"Hermes Conduit 會連線到由你（或你的助理）自行執行的 Hermes 儀表板。儀表板必須先啟動，Conduit 才能連上。"</string>
+    <string name="l_29fbf39c8c62" formatted="false">"Hermes CollaborativeIA 會連線到由你（或你的助理）自行執行的 Hermes 儀表板。儀表板必須先啟動，CollaborativeIA 才能連上。"</string>
     <string name="l_2a20c7503389" formatted="false">"對話"</string>
     <string name="l_2a343badeac3" formatted="false">"連續對話"</string>
     <string name="l_2a37335eebda" formatted="false">"心臟"</string>
@@ -622,7 +622,7 @@
     <string name="l_2b83a6d4a0b2" formatted="false">"帶預執行指令碼的代理"</string>
     <string name="l_2b884e0d61b4" formatted="false">"我和 Hermes 在同一個網路上"</string>
     <string name="l_2b9006411831" formatted="false">"向 Hermes 詢問憑證指紋"</string>
-    <string name="l_2bac3dd7a263" formatted="false">"Predictive 使用快速模型時，Conduit 中的建議回覆和草稿推測。"</string>
+    <string name="l_2bac3dd7a263" formatted="false">"Predictive 使用快速模型時，CollaborativeIA 中的建議回覆和草稿推測。"</string>
     <string name="l_2bcd86ebcdb0" formatted="false">"問題逾時"</string>
     <string name="l_2bce55299a07" formatted="false">"等待中：資料只會傳送到開啟分享時所用的儀表板。請切換回該儀表板以同步。"</string>
     <string name="l_2bd382248ebe" formatted="false">"已建立 %s，即 %s 的完整副本，但未複製其外觀。"</string>
@@ -631,7 +631,7 @@
     <string name="l_2c1ed103e8c6" formatted="false">"下載更新時已封鎖重新導向至不受信任的主機"</string>
     <string name="l_2c20899817a5" formatted="false">"直接 TLS"</string>
     <string name="l_2c3cafa4db3f" formatted="false">"檔案"</string>
-    <string name="l_2c3d680a580b" formatted="false">"Conduit"</string>
+    <string name="l_2c3d680a580b" formatted="false">"CollaborativeIA"</string>
     <string name="l_2c52af856ad5" formatted="false">"同時啟動的委派代理程式等待第一個開始回答的秒數，以共用其快取的提示詞。0 表示關閉。"</string>
     <string name="l_2c68736c5d8e" formatted="false">"另一項 Kanban 變更仍在儲存中。"</string>
     <string name="l_2c8b3ba8cd81" formatted="false">"休假安靜期"</string>
@@ -670,7 +670,7 @@
     <string name="l_2eb67a6d3ffe" formatted="false">"早上不發通知"</string>
     <string name="l_2eba6a03b89a" formatted="false">"取消釘選"</string>
     <string name="l_2ecb584e4dda" formatted="false">"瀏覽器登入已取消。"</string>
-    <string name="l_2edf5461af4b" formatted="false">"Hermes 沒有透過 ChatGPT 訂閱啟動 GPT-Live，因此 Conduit 沒有連線。"</string>
+    <string name="l_2edf5461af4b" formatted="false">"Hermes 沒有透過 ChatGPT 訂閱啟動 GPT-Live，因此 CollaborativeIA 沒有連線。"</string>
     <string name="l_2ee5e844882e" formatted="false">"這個 Hermes 沒有輔助模型欄位。"</string>
     <string name="l_2f077421dd1f" formatted="false">"即時頁面"</string>
     <string name="l_2f282dabaa38" formatted="false">"每位成員都應記住的事項"</string>
@@ -725,7 +725,7 @@
     <string name="l_32b349921c18" formatted="false">"已下載的更新檔案遺失或為空。"</string>
     <string name="l_32b8d54a489f" formatted="false">"主機未傳回金鑰。"</string>
     <string name="l_32c1432c0c3e" formatted="false">"儲存中繼器網址"</string>
-    <string name="l_32c83a5cf104" formatted="false">"請至少使用兩個字詞，例如「%s」。如果 Conduit 聽錯名稱，可以再加入一種拼法。"</string>
+    <string name="l_32c83a5cf104" formatted="false">"請至少使用兩個字詞，例如「%s」。如果 CollaborativeIA 聽錯名稱，可以再加入一種拼法。"</string>
     <string name="l_32c996ba80ec" formatted="false">"1 小時"</string>
     <string name="l_32d7fe4cc820" formatted="false">"打開群組聊天"</string>
     <string name="l_32e973b03be0" formatted="false">"Hermes 正在加入行程"</string>
@@ -768,7 +768,7 @@
     <string name="l_3587fb25480c" formatted="false">"刪除訂閱源⋯"</string>
     <string name="l_35c56cb4c1ee" formatted="false">"%1$s 邀請了你，請在 %2$s 前回覆"</string>
     <string name="l_35cba37b7868" formatted="false">"在任何聊天室或語音通話中提出：「測試完成時打電話給我。」工作完成後你的手機會響起，接聽就會開啟該聊天室。"</string>
-    <string name="l_35d83eb13d42" formatted="false">"無需輸入任何內容即可在 Windows 電腦或 Mac 上登入 Conduit。在電腦上打開 Conduit，選擇「與 iPhone 配對」，然後掃描顯示的條碼。"</string>
+    <string name="l_35d83eb13d42" formatted="false">"無需輸入任何內容即可在 Windows 電腦或 Mac 上登入 CollaborativeIA。在電腦上打開 CollaborativeIA，選擇「與 iPhone 配對」，然後掃描顯示的條碼。"</string>
     <string name="l_35e878d23050" formatted="false">"找不到這個機器人的聊天室，請再試一次。"</string>
     <string name="l_35f49dcfbfb2" formatted="false">"已傳送"</string>
     <string name="l_35fbb7ab67f7" formatted="false">"需要登入"</string>
@@ -843,7 +843,7 @@
     <string name="l_3b2eb5131055" formatted="false">"每天"</string>
     <string name="l_3b3b27278273" formatted="false">"來自 Hermes Index 的熱門技能。Hermes 會在安裝前掃描每個技能。"</string>
     <string name="l_3b4b291f0122" formatted="false">"協調工作"</string>
-    <string name="l_3b4d34ecd061" formatted="false">"該聊天位於另一個 Hermes 儀表板上。請先在 Conduit 中切換到它，然後再執行一次。"</string>
+    <string name="l_3b4d34ecd061" formatted="false">"該聊天位於另一個 Hermes 儀表板上。請先在 CollaborativeIA 中切換到它，然後再執行一次。"</string>
     <string name="l_3b4dfc971393" formatted="false">"處理中"</string>
     <string name="l_3b9ca3458567" formatted="false">"長回覆在記錄中的顯示方式。"</string>
     <string name="l_3bb6c0b4b0d7" formatted="false">"無法載入語音設定，因此無法儲存此變更。"</string>
@@ -879,7 +879,7 @@
     <string name="l_3db64d73bf4e" formatted="false">"Hermes 無法轉寫這段內容：%s"</string>
     <string name="l_3db85cf60035" formatted="false">"Hermes 有個問題要問你。"</string>
     <string name="l_3dcbecf2519e" formatted="false">"晨間簡報"</string>
-    <string name="l_3de95d8028a4" formatted="false">"Conduit 無法連線到 Hermes 主機上的收件匣。請稍後再試。"</string>
+    <string name="l_3de95d8028a4" formatted="false">"CollaborativeIA 無法連線到 Hermes 主機上的收件匣。請稍後再試。"</string>
     <string name="l_3e0113493e87" formatted="false">"經期追蹤"</string>
     <string name="l_3e06620b9e05" formatted="false">"Hermes"</string>
     <string name="l_3e0d4b36fa8c" formatted="false">"關閉後保留登入，但會隱藏 App 的工具。"</string>
@@ -907,11 +907,11 @@
     <string name="l_3fdfd082ddd8" formatted="false">"長按聊天即可將它釘選到最上方。"</string>
     <string name="l_3fdfdede01f7" formatted="false">"此聊天的檔案夾"</string>
     <string name="l_3fea948b49f8" formatted="false">"排程工作"</string>
-    <string name="l_3fec8f491f88" formatted="false">"Hermes 傳送了 Conduit 無法理解的 Kanban 回應。更新 Hermes 和 Conduit 通常可以解決此問題。"</string>
+    <string name="l_3fec8f491f88" formatted="false">"Hermes 傳送了 CollaborativeIA 無法理解的 Kanban 回應。更新 Hermes 和 CollaborativeIA 通常可以解決此問題。"</string>
     <string name="l_4029703e9194" formatted="false">"已暫停：%s"</string>
     <string name="l_402a93d1164b" formatted="false">"圓角方形"</string>
     <string name="l_40343dab3a33" formatted="false">"保留"</string>
-    <string name="l_4046f3bc0ca5" formatted="false">"Conduit 無法與儀表板建立安全連線。伺服器的 TLS 憑證可能設定有誤。"</string>
+    <string name="l_4046f3bc0ca5" formatted="false">"CollaborativeIA 無法與儀表板建立安全連線。伺服器的 TLS 憑證可能設定有誤。"</string>
     <string name="l_408620e7bf04" formatted="false">"Hermes 需要你的回覆才能繼續。"</string>
     <string name="l_4091db007453" formatted="false">"你的 Firebase 設定"</string>
     <string name="l_40ab5f0b0879" formatted="false">"沒有響鈴：中繼已不再認得此設定檔的裝置。請在「設定」&gt;「通知」中重新配對此設定檔。"</string>
@@ -944,7 +944,7 @@
     <string name="l_43182644bba4" formatted="false">"關於 %s 的發現"</string>
     <string name="l_4321629840a1" formatted="false">"已標示為完成"</string>
     <string name="l_434dddc1ba0e" formatted="false">"從 %s 下降，變好"</string>
-    <string name="l_436b02bc9900" formatted="false">"選擇 Conduit 連上你自行託管之 Hermes 儀表板的方式。你之後可以更改。"</string>
+    <string name="l_436b02bc9900" formatted="false">"選擇 CollaborativeIA 連上你自行託管之 Hermes 儀表板的方式。你之後可以更改。"</string>
     <string name="l_43760865e8b9" formatted="false">"Pulse 正在檢查你的聊天。"</string>
     <string name="l_437736fdb5bb" formatted="false">"工作"</string>
     <string name="l_438071b39990" formatted="false">"Hermes 想變更一個提醒事項"</string>
@@ -991,11 +991,11 @@
     <string name="l_464b994fa013" formatted="false">"聊天中的檔案、圖片與輸出"</string>
     <string name="l_465f236cd387" formatted="false">"你告訴 %s"</string>
     <string name="l_468011883f77" formatted="false">"已從你的行事曆中移除"</string>
-    <string name="l_468231b16e82" formatted="false">"Conduit 無法讀取該影像。請再拷貝一次。"</string>
+    <string name="l_468231b16e82" formatted="false">"CollaborativeIA 無法讀取該影像。請再拷貝一次。"</string>
     <string name="l_4683c21fd204" formatted="false">"取代"</string>
-    <string name="l_4685d9bf93e1" formatted="false">"在 Android 上，這會在你開啟 Conduit 時傳送一個位置。它不會在背景追蹤你，也還不會注意到已儲存的地點；若允許隨時使用位置，「經過時」可以注意到你附近的商店。"</string>
+    <string name="l_4685d9bf93e1" formatted="false">"在 Android 上，這會在你開啟 CollaborativeIA 時傳送一個位置。它不會在背景追蹤你，也還不會注意到已儲存的地點；若允許隨時使用位置，「經過時」可以注意到你附近的商店。"</string>
     <string name="l_4692078ca087" formatted="false">"機器人主頁會把它顯示在這個標題下。"</string>
-    <string name="l_469601856d28" formatted="false">"Conduit 無法連線到 Hermes。請開啟 Conduit 檢查連線。"</string>
+    <string name="l_469601856d28" formatted="false">"CollaborativeIA 無法連線到 Hermes。請開啟 CollaborativeIA 檢查連線。"</string>
     <string name="l_46a1a10a160a" formatted="false">"不是 Hermes 主控台"</string>
     <string name="l_46a6668888b8" formatted="false">"更長的行會被截斷到這個字元數。"</string>
     <string name="l_46abe2961fed" formatted="false">"背景代理程式已完成處理"</string>
@@ -1024,7 +1024,7 @@
     <string name="l_4842196862cc" formatted="false">"確認切換模型"</string>
     <string name="l_48755adafe81" formatted="false">"莎士比亞"</string>
     <string name="l_48c2a13dc621" formatted="false">"此工作階段"</string>
-    <string name="l_48cbea558455" formatted="false">"Hermes 仍在處理。回答會出現在 Conduit 的聊天中。"</string>
+    <string name="l_48cbea558455" formatted="false">"Hermes 仍在處理。回答會出現在 CollaborativeIA 的聊天中。"</string>
     <string name="l_48e324256331" formatted="false">"正在處理影像"</string>
     <string name="l_48e601a6ec20" formatted="false">"每小時來電次數：%s"</string>
     <string name="l_48e602401f23" formatted="false">"當你問過的工作完成時，Hermes 會打電話給你，讓你直接討論。你的手機會像一般電話一樣響起；無法這樣做時，則會改以「Hermes 想跟你談談」的通知代替：點「接聽」來接聽。"</string>
@@ -1070,7 +1070,7 @@
     <string name="l_4bed336194a9" formatted="false">"輸出"</string>
     <string name="l_4bf18e376494" formatted="false">"正在傳送答案"</string>
     <string name="l_4bf2cc96cb54" formatted="false">"上傳檔案"</string>
-    <string name="l_4bf64225ada5" formatted="false">"App 只要連接一次，Hermes 就能在任何聊天中替你讀取並操作它。你在 App 自己的頁面登入；登入資訊由 Hermes 和 Nous Portal 保管，Conduit 從不保管。"</string>
+    <string name="l_4bf64225ada5" formatted="false">"App 只要連接一次，Hermes 就能在任何聊天中替你讀取並操作它。你在 App 自己的頁面登入；登入資訊由 Hermes 和 Nous Portal 保管，CollaborativeIA 從不保管。"</string>
     <string name="l_4c078126d382" formatted="false">"沒有符合的外掛"</string>
     <string name="l_4c0bed5508f3" formatted="false">"無法播放這支影片。"</string>
     <string name="l_4c1accf2c5bd" formatted="false">"Pulse 提到了這件事：%s\n\n再多說說。"</string>
@@ -1086,14 +1086,14 @@
     <string name="l_4ca981da138c" formatted="false">"環境變數傳遞"</string>
     <string name="l_4cb4a9e29a76" formatted="false">"這會永久刪除「%s」，且無法復原。"</string>
     <string name="l_4cbcb8afed8a" formatted="false">"與%s聊天"</string>
-    <string name="l_4ccbf1846297" formatted="false">"桌面版 Conduit 已在此 Hermes 上使用過。"</string>
+    <string name="l_4ccbf1846297" formatted="false">"桌面版 CollaborativeIA 已在此 Hermes 上使用過。"</string>
     <string name="l_4ccd7517f50f" formatted="false">"Hermes 無法為截圖開始聊天。截圖已保留，Hermes 就緒後會附加上去。"</string>
     <string name="l_4cd5be38c664" formatted="false">"登入"</string>
     <string name="l_4ce8f3f21380" formatted="false">"無法安裝連接器：%s"</string>
     <string name="l_4cead28b31d2" formatted="false">"Hermes 會讀取過去一週及你所選時段內的行程，但無法加入、更改或刪除。適合與他人共享的行事曆。"</string>
     <string name="l_4d064726954a" formatted="false">"進階"</string>
     <string name="l_4d2148b4405b" formatted="false">"這會永久刪除對話，且無法還原。"</string>
-    <string name="l_4d7598849c46" formatted="false">"不需要 Tailscale：Cloudflare 會為主控台提供一個公開 HTTPS 位址，輸入 Conduit 即可。"</string>
+    <string name="l_4d7598849c46" formatted="false">"不需要 Tailscale：Cloudflare 會為主控台提供一個公開 HTTPS 位址，輸入 CollaborativeIA 即可。"</string>
     <string name="l_4d7da83167f0" formatted="false">"此主機沒有螢幕"</string>
     <string name="l_4d89d7b9ac2a" formatted="false">"手機會在傳送前將其加密給那台電腦，途中任何人都無法讀取。"</string>
     <string name="l_4d8dc5fe413a" formatted="false">"新內容"</string>
@@ -1130,12 +1130,12 @@
     <string name="l_4f9c19de5974" formatted="false">"工具步驟的顯示方式"</string>
     <string name="l_4fa8cc860c52" formatted="false">"工具"</string>
     <string name="l_4fb49ebf7155" formatted="false">"壓縮門檻"</string>
-    <string name="l_4fba03bced84" formatted="false">"這個主控台位於 Cloudflare Access 後方。請在這裡透過其登入頁面登入，Conduit 會把這次登入保留在這台裝置上。"</string>
+    <string name="l_4fba03bced84" formatted="false">"這個主控台位於 Cloudflare Access 後方。請在這裡透過其登入頁面登入，CollaborativeIA 會把這次登入保留在這台裝置上。"</string>
     <string name="l_4fc0e2bc8073" formatted="false">"目前"</string>
     <string name="l_4ffc67b62aae" formatted="false">"工作日"</string>
     <string name="l_50050d5b621c" formatted="false">"極致"</string>
     <string name="l_5005f7557ce2" formatted="false">"每分鐘"</string>
-    <string name="l_500f7927a419" formatted="false">"這個中繼器會傳送給其他應用程式，而非 Conduit。請檢查中繼器的應用程式 ID。"</string>
+    <string name="l_500f7927a419" formatted="false">"這個中繼器會傳送給其他應用程式，而非 CollaborativeIA。請檢查中繼器的應用程式 ID。"</string>
     <string name="l_5014c9f9f9f1_other" formatted="false">"一次分享最多可包含 %s 個檔案。"</string>
     <string name="l_5019d0963166" formatted="false">"已傳送給 Hermes。"</string>
     <string name="l_50213704433e" formatted="false">"正在執行程式碼"</string>
@@ -1153,7 +1153,7 @@
     <string name="l_50de42e1f625" formatted="false">"請 Hermes 設定 Cloudflare Tunnel"</string>
     <string name="l_50e19fda0d5b" formatted="false">"影像"</string>
     <string name="l_50eafeb0d9d8" formatted="false">"已暫停：主機拒絕了健康資料（%s）。"</string>
-    <string name="l_50ed0dfa9c9f" formatted="false">"推播中繼器的位址不是 Conduit 可用的網址。"</string>
+    <string name="l_50ed0dfa9c9f" formatted="false">"推播中繼器的位址不是 CollaborativeIA 可用的網址。"</string>
     <string name="l_50f86c8849d2" formatted="false">"已有通話正在進行。請先結束，再重新撥打。"</string>
     <string name="l_50fbacc038cd" formatted="false">"機密值"</string>
     <string name="l_510268f9459f" formatted="false">"所有嚴重程度"</string>
@@ -1183,7 +1183,7 @@
     <string name="l_52c5a82d4687" formatted="false">"從 %1$s 改為 %2$s"</string>
     <string name="l_52ca07552346" formatted="false">"密碼登入"</string>
     <string name="l_52f4420f5708" formatted="false">"此裝置位於同一個可連線的網路上。"</string>
-    <string name="l_53004e70d3ee" formatted="false">"在每則回覆所在列的開頭顯示它的撰寫速度，單位為每秒 token 數。Conduit 外掛根據你的服務商提供的 token 數和模型撰寫所花的時間來測量，因此外掛 0.204.0 之前的回覆不會顯示。"</string>
+    <string name="l_53004e70d3ee" formatted="false">"在每則回覆所在列的開頭顯示它的撰寫速度，單位為每秒 token 數。CollaborativeIA 外掛根據你的服務商提供的 token 數和模型撰寫所花的時間來測量，因此外掛 0.204.0 之前的回覆不會顯示。"</string>
     <string name="l_5301648dcf6b" formatted="false">"編輯"</string>
     <string name="l_53274d3a05de" formatted="false">"此專案尚無任何對話。"</string>
     <string name="l_532c67fe1b5a" formatted="false">"桌面"</string>
@@ -1194,8 +1194,8 @@
     <string name="l_538e35d4dfcb" formatted="false">"Tailscale 讓你從任何地方都能安全存取，包括建議的 Tailscale Serve 方式："</string>
     <string name="l_5397e0583f14" formatted="false">"是"</string>
     <string name="l_539bf0a01b61" formatted="false">"請輸入有效的主機或 IP 位址。"</string>
-    <string name="l_53aad7526c6d" formatted="false">"Conduit 無法連線到 Hermes，因此未保留此事件。請先打開一次 Conduit，然後再試一次。"</string>
-    <string name="l_53c9544eb946" formatted="false">"Conduit 無法從通知中回答。點一下以在聊天中回答。"</string>
+    <string name="l_53aad7526c6d" formatted="false">"CollaborativeIA 無法連線到 Hermes，因此未保留此事件。請先打開一次 CollaborativeIA，然後再試一次。"</string>
+    <string name="l_53c9544eb946" formatted="false">"CollaborativeIA 無法從通知中回答。點一下以在聊天中回答。"</string>
     <string name="l_53cc6d1c0d9e" formatted="false">"舊權杖失效後，使用它的傳送方會被拒絕。"</string>
     <string name="l_53d18e13dcc7" formatted="false">"追蹤跨聊天的承諾、約定、截止日期與年度日期。"</string>
     <string name="l_53e890d5f0ff" formatted="false">"專案"</string>
@@ -1209,7 +1209,7 @@
     <string name="l_54908ce9e498" formatted="false">"查詢資訊"</string>
     <string name="l_54a2cf5e634d" formatted="false">"瀏覽器"</string>
     <string name="l_54ac8eb3adf4" formatted="false">"重置分頁"</string>
-    <string name="l_54b50c708cc3" formatted="false">"Conduit 對每個供應商只詢問一次。你可以在「設定」&gt;「語音」中撤回。"</string>
+    <string name="l_54b50c708cc3" formatted="false">"CollaborativeIA 對每個供應商只詢問一次。你可以在「設定」&gt;「語音」中撤回。"</string>
     <string name="l_54c45c033f5e" formatted="false">"阻擋"</string>
     <string name="l_54d8631f5b94" formatted="false">"Android 通話傳送"</string>
     <string name="l_54ec03f5849c" formatted="false">"沒有符合「%s」的設定"</string>
@@ -1287,17 +1287,17 @@
     <string name="l_5a7834eab78f" formatted="false">"移除 %s"</string>
     <string name="l_5a7fecfdde4e" formatted="false">"增加"</string>
     <string name="l_5a8cff7d11cd" formatted="false">"要更新 %s 嗎？"</string>
-    <string name="l_5aba73ef0c37" formatted="false">"Conduit 會在此裝置上儲存你的聊天列表、最近的對話以及每個畫面上次顯示的內容，連線時即可直接開啟。每個儀表板各自儲存，直到你登出或移除該儀表板。"</string>
+    <string name="l_5aba73ef0c37" formatted="false">"CollaborativeIA 會在此裝置上儲存你的聊天列表、最近的對話以及每個畫面上次顯示的內容，連線時即可直接開啟。每個儀表板各自儲存，直到你登出或移除該儀表板。"</string>
     <string name="l_5ad07a022c15" formatted="false">"此前半小時內 %s 看板上的內容。"</string>
     <string name="l_5ad0cd68ae2d" formatted="false">"已傳送"</string>
     <string name="l_5aff0e6b6979" formatted="false">"已從你的提醒事項中移除"</string>
     <string name="l_5b05058b4dd4" formatted="false">"使用生物辨識解鎖已儲存的登入"</string>
     <string name="l_5b0821a484df" formatted="false">"瀏覽技能中心"</string>
     <string name="l_5b211c53804c" formatted="false">"重新整理看板"</string>
-    <string name="l_5b3c65b3e539" formatted="false">"從 Bot 聊天傳送"</string>
+    <string name="l_5b3c65b3e539" formatted="false">"從 Agent 聊天傳送"</string>
     <string name="l_5b524389015a" formatted="false">"已呼叫 %s。此設定檔的來電會打到那台裝置。"</string>
     <string name="l_5b62edf1073d" formatted="false">"你在編輯器中寫字時鍵盤的行為。"</string>
-    <string name="l_5b6d13445f4d" formatted="false">"Conduit 通知正常運作"</string>
+    <string name="l_5b6d13445f4d" formatted="false">"CollaborativeIA 通知正常運作"</string>
     <string name="l_5b75f8a6b2c5" formatted="false">"每通通話時間上限"</string>
     <string name="l_5b9999758913" formatted="false">"接管"</string>
     <string name="l_5ba7d6c1df62" formatted="false">"Pulse 可以在你到達或離開某個已儲存的地點時，提醒你說過要在那裡做的事、提出它為那個時刻保存的內容，並在查詢時使用你的位置。"</string>
@@ -1323,7 +1323,7 @@
     <string name="l_5d7ee768bed5" formatted="false">"Hermes 傳送或寫入的檔案、它繪製的頁面、你附加的檔案和連結會顯示在這裡。"</string>
     <string name="l_5dafb1879add" formatted="false">"目標保留，只移除額外條件。"</string>
     <string name="l_5db43860cf5a" formatted="false">"Cloudflare Tunnel（免費）"</string>
-    <string name="l_5dc80069a64b" formatted="false">"啟用時，Conduit 會在每次回應後自動再次聆聽，並在長時間安靜時持續聆聽，直到你暫停麥克風。停用時，工作階段會保持開啟，由你手動開始下一次聆聽。這不會更改「暫停麥克風」、「中斷」、「關閉」或喚醒詞設定。"</string>
+    <string name="l_5dc80069a64b" formatted="false">"啟用時，CollaborativeIA 會在每次回應後自動再次聆聽，並在長時間安靜時持續聆聽，直到你暫停麥克風。停用時，工作階段會保持開啟，由你手動開始下一次聆聽。這不會更改「暫停麥克風」、「中斷」、「關閉」或喚醒詞設定。"</string>
     <string name="l_5dcbf4948caa" formatted="false">"結束全螢幕"</string>
     <string name="l_5df275689fa6" formatted="false">"此 Hermes 版本無法重新命名或刪除專案。"</string>
     <string name="l_5df638ca13b6" formatted="false">"將連結傳送到電腦"</string>
@@ -1331,17 +1331,17 @@
     <string name="l_5e080b23571b" formatted="false">"%s 需要你的回覆才能繼續。"</string>
     <string name="l_5e22a13a8ecb" formatted="false">"關閉並刪除"</string>
     <string name="l_5e29a6ad1ad5" formatted="false">"Hermes 請求變更這些設定。在你套用之前，不會有任何變更。"</string>
-    <string name="l_5e404b1d46f2" formatted="false">"該 google-services.json 沒有符合此應用程式的 Android 應用程式。請下載 Conduit 的 google-services.json 後再貼上。"</string>
-    <string name="l_5e5bbf1923ff" formatted="false">"登入未完成。你可以返回 Conduit。"</string>
+    <string name="l_5e404b1d46f2" formatted="false">"該 google-services.json 沒有符合此應用程式的 Android 應用程式。請下載 CollaborativeIA 的 google-services.json 後再貼上。"</string>
+    <string name="l_5e5bbf1923ff" formatted="false">"登入未完成。你可以返回 CollaborativeIA。"</string>
     <string name="l_5e70ebefb3ad" formatted="false">"允許 Hermes 設定鬧鐘與計時器"</string>
     <string name="l_5eb007611152" formatted="false">"無法複製機器人：%s"</string>
     <string name="l_5edc9ea7d3f7" formatted="false">"有人邀請你加入 %s"</string>
     <string name="l_5ef41300d2c8" formatted="false">"你正在控制"</string>
-    <string name="l_5ef52d0c75bb" formatted="false">"桌面版 Conduit"</string>
+    <string name="l_5ef52d0c75bb" formatted="false">"桌面版 CollaborativeIA"</string>
     <string name="l_5f0f97714f31" formatted="false">"專案排序"</string>
     <string name="l_5f2d0adb5e00" formatted="false">"已回答 %s"</string>
     <string name="l_5f3b4d379595" formatted="false">"正在連線到 %s…"</string>
-    <string name="l_5f55e9f3c697" formatted="false">"Conduit 正在下載更新。"</string>
+    <string name="l_5f55e9f3c697" formatted="false">"CollaborativeIA 正在下載更新。"</string>
     <string name="l_5f55f9aefc70" formatted="false">"推播中繼器目前忙碌中。請稍候一下再試一次。"</string>
     <string name="l_5f5f8758f5f2" formatted="false">"失敗"</string>
     <string name="l_5f8d8011ce93" formatted="false">"%s 只轉達其工作流程的回報。"</string>
@@ -1352,7 +1352,7 @@
     <string name="l_5fcebbab81d5" formatted="false">"盡可能在工具輸出中隱藏偵測到的認證資訊。"</string>
     <string name="l_5fcebeefad3c" formatted="false">"基本資訊"</string>
     <string name="l_5fd7559407c4" formatted="false">"由誰回答"</string>
-    <string name="l_5fddfc2cbc86" formatted="false">"Hermes 沒有透過 API 金鑰啟動 GPT-Live，因此 Conduit 沒有連線。請更新 Hermes 通知外掛程式。"</string>
+    <string name="l_5fddfc2cbc86" formatted="false">"Hermes 沒有透過 API 金鑰啟動 GPT-Live，因此 CollaborativeIA 沒有連線。請更新 Hermes 通知外掛程式。"</string>
     <string name="l_5ff083834fb7" formatted="false">"已配對 %s 個（共 %s 個）機器人。失敗：%s"</string>
     <string name="l_600584c2d5cc" formatted="false">"頁面"</string>
     <string name="l_601dcc1c87c3" formatted="false">"唯讀"</string>
@@ -1388,7 +1388,7 @@
     <string name="l_62214f9147b0" formatted="false">"儀表板憑證已過期或尚未生效。請檢查憑證日期，以及此裝置的日期與時間。"</string>
     <string name="l_62256a20aecf" formatted="false">"可同時運作的子代理程式數量上限。"</string>
     <string name="l_624eff69f51a" formatted="false">"安裝到主機"</string>
-    <string name="l_628eea4682a0" formatted="false">"請確保我區域網路中的其他裝置可以連上 Hermes 儀表板，然後告訴我這台電腦的區域網路 IP 位址，以及在 Hermes Conduit 中應該使用的儀表板連接埠。請保持儀表板的身分驗證為啟用狀態。"</string>
+    <string name="l_628eea4682a0" formatted="false">"請確保我區域網路中的其他裝置可以連上 Hermes 儀表板，然後告訴我這台電腦的區域網路 IP 位址，以及在 Hermes CollaborativeIA 中應該使用的儀表板連接埠。請保持儀表板的身分驗證為啟用狀態。"</string>
     <string name="l_6290c66216c7" formatted="false">"隨和"</string>
     <string name="l_62cd1b05ab6c" formatted="false">"ChatGPT 方案"</string>
     <string name="l_62ddaf7e7e90" formatted="false">"語音回覆"</string>
@@ -1477,11 +1477,11 @@
     <string name="l_6988ce5021b0" formatted="false">"正在安裝到主機…"</string>
     <string name="l_6990f01ad9d2" formatted="false">"使用中"</string>
     <string name="l_699f6800d4fa" formatted="false">"編輯認證資訊"</string>
-    <string name="l_69bbb6aa2742" formatted="false">"Conduit 無法打開捷徑指定的設定檔，因此截圖在目前這個設定檔中。"</string>
+    <string name="l_69bbb6aa2742" formatted="false">"CollaborativeIA 無法打開捷徑指定的設定檔，因此截圖在目前這個設定檔中。"</string>
     <string name="l_6a0e66a55b9c" formatted="false">"主機會立即撥打電話來電要響的那支手機，不開聊天室、不用模型，並會說明撥打結果。"</string>
     <string name="l_6a1cb9bc67a5" formatted="false">"捷徑因錯誤而停止：%s"</string>
     <string name="l_6a598ceaaabf" formatted="false">"上限 %s"</string>
-    <string name="l_6a6fee240369" formatted="false">"無法讀取主機的回應。請更新 Conduit 外掛程式後再試一次。"</string>
+    <string name="l_6a6fee240369" formatted="false">"無法讀取主機的回應。請更新 CollaborativeIA 外掛程式後再試一次。"</string>
     <string name="l_6a72085653e4" formatted="false">"全部"</string>
     <string name="l_6a76cd5e945e" formatted="false">"每小時"</string>
     <string name="l_6a978bb57a60" formatted="false">"你的工作已結束。"</string>
@@ -1524,7 +1524,7 @@
     <string name="l_6d1704748e0c" formatted="false">"已展開"</string>
     <string name="l_6d525b71568c" formatted="false">"執行"</string>
     <string name="l_6d5676270938" formatted="false">"已靜音的訂閱源不會傳送通知，也不計入「全部未讀」。"</string>
-    <string name="l_6d5c2c7ef79d" formatted="false">"Conduit 通知"</string>
+    <string name="l_6d5c2c7ef79d" formatted="false">"CollaborativeIA 通知"</string>
     <string name="l_6d5e2a4aa7ad" formatted="false">"%s 的螢幕"</string>
     <string name="l_6d80c1036e80" formatted="false">"使用我的真實瀏覽器設定檔"</string>
     <string name="l_6d8ec2c4fdbc" formatted="false">"尚無產物"</string>
@@ -1565,8 +1565,8 @@
     <string name="l_6f8474abce6a" formatted="false">"僅負評"</string>
     <string name="l_6f861367130b" formatted="false">"基礎體溫"</string>
     <string name="l_6fad7f3181b9" formatted="false">"沒有符合的專案"</string>
-    <string name="l_6fadd3523854" formatted="false">"線條圖示採用 Lucide 圖示集（ISC 授權）。Conduit 也使用開源函式庫，包括 Jetpack Compose、OkHttp、Coil、Tink 與 Firebase Cloud Messaging，依 Apache License 2.0 授權。"</string>
-    <string name="l_6fb8fd7d3003" formatted="false">"解鎖 Conduit"</string>
+    <string name="l_6fadd3523854" formatted="false">"線條圖示採用 Lucide 圖示集（ISC 授權）。CollaborativeIA 也使用開源函式庫，包括 Jetpack Compose、OkHttp、Coil、Tink 與 Firebase Cloud Messaging，依 Apache License 2.0 授權。"</string>
+    <string name="l_6fb8fd7d3003" formatted="false">"解鎖 CollaborativeIA"</string>
     <string name="l_6fcad72ef0e2" formatted="false">"正在載入來電設定…"</string>
     <string name="l_6fd32be0893d" formatted="false">"Pulse 通知今天保持安靜。%s。"</string>
     <string name="l_6fe05e838ea9" formatted="false">"Hermes 需要你在聊天中回答後才能繼續。"</string>
@@ -1575,11 +1575,11 @@
     <string name="l_701c483f813c" formatted="false">"格狀"</string>
     <string name="l_7044c3104095" formatted="false">"取消靜音"</string>
     <string name="l_7046ff705b7b" formatted="false">"只有登記它的機器人和你。"</string>
-    <string name="l_707268248b24" formatted="false">"此標頭由 Conduit 自行管理，因此無法在這裡設定。"</string>
+    <string name="l_707268248b24" formatted="false">"此標頭由 CollaborativeIA 自行管理，因此無法在這裡設定。"</string>
     <string name="l_708d37e62c27" formatted="false">"被叫到時"</string>
     <string name="l_709520894afb" formatted="false">"已配對的閘道器"</string>
     <string name="l_709a23220f2c" formatted="false">"名稱"</string>
-    <string name="l_70a1dc490cac" formatted="false">"Hermes 未接受此要求。更新 Hermes 和 Conduit 通常可以解決此問題。"</string>
+    <string name="l_70a1dc490cac" formatted="false">"Hermes 未接受此要求。更新 Hermes 和 CollaborativeIA 通常可以解決此問題。"</string>
     <string name="l_70afe9eff3f2" formatted="false">"關閉"</string>
     <string name="l_70c0f5ac7a14" formatted="false">"已繼續中斷的回合"</string>
     <string name="l_70dc41d7bc7c" formatted="false">"錢與財務"</string>
@@ -1641,7 +1641,7 @@
     <string name="l_753634ab5bce" formatted="false">"可以取得"</string>
     <string name="l_753a22b2eb61" formatted="false">"通知"</string>
     <string name="l_754cc9390805" formatted="false">"你的登入已過期，請重新登入。"</string>
-    <string name="l_756b506608ff" formatted="false">"傳送至收件匣的排程工作會顯示在這裡，不會洗版 Bot Chat。"</string>
+    <string name="l_756b506608ff" formatted="false">"傳送至收件匣的排程工作會顯示在這裡，不會洗版 Agent Chat。"</string>
     <string name="l_757805f3aa3d" formatted="false">"不再顯示"</string>
     <string name="l_7583804384af" formatted="false">"正在與 %2$s 上的 %1$s 分享"</string>
     <string name="l_75a4b0b62272" formatted="false">"那個位址不是 Hermes 主控台。"</string>
@@ -1706,7 +1706,7 @@
     <string name="l_79a98db6dbaf" formatted="false">"即時通話畫面上的光球會隨通話移動。關閉此項可使用靜止的光球，並減少耗電。僅適用於這台裝置。"</string>
     <string name="l_79ba5e1b3f99" formatted="false">"之後"</string>
     <string name="l_79c29ea850cb_other" formatted="false">"再顯示 %s 個"</string>
-    <string name="l_79d8089224d7" formatted="false">"桌面版 Conduit 尚未在此 Hermes 上使用。"</string>
+    <string name="l_79d8089224d7" formatted="false">"桌面版 CollaborativeIA 尚未在此 Hermes 上使用。"</string>
     <string name="l_79fa249860fb" formatted="false">"使用此模型？"</string>
     <string name="l_7a0dca10d7ed" formatted="false">"驗證器金鑰（選填）"</string>
     <string name="l_7a14c093169b" formatted="false">"管理此工作階段的長期目標"</string>
@@ -1722,7 +1722,7 @@
     <string name="l_7b8d9acb8d90" formatted="false">"要關閉來自捷徑的截止日期嗎？"</string>
     <string name="l_7b92a40cd1c0" formatted="false">"沒有變更任何行。"</string>
     <string name="l_7b9335197af8" formatted="false">"Pulse 會依你對卡片的評分調整這些項目，你也可以自行選擇等級。"</string>
-    <string name="l_7b93b86dd7a6" formatted="false">"適用於 %s 設定檔。請 Hermes 登入某個網站時，它會當場向你詢問一次登入資訊，之後便自行登入。密碼以加密形式保存在 Hermes 的電腦上，並直接填入網頁：模型永遠看不到，Conduit 也永遠不會顯示。"</string>
+    <string name="l_7b93b86dd7a6" formatted="false">"適用於 %s 設定檔。請 Hermes 登入某個網站時，它會當場向你詢問一次登入資訊，之後便自行登入。密碼以加密形式保存在 Hermes 的電腦上，並直接填入網頁：模型永遠看不到，CollaborativeIA 也永遠不會顯示。"</string>
     <string name="l_7ba1d392de15" formatted="false">"目前安靜"</string>
     <string name="l_7bb4405cdfc9" formatted="false">"已安裝"</string>
     <string name="l_7bca0e17a735" formatted="false">"使用這支手機的時區（%s）"</string>
@@ -1754,7 +1754,7 @@
     <string name="l_7d8a032c234f" formatted="false">"為 Hermes 安裝"</string>
     <string name="l_7d9628f49df9" formatted="false">"開啟連線設定"</string>
     <string name="l_7db42b26ad40" formatted="false">"無法更新工具：%s"</string>
-    <string name="l_7dc38930241b" formatted="false">"Conduit for Android 以 kaishi00 的 Hermes Conduit for iOS 為基礎，© 2026 kaishi00，依 MIT 授權使用。許可通知必須隨其副本一併保留，並完整列印在下方連結的通知頁面中。"</string>
+    <string name="l_7dc38930241b" formatted="false">"CollaborativeIA for Android 以 kaishi00 的 Hermes CollaborativeIA for iOS 為基礎，© 2026 kaishi00，依 MIT 授權使用。許可通知必須隨其副本一併保留，並完整列印在下方連結的通知頁面中。"</string>
     <string name="l_7e02947a4b46" formatted="false">"工作區檔案"</string>
     <string name="l_7e58a6e8d89e" formatted="false">"色相"</string>
     <string name="l_7e6160179e9f" formatted="false">"沒有點名任何人的訊息由負責人決定交給誰。@提及和 @everyone 仍會直接傳給這些成員。"</string>
@@ -1796,11 +1796,11 @@
     <string name="l_80d7dc789e70" formatted="false">"回合失敗"</string>
     <string name="l_80e5b63db804" formatted="false">"供 Hermes 使用的健康資料"</string>
     <string name="l_80f2f2980f48" formatted="false">"驗證碼"</string>
-    <string name="l_80feae5ac6ac" formatted="false">"Hermes 正在等待一項核准，但 Conduit 無法開啟該聊天室。請返回後再試一次。"</string>
+    <string name="l_80feae5ac6ac" formatted="false">"Hermes 正在等待一項核准，但 CollaborativeIA 無法開啟該聊天室。請返回後再試一次。"</string>
     <string name="l_80ff2ee99a22" formatted="false">"Grok Live 拒絕了連線：%s"</string>
-    <string name="l_8109e6b03ffd" formatted="false">"開啟後，當你在 Hermes Desktop、儀表板或終端機中與 Hermes 交談，或在 Conduit 中開著該聊天時，它會等更久（最多 10 分鐘）再打電話，此時請求失敗只會傳送通知。"</string>
+    <string name="l_8109e6b03ffd" formatted="false">"開啟後，當你在 Hermes Desktop、儀表板或終端機中與 Hermes 交談，或在 CollaborativeIA 中開著該聊天時，它會等更久（最多 10 分鐘）再打電話，此時請求失敗只會傳送通知。"</string>
     <string name="l_8137f9f0343b" formatted="false">"撰寫設定檔的描述。"</string>
-    <string name="l_8159857db65a" formatted="false">"請更新 Hermes 主機上的 Conduit 外掛程式以記錄事件。此事件未保留。"</string>
+    <string name="l_8159857db65a" formatted="false">"請更新 Hermes 主機上的 CollaborativeIA 外掛程式以記錄事件。此事件未保留。"</string>
     <string name="l_815c113487a7" formatted="false">"Hermes 不會安裝此技能"</string>
     <string name="l_816c52fd2bdd" formatted="false">"否"</string>
     <string name="l_817165feea39" formatted="false">"正在將你的語音傳送給 Hermes。"</string>
@@ -1827,20 +1827,20 @@
     <string name="l_83024eb858bf" formatted="false">"留意到"</string>
     <string name="l_8324f3399655" formatted="false">"你說時間不對"</string>
     <string name="l_8345d3848c9e" formatted="false">"Hermes 已不再等待它。點一下以開啟聊天。"</string>
-    <string name="l_834b52625b1e" formatted="false">"此選項只適用於你已在運作的 HTTPS 基礎架構，Conduit 不會引導你建立。"</string>
+    <string name="l_834b52625b1e" formatted="false">"此選項只適用於你已在運作的 HTTPS 基礎架構，CollaborativeIA 不會引導你建立。"</string>
     <string name="l_834e52878428" formatted="false">"它自己做的事"</string>
     <string name="l_838decec9174" formatted="false">"你的機器人會登記它們擁有、維護或可取得的內容，讓其他機器人知道該找誰。目錄只存標題、簡短說明和位置，從不存內容；找到條目不會讓機器人得到任何東西，它仍需向擁有者請求。機器人可以讓自己的條目更私密；只有你能放寬，在這裡或在機器人的持有清單中。"</string>
     <string name="l_83977959ab45" formatted="false">"金鑰 ID 不符"</string>
     <string name="l_83a829e03200" formatted="false">"自信"</string>
     <string name="l_83b9391a2a69" formatted="false">"閘道器沒有回傳工作階段"</string>
-    <string name="l_83e86e926459" formatted="false">"Hermes 不會在 Conduit 聊天中執行 /%s。"</string>
+    <string name="l_83e86e926459" formatted="false">"Hermes 不會在 CollaborativeIA 聊天中執行 /%s。"</string>
     <string name="l_84069fb314d6" formatted="false">"你未接聽的 Hermes 來電。"</string>
     <string name="l_843e315bb42f" formatted="false">"整理一下"</string>
     <string name="l_8445ece2fda9" formatted="false">"%s 個聊天室"</string>
     <string name="l_84658f6793c5" formatted="false">"從 %s 上升"</string>
     <string name="l_846b7091c9a3" formatted="false">"今天稍後回來"</string>
     <string name="l_847427f517e1" formatted="false">"你的工作失敗了。"</string>
-    <string name="l_847e1da190f4" formatted="false">"Hermes 需要你的回答。請在 Conduit 中開啟聊天。"</string>
+    <string name="l_847e1da190f4" formatted="false">"Hermes 需要你的回答。請在 CollaborativeIA 中開啟聊天。"</string>
     <string name="l_84add5b29527" formatted="false">"郵件"</string>
     <string name="l_84c29015de33" formatted="false">"使用者名稱"</string>
     <string name="l_84c5e4d90b39" formatted="false">"正在壓縮…"</string>
@@ -1875,7 +1875,7 @@
     <string name="l_866be12cd814" formatted="false">"Hermes 現在無法接收這個請求。"</string>
     <string name="l_868c46689c39" formatted="false">"你的電腦應顯示同樣的四個詞。如果是，請在電腦上選擇儀表板，然後按一下「一致，傳送」。"</string>
     <string name="l_868ca0562eb1" formatted="false">"你接聽的來電會從喇叭開始播放，而不是聽筒，除非已連接耳機或車用裝置。適用於每一個機器人，僅限這支手機。加入即時語音後生效。"</string>
-    <string name="l_869044846d3e" formatted="false">"已關閉共享。無法連線到主機，Conduit 會在下次連線時刪除主機上的資料。"</string>
+    <string name="l_869044846d3e" formatted="false">"已關閉共享。無法連線到主機，CollaborativeIA 會在下次連線時刪除主機上的資料。"</string>
     <string name="l_8696e4a6a355" formatted="false">"選擇 GIF 或影片"</string>
     <string name="l_86ae72b4643e" formatted="false">"來自「%s」"</string>
     <string name="l_86c0a35ec883" formatted="false">"更多選項"</string>
@@ -1911,7 +1911,7 @@
     <string name="l_893321ce2c6f" formatted="false">"保留目前映像"</string>
     <string name="l_895de29601b5" formatted="false">"Hermes 會記住這些名稱以及你所在的位置。地點的位置永遠不會離開這支手機。私人地點只會以「一個私人地點」被提及。"</string>
     <string name="l_897ac855f273" formatted="false">"代稱在建立後無法更改。"</string>
-    <string name="l_898770871c9b" formatted="false">"此伺服器上由 Hermes 回答，因此無需在伺服器上進行任何設定。Conduit 外掛負責每一輪對話，並讓伺服器朗讀回覆。"</string>
+    <string name="l_898770871c9b" formatted="false">"此伺服器上由 Hermes 回答，因此無需在伺服器上進行任何設定。CollaborativeIA 外掛負責每一輪對話，並讓伺服器朗讀回覆。"</string>
     <string name="l_89b86ab0e66f" formatted="false">"語言"</string>
     <string name="l_89c4d5ec5e72" formatted="false">"Hermes 會讀取過去一週以及你所選未來時段內的行程，並可以要求加入或變更行程。"</string>
     <string name="l_89c8a2851d17" formatted="false">"記憶"</string>
@@ -1936,7 +1936,7 @@
     <string name="l_8b82a80f368d" formatted="false">"重新開始？"</string>
     <string name="l_8b9ac89dc0a1" formatted="false">"顯示值"</string>
     <string name="l_8bac9125019b" formatted="false">"網路"</string>
-    <string name="l_8be16584ee76" formatted="false">"Conduit 工作監看"</string>
+    <string name="l_8be16584ee76" formatted="false">"CollaborativeIA 工作監看"</string>
     <string name="l_8be3c943b160" formatted="false">"密碼"</string>
     <string name="l_8be5cc2c5ba0" formatted="false">"這些機器人可以在目錄中找到它。找到並不會得到內容：它們仍需請求。"</string>
     <string name="l_8bfcdf73c54d" formatted="false">"與儀表板相同"</string>
@@ -1946,7 +1946,7 @@
     <string name="l_8c484472950f" formatted="false">"Singularity 映像檔"</string>
     <string name="l_8c4cd1ca2a7f" formatted="false">"未標記"</string>
     <string name="l_8c4e711972d0" formatted="false">"文件或檔案"</string>
-    <string name="l_8c785c854a15" formatted="false">"Conduit 無法連線到 Hermes，因此已將其保留在手機上。它會隨下一個事件一起傳送，或打開 Conduit。"</string>
+    <string name="l_8c785c854a15" formatted="false">"CollaborativeIA 無法連線到 Hermes，因此已將其保留在手機上。它會隨下一個事件一起傳送，或打開 CollaborativeIA。"</string>
     <string name="l_8cbd51eb607a" formatted="false">"Health Connect 沒有行動、症狀或聽力資料，也不會傳送詳細讀數，因此 iPhone 應用程式中的那些群組在這裡沒有。"</string>
     <string name="l_8cd9373697bb" formatted="false">"症狀"</string>
     <string name="l_8cf63898826c" formatted="false">"要儲存你的 %s 登入資訊嗎?"</string>
@@ -1993,7 +1993,7 @@
     <string name="l_8fde48f31aff" formatted="false">"訂閱"</string>
     <string name="l_8fe4468cfeca" formatted="false">"⚠️ 別名指向的指令失敗：%s"</string>
     <string name="l_900150668f0c" formatted="false">"使用 Hermes 聽寫前，請先連線到 Hermes。"</string>
-    <string name="l_9001ac2d5ce1" formatted="false">"取得桌面版 Conduit"</string>
+    <string name="l_9001ac2d5ce1" formatted="false">"取得桌面版 CollaborativeIA"</string>
     <string name="l_90104a2d3d6c" formatted="false">"Hermes 沒有收到該回答。"</string>
     <string name="l_905cb326c779" formatted="false">"你"</string>
     <string name="l_9062621a7a2a" formatted="false">"· 失敗"</string>
@@ -2018,7 +2018,7 @@
     <string name="l_91b8396d82c1" formatted="false">"快取讀取"</string>
     <string name="l_91e490478662" formatted="false">"所有機器人"</string>
     <string name="l_92020dc477cd" formatted="false">"正在使用瀏覽器"</string>
-    <string name="l_92038f97bef5" formatted="false">"你的語音伺服器自己作答，而沒有朗讀回覆。請將其模型位址設為 Conduit 語音設定中的位址。"</string>
+    <string name="l_92038f97bef5" formatted="false">"你的語音伺服器自己作答，而沒有朗讀回覆。請將其模型位址設為 CollaborativeIA 語音設定中的位址。"</string>
     <string name="l_9204ef26ef47" formatted="false">"僅加入"</string>
     <string name="l_920dd742c46f" formatted="false">"可能未通知"</string>
     <string name="l_92185dc52f71" formatted="false">"遺失"</string>
@@ -2036,7 +2036,7 @@
     <string name="l_933bf21afdd5" formatted="false">"綠色"</string>
     <string name="l_93518ad78350" formatted="false">"透過 Tailscale 連上 Hermes"</string>
     <string name="l_939fb0d09c72" formatted="false">"同一網路"</string>
-    <string name="l_93bb199745fd" formatted="false">"Conduit 在 Hermes 上找不到該聊天，因此沒有傳送任何內容。請選擇其他聊天。"</string>
+    <string name="l_93bb199745fd" formatted="false">"CollaborativeIA 在 Hermes 上找不到該聊天，因此沒有傳送任何內容。請選擇其他聊天。"</string>
     <string name="l_93c2b8ab1cd4" formatted="false">"Hermes 語音串流失敗。"</string>
     <string name="l_93d73d16fa6f" formatted="false">"這些預設設定適用於此設定檔的新工作階段。"</string>
     <string name="l_93e2a764ebee" formatted="false">"這支手機沒有可用的朗讀聲音。請在 Android 設定中安裝文字轉語音引擎。"</string>
@@ -2061,13 +2061,13 @@
     <string name="l_954a37b644eb" formatted="false">"展開 %s"</string>
     <string name="l_956bfe263fad" formatted="false">"Hermes 在語音對話中回覆你時所使用的模型。推理預設為關閉，讓回覆更快開始；輸入的訊息仍使用聊天的模型。Hermes Desktop 也會使用此設定。"</string>
     <string name="l_95758764088b" formatted="false">"顯示權杖"</string>
-    <string name="l_9586ee780fc2" formatted="false">"請更新 Hermes 主機上的 Conduit 外掛程式以使用 Local Live。"</string>
+    <string name="l_9586ee780fc2" formatted="false">"請更新 Hermes 主機上的 CollaborativeIA 外掛程式以使用 Local Live。"</string>
     <string name="l_95a1092eac6f" formatted="false">"顯示整個螢幕"</string>
     <string name="l_95a50fffa4c0" formatted="false">"連續性"</string>
     <string name="l_95a6d018cd69" formatted="false">"你選了「以後再說」，暫時擱置"</string>
     <string name="l_95c4564a945f" formatted="false">"正在測試…"</string>
     <string name="l_95ca52899177" formatted="false">"請使用小寫字母、數字和連字號，最多 32 個，以字母或數字開頭。"</string>
-    <string name="l_95e21e9bf01c" formatted="false">"Conduit 只能加入行程，因此無法找到現有的行程。"</string>
+    <string name="l_95e21e9bf01c" formatted="false">"CollaborativeIA 只能加入行程，因此無法找到現有的行程。"</string>
     <string name="l_95e8ccbe8c22" formatted="false">"這裡還沒有聊天。"</string>
     <string name="l_9622c995367a" formatted="false">"通知會顯示來自哪個聊天、專案、排程工作或工作流程，以及機器人和 Hermes 說了什麼。核准通知會顯示指令，你可以直接在通知中核准。"</string>
     <string name="l_96308068a585" formatted="false">"預發布"</string>
@@ -2089,7 +2089,7 @@
     <string name="l_96f608c16cef" formatted="false">"待處理"</string>
     <string name="l_970f06eea756" formatted="false">"刪除"</string>
     <string name="l_972d57379db3" formatted="false">"複製"</string>
-    <string name="l_973146b3acf7" formatted="false">"你的語音由你自己執行的伺服器辨識，例如 Hugging Face speech-to-speech 或 Hermes Live Voice 啟動的伺服器。Hermes 代 Conduit 連線到它，所以它可以在你網路中的另一部機器上執行。"</string>
+    <string name="l_973146b3acf7" formatted="false">"你的語音由你自己執行的伺服器辨識，例如 Hugging Face speech-to-speech 或 Hermes Live Voice 啟動的伺服器。Hermes 代 CollaborativeIA 連線到它，所以它可以在你網路中的另一部機器上執行。"</string>
     <string name="l_97379502368d" formatted="false">"如何使用來電"</string>
     <string name="l_976d8457a79e" formatted="false">"只有一個字詞的片語會被忽略。"</string>
     <string name="l_9771f73ae8bf" formatted="false">"透過 Cloudflare 登入"</string>
@@ -2108,7 +2108,7 @@
     <string name="l_98268d541c2a" formatted="false">"與 Hermes 對話"</string>
     <string name="l_982b1040348a" formatted="false">"朋友和家人"</string>
     <string name="l_9847b3ef4725" formatted="false">"已選擇"</string>
-    <string name="l_98514f483b70" formatted="false">"這是 Conduit 的本機測試通知。"</string>
+    <string name="l_98514f483b70" formatted="false">"這是 CollaborativeIA 的本機測試通知。"</string>
     <string name="l_9869e506c38f" formatted="false">"展開"</string>
     <string name="l_98954a18e69a" formatted="false">"Hermes 何時可以打電話給你"</string>
     <string name="l_989cbcc768ef" formatted="false">"與 Hermes 分享你的位置"</string>
@@ -2121,7 +2121,7 @@
     <string name="l_9967b30c0dde" formatted="false">"聊天名稱"</string>
     <string name="l_99720da5ba4d" formatted="false">"你會在傍晚處理"</string>
     <string name="l_999768a6a8dc" formatted="false">"Modal 映像檔"</string>
-    <string name="l_999a03e8d245" formatted="false">"Conduit 傳送多久之前的資料。超過 30 天需要 Health Connect 的歷史記錄權限。"</string>
+    <string name="l_999a03e8d245" formatted="false">"CollaborativeIA 傳送多久之前的資料。超過 30 天需要 Health Connect 的歷史記錄權限。"</string>
     <string name="l_999deb74b816" formatted="false">"語音訊息"</string>
     <string name="l_99b6d1ac799c" formatted="false">"這通通話已達到 API 金鑰的時間上限。"</string>
     <string name="l_99bf283734f5" formatted="false">"執行時"</string>
@@ -2146,7 +2146,7 @@
     <string name="l_9a7c85ec846f" formatted="false">"該設定檔中的 Hermes 可以讀取此訂閱源的報告。"</string>
     <string name="l_9a8e0d0f408c" formatted="false">"瀏覽主機上的檔案與資料夾"</string>
     <string name="l_9a976fc228b6" formatted="false">"已選取"</string>
-    <string name="l_9ac53cd61623" formatted="false">"這個主控台沒有提供 Conduit 可以使用的登入方式。"</string>
+    <string name="l_9ac53cd61623" formatted="false">"這個主控台沒有提供 CollaborativeIA 可以使用的登入方式。"</string>
     <string name="l_9ad51deafc41" formatted="false">"搜尋聊天"</string>
     <string name="l_9ad9dc2d2be6" formatted="false">"刪除任務"</string>
     <string name="l_9aede4de3157" formatted="false">"正在與 %s 分享"</string>
@@ -2155,7 +2155,7 @@
     <string name="l_9b0de9ca7cde" formatted="false">"選中了，但報告已滿"</string>
     <string name="l_9b1d8e34862d" formatted="false">"Hermes 暫時無法設定在某個地點提醒的提醒事項。"</string>
     <string name="l_9b1ff2c96b99" formatted="false">"寫入"</string>
-    <string name="l_9b222cd5a406" formatted="false">"Hermes Conduit"</string>
+    <string name="l_9b222cd5a406" formatted="false">"Hermes CollaborativeIA"</string>
     <string name="l_9b4592f9ae45" formatted="false">"正在下載"</string>
     <string name="l_9b5b5a975a4b" formatted="false">"這些問題已失效。"</string>
     <string name="l_9b6569c8a40c" formatted="false">"正在使用技能"</string>
@@ -2187,12 +2187,12 @@
     <string name="l_9d3aa8393424" formatted="false">"Hermes 處理你的請求時遇到問題。"</string>
     <string name="l_9d3ce6ff976b_other" formatted="false">"%s 個儀表板"</string>
     <string name="l_9d43505e8ce8" formatted="false">"實際目錄"</string>
-    <string name="l_9d464a01aaab" formatted="false">"Conduit 無法儲存照片。請再試一次。"</string>
-    <string name="l_9d4caa014be8" formatted="false">"請更新 Hermes 主機上的 Conduit 外掛程式，以查看和刪除已記錄的內容。"</string>
+    <string name="l_9d464a01aaab" formatted="false">"CollaborativeIA 無法儲存照片。請再試一次。"</string>
+    <string name="l_9d4caa014be8" formatted="false">"請更新 Hermes 主機上的 CollaborativeIA 外掛程式，以查看和刪除已記錄的內容。"</string>
     <string name="l_9d4fa861b857" formatted="false">"小變更無需詢問"</string>
-    <string name="l_9d6f96f4eeda" formatted="false">"適用於自帶模型的伺服器，例如託管的即時模型：開啟後它只負責聆聽並朗讀 Hermes 的回覆。對於指向 Conduit 的伺服器（例如 speech-to-speech），請保持關閉。"</string>
+    <string name="l_9d6f96f4eeda" formatted="false">"適用於自帶模型的伺服器，例如託管的即時模型：開啟後它只負責聆聽並朗讀 Hermes 的回覆。對於指向 CollaborativeIA 的伺服器（例如 speech-to-speech），請保持關閉。"</string>
     <string name="l_9d7163be7057" formatted="false">"此聊天尚未執行任何內容。"</string>
-    <string name="l_9d8376ecda47" formatted="false">"Conduit 會依你選擇的詳細程度，將你的位置以端對端加密方式傳送到 %s 設定檔（%s）。它從不經過 Conduit 的通知轉送，Conduit 的開發者也無法看到。"</string>
+    <string name="l_9d8376ecda47" formatted="false">"CollaborativeIA 會依你選擇的詳細程度，將你的位置以端對端加密方式傳送到 %s 設定檔（%s）。它從不經過 CollaborativeIA 的通知轉送，CollaborativeIA 的開發者也無法看到。"</string>
     <string name="l_9d8754aa0c0b" formatted="false">"請先選擇 UnifiedPush 分發器。"</string>
     <string name="l_9d8778367013" formatted="false">"可用（%s，聲音 %s）"</string>
     <string name="l_9d8e401790cb" formatted="false">"無法打開此檔案。"</string>
@@ -2221,7 +2221,7 @@
     <string name="l_9f2cdb4478ee" formatted="false">"你已離開"</string>
     <string name="l_9f3edf3e52a4" formatted="false">"關閉時，Return 會在訊息中換行。"</string>
     <string name="l_9f5cd8a2e880" formatted="false">"重試"</string>
-    <string name="l_9f68014cf4c9" formatted="false">"已下載並驗證。點「安裝」即可更新 Conduit。"</string>
+    <string name="l_9f68014cf4c9" formatted="false">"已下載並驗證。點「安裝」即可更新 CollaborativeIA。"</string>
     <string name="l_9f81414b28d8" formatted="false">"移除最後一個"</string>
     <string name="l_9f8321612e5f" formatted="false">"無法從 Hermes 載入說話聲音。請檢查連線後再試一次。"</string>
     <string name="l_9f85163ffd9c" formatted="false">"已下載的 APK 檔案儲存在應用程式快取中，更新後會自動清理。"</string>
@@ -2261,7 +2261,7 @@
     <string name="l_a1e73952d420" formatted="false">"Hermes 需要你的核准。"</string>
     <string name="l_a1f52cdcb3f2" formatted="false">"終端機"</string>
     <string name="l_a1fffaaafb7c" formatted="false">"列表"</string>
-    <string name="l_a212d061afd7" formatted="false">"Conduit 會連線到你設定的儀表板和閘道。對話和附件由該 Hermes 安裝處理。"</string>
+    <string name="l_a212d061afd7" formatted="false">"CollaborativeIA 會連線到你設定的儀表板和閘道。對話和附件由該 Hermes 安裝處理。"</string>
     <string name="l_a233f21d8cae" formatted="false">"Hermes 想加入聯絡人"</string>
     <string name="l_a23a66018240" formatted="false">"%1$s 已是 %2$s 的資料夾。"</string>
     <string name="l_a2615ee91240" formatted="false">"你的 Hermes 主機沒有傳送密鑰。"</string>
@@ -2292,20 +2292,20 @@
     <string name="l_a3ef6f9faac3" formatted="false">"Kanban 看板動作"</string>
     <string name="l_a3fff48a9af0" formatted="false">"生物辨識鎖定"</string>
     <string name="l_a41dc240ef72" formatted="false">"對方的代理程式：%s"</string>
-    <string name="l_a42dbc1db28d" formatted="false">"「重新連線」只會重新連線到 Conduit。"</string>
+    <string name="l_a42dbc1db28d" formatted="false">"「重新連線」只會重新連線到 CollaborativeIA。"</string>
     <string name="l_a43a362f619e" formatted="false">"目前的傳輸方式"</string>
     <string name="l_a442a7993fc3" formatted="false">"連線測試失敗"</string>
     <string name="l_a479c9c34e87" formatted="false">"下載"</string>
     <string name="l_a4af3b2ceab3" formatted="false">"與聊天相同"</string>
     <string name="l_a4e29452eacd" formatted="false">"沒有響鈴：推播中繼前面的某些東西（如防火牆或封鎖清單）拒絕了你的 Hermes 主機。"</string>
     <string name="l_a4eb7cdda5cc" formatted="false">"新權杖⋯"</string>
-    <string name="l_a5034a6be7d2" formatted="false">"合併的儀表板會在打開 Conduit 時連線，一次最多四個，並在你使用其他儀表板時保持連線，因此可以快速切換。需要你登入的儀表板會等到你打開它時再連線。請開啟兩個或更多。"</string>
+    <string name="l_a5034a6be7d2" formatted="false">"合併的儀表板會在打開 CollaborativeIA 時連線，一次最多四個，並在你使用其他儀表板時保持連線，因此可以快速切換。需要你登入的儀表板會等到你打開它時再連線。請開啟兩個或更多。"</string>
     <string name="l_a52c203d8fee" formatted="false">"Hermes 想變更%s"</string>
     <string name="l_a56516589a39" formatted="false">"未加入"</string>
     <string name="l_a56961d6ca74" formatted="false">"· 已停止"</string>
     <string name="l_a56ac0171b8c" formatted="false">"使用主機預設 Chromium 瀏覽器設定檔的副本瀏覽，包括其中的登入資訊。"</string>
     <string name="l_a56aea2f7f0f" formatted="false">"推播傳輸"</string>
-    <string name="l_a588d9225187" formatted="false">"請在「設定」中允許 Conduit 使用麥克風和語音辨識，才能使用喚醒詞。"</string>
+    <string name="l_a588d9225187" formatted="false">"請在「設定」中允許 CollaborativeIA 使用麥克風和語音辨識，才能使用喚醒詞。"</string>
     <string name="l_a58ddf50c5ea" formatted="false">"寬度"</string>
     <string name="l_a58ffb48a6cf" formatted="false">"報告沒有提到它"</string>
     <string name="l_a5aa418e2e7d" formatted="false">"開啟"</string>
@@ -2331,7 +2331,7 @@
     <string name="l_a68ba60896fb" formatted="false">"不在家時需要存取，又沒有現成的遠端存取方式嗎？請選擇 Tailscale：最簡單的安全選項。"</string>
     <string name="l_a69fcdcb8891" formatted="false">"記憶與委派"</string>
     <string name="l_a6af5376d76d" formatted="false">"記憶供應商"</string>
-    <string name="l_a6b377bc1ba9" formatted="false">"以加密形式保存在 Hermes 的電腦上。Conduit 不保留任何內容，也不會再次顯示。"</string>
+    <string name="l_a6b377bc1ba9" formatted="false">"以加密形式保存在 Hermes 的電腦上。CollaborativeIA 不保留任何內容，也不會再次顯示。"</string>
     <string name="l_a6d5ef8021f7" formatted="false">"此群組已解散。"</string>
     <string name="l_a6dd1b60b9f7" formatted="false">"瀏覽器登入失敗，請再試一次。"</string>
     <string name="l_a6e0858cbd5b" formatted="false">"顯示產物"</string>
@@ -2385,11 +2385,11 @@
     <string name="l_aa1f58e3a845" formatted="false">"Hermes 語音串流逾時。"</string>
     <string name="l_aa635ccc5316" formatted="false">"為你的 Hermes 閘道打造、以觸控為優先的原生用戶端。"</string>
     <string name="l_aa7efffd67c6" formatted="false">"影響中等"</string>
-    <string name="l_aa8d2a2f1770" formatted="false">"Hermes 可以解釋 Conduit 的設定，但不能變更它們。"</string>
+    <string name="l_aa8d2a2f1770" formatted="false">"Hermes 可以解釋 CollaborativeIA 的設定，但不能變更它們。"</string>
     <string name="l_aa9d2e30ab02" formatted="false">"允許 Hermes 打電話給我"</string>
     <string name="l_aa9de34f83f5" formatted="false">"%s 將可以再次給它傳訊息或停止它。"</string>
     <string name="l_aaab6c32ad7d" formatted="false">"為看不到圖片的聊天模型讀取圖片和截圖。"</string>
-    <string name="l_aab6042454d8" formatted="false">"Hermes 的回應這個版本的 Conduit 無法理解。請更新 Conduit 後再試。"</string>
+    <string name="l_aab6042454d8" formatted="false">"Hermes 的回應這個版本的 CollaborativeIA 無法理解。請更新 CollaborativeIA 後再試。"</string>
     <string name="l_aacc7f59e36f" formatted="false">"你的行事曆"</string>
     <string name="l_aad068b57785" formatted="false">"帳號和存取權限"</string>
     <string name="l_aae59f9dbbc0" formatted="false">"健身"</string>
@@ -2400,7 +2400,7 @@
     <string name="l_ab23fbe6eeaf" formatted="false">"全部標為已讀"</string>
     <string name="l_ab2e26dd8b88" formatted="false">"外掛"</string>
     <string name="l_ab2f3d277345" formatted="false">"無法重新載入此頁面。正在顯示先前的副本。"</string>
-    <string name="l_ab3609cb5cd8" formatted="false">"推播中繼器的回應是 Conduit 無法理解的內容。"</string>
+    <string name="l_ab3609cb5cd8" formatted="false">"推播中繼器的回應是 CollaborativeIA 無法理解的內容。"</string>
     <string name="l_ab45a568cb42" formatted="false">"無法讀取 %s。"</string>
     <string name="l_ab45ae5b415e" formatted="false">"輸入驗證碼"</string>
     <string name="l_ab5641bb2a70" formatted="false">"%s 已回覆完畢。"</string>
@@ -2426,7 +2426,7 @@
     <string name="l_acbb9e004bb3" formatted="false">"已發現"</string>
     <string name="l_acc0cf9ba019" formatted="false">"已附加影像"</string>
     <string name="l_accd4b912118" formatted="false">"檢視原始碼"</string>
-    <string name="l_acd08c202a0f" formatted="false">"這個主控台要求透過其登入服務登入，Conduit 目前還無法開啟。"</string>
+    <string name="l_acd08c202a0f" formatted="false">"這個主控台要求透過其登入服務登入，CollaborativeIA 目前還無法開啟。"</string>
     <string name="l_acdac205f5e2" formatted="false">"音訊"</string>
     <string name="l_acdbe266398c" formatted="false">"為工作區命名，並加入一或多個資料夾。"</string>
     <string name="l_ace279ad49dc" formatted="false">"移除已配對的閘道器"</string>
@@ -2482,8 +2482,8 @@
     <string name="l_afe36da67645" formatted="false">"1 年"</string>
     <string name="l_afea59a3523b" formatted="false">"背景處理程序已完成"</string>
     <string name="l_b013d0796330_other" formatted="false">"%s 個代理正在執行"</string>
-    <string name="l_b0180962e790" formatted="false">"Hermes Conduit 是獨立的用戶端，與 Nous Research 沒有關聯，也未獲其背書。© 2026 Hermes Conduit。"</string>
-    <string name="l_b0555bc229ec" formatted="false">"以下是透過區域網路連接 Conduit 所需的項目："</string>
+    <string name="l_b0180962e790" formatted="false">"Hermes CollaborativeIA 是獨立的用戶端，與 Nous Research 沒有關聯，也未獲其背書。© 2026 Hermes CollaborativeIA。"</string>
+    <string name="l_b0555bc229ec" formatted="false">"以下是透過區域網路連接 CollaborativeIA 所需的項目："</string>
     <string name="l_b06792894d44" formatted="false">"伺服器位址"</string>
     <string name="l_b09bc0a0243c" formatted="false">"你的自動化為 Hermes 記錄的內容"</string>
     <string name="l_b0ae61778d5c" formatted="false">"這些檔案超過了有其他人代理程式的群組可與他們分享的 %1$s MB：%2$s。"</string>
@@ -2525,8 +2525,8 @@
     <string name="l_b3cc660b9187" formatted="false">"Pulse"</string>
     <string name="l_b3da70258296" formatted="false">"已解鎖"</string>
     <string name="l_b3f85420876d" formatted="false">"顯示全部"</string>
-    <string name="l_b419ca65a423" formatted="false">"請更新 Hermes 主機上的 Conduit 外掛，以使用你自己的語音伺服器。"</string>
-    <string name="l_b42dee244598" formatted="false">"選擇你自己傳送的訊息和 Conduit 強調元素的顏色。"</string>
+    <string name="l_b419ca65a423" formatted="false">"請更新 Hermes 主機上的 CollaborativeIA 外掛，以使用你自己的語音伺服器。"</string>
+    <string name="l_b42dee244598" formatted="false">"選擇你自己傳送的訊息和 CollaborativeIA 強調元素的顏色。"</string>
     <string name="l_b43624f6f46c" formatted="false">"與 Hermes 交談時"</string>
     <string name="l_b4421a58e4f7" formatted="false">"開啟機器人聊天"</string>
     <string name="l_b4477a754717" formatted="false">"將此對話分支為新聊天"</string>
@@ -2551,7 +2551,7 @@
     <string name="l_b5f406d04c26" formatted="false">"Hermes 想啟動一個計時器"</string>
     <string name="l_b5f9bc0133b7" formatted="false">"在無法復原的步驟前，工作流程會等待你本人的同意，而不只是 %s 的。"</string>
     <string name="l_b64bc7cd15ef" formatted="false">"連線到儀表板時，檢查 HTTPS 和憑證的問題。"</string>
-    <string name="l_b653ca1eab67" formatted="false">"Hermes Conduit for Android"</string>
+    <string name="l_b653ca1eab67" formatted="false">"Hermes CollaborativeIA for Android"</string>
     <string name="l_b65463cb6a42" formatted="false">"連線"</string>
     <string name="l_b68734c25910" formatted="false">"已新增"</string>
     <string name="l_b68bdae4b92d" formatted="false">"登入儀表板的方式。"</string>
@@ -2566,14 +2566,14 @@
     <string name="l_b71314adf1d5" formatted="false">"Hermes 無法使用已關閉的工具。"</string>
     <string name="l_b7132a7ae678" formatted="false">"在螢幕上輸入"</string>
     <string name="l_b71c421a710c" formatted="false">"郵寄地址"</string>
-    <string name="l_b7372871c73a" formatted="false">"選擇 Conduit 在此裝置上的外觀。"</string>
+    <string name="l_b7372871c73a" formatted="false">"選擇 CollaborativeIA 在此裝置上的外觀。"</string>
     <string name="l_b74c7f2dabb6" formatted="false">"刪除排程工作？"</string>
     <string name="l_b75ce6ca8451" formatted="false">"GitHub 中繼資料與校驗和檔案的發行版校驗和不符"</string>
     <string name="l_b76151e6b3b2" formatted="false">"按 Return 鍵傳送"</string>
     <string name="l_b76ad5455130" formatted="false">"%s 個字元"</string>
     <string name="l_b76aee974c5b" formatted="false">"相同"</string>
     <string name="l_b77044236620" formatted="false">"直接加入，不詢問"</string>
-    <string name="l_b77a751c451b" formatted="false">"更新此主機上的 Conduit 外掛程式，即可查看此聊天的 token 與費用。"</string>
+    <string name="l_b77a751c451b" formatted="false">"更新此主機上的 CollaborativeIA 外掛程式，即可查看此聊天的 token 與費用。"</string>
     <string name="l_b77bb4c57967" formatted="false">"%s 的來電在等待後會自動接通。響鈴時按拒絕即可停止。你通話中時來電不會自動接聽。App 關閉時，Android 可能會讓電話一直響到你點「接聽」。"</string>
     <string name="l_b77e3eeab7be" formatted="false">"無法在此 Hermes 伺服器上使用 Gemini Live：%s"</string>
     <string name="l_b77ecd9e93cf" formatted="false">"輸入你的主控台位址，或掃描 Hermes 列印的 QR code。"</string>
@@ -2585,7 +2585,7 @@
     <string name="l_b7f766f4cdc7" formatted="false">"請使用你的 Cloudflare Access 政策允許的帳號登入。"</string>
     <string name="l_b7fcc14eaf84" formatted="false">"完成，繼續"</string>
     <string name="l_b8004e353250" formatted="false">"無法載入外掛：%s"</string>
-    <string name="l_b826e3401c95" formatted="false">"Conduit 無法連線到 Hermes。你的截圖已保留，Hermes 恢復後會附加到聊天中。"</string>
+    <string name="l_b826e3401c95" formatted="false">"CollaborativeIA 無法連線到 Hermes。你的截圖已保留，Hermes 恢復後會附加到聊天中。"</string>
     <string name="l_b83031b76e0a" formatted="false">"· 略過"</string>
     <string name="l_b8499d467d11" formatted="false">"語音通話"</string>
     <string name="l_b871b58dad5e" formatted="false">"摘要長聊天，讓它仍能放進模型的上下文。"</string>
@@ -2593,17 +2593,17 @@
     <string name="l_b885f32fa728" formatted="false">"Hermes 沒有回應。請下拉重新整理或再試一次。"</string>
     <string name="l_b88cd8a24201" formatted="false">"朗讀回覆"</string>
     <string name="l_b88ef825a060" formatted="false">"%1$s 的工作 · %2$s · %3$s"</string>
-    <string name="l_b8a0bdb38678" formatted="false">"Conduit 無法連線到 Hermes，因此其保留的內容未被刪除。連線後請再試一次。"</string>
+    <string name="l_b8a0bdb38678" formatted="false">"CollaborativeIA 無法連線到 Hermes，因此其保留的內容未被刪除。連線後請再試一次。"</string>
     <string name="l_b8b33a9c2f6f" formatted="false">"背景代理程式完成"</string>
     <string name="l_b8be089f214e" formatted="false">"無法連線到主機。"</string>
-    <string name="l_b8cf23fad51c" formatted="false">"已暫停：請更新此主機上的 Conduit 外掛以分享你的位置。"</string>
+    <string name="l_b8cf23fad51c" formatted="false">"已暫停：請更新此主機上的 CollaborativeIA 外掛以分享你的位置。"</string>
     <string name="l_b8d012c2004f" formatted="false">"需要核准"</string>
     <string name="l_b8d7acaede1f" formatted="false">"受保護的近期訊息"</string>
     <string name="l_b8d8f63e75fe" formatted="false">"此設定檔目前沒有未讀聊天。"</string>
     <string name="l_b8fb43d5dfb6" formatted="false">"折疊長回覆"</string>
     <string name="l_b8fc01f5df19" formatted="false">"請為群組聊天選擇 2 到 6 個機器人。"</string>
     <string name="l_b900f246fc47" formatted="false">"與 Hermes 的連線已中斷，登入已停止。請再試一次。"</string>
-    <string name="l_b906deff5668" formatted="false">"會朗讀目前開啟聊天中到達的每一則回覆，不論訊息是你輸入還是聽寫的。可從播放器或喇叭按鈕停止。朗讀只會在 Conduit 畫面開啟時開始，然後會在手機鎖定後繼續。"</string>
+    <string name="l_b906deff5668" formatted="false">"會朗讀目前開啟聊天中到達的每一則回覆，不論訊息是你輸入還是聽寫的。可從播放器或喇叭按鈕停止。朗讀只會在 CollaborativeIA 畫面開啟時開始，然後會在手機鎖定後繼續。"</string>
     <string name="l_b90e486d6ac2" formatted="false">"顯示此聊天的代理和背景程序"</string>
     <string name="l_b90e8969f750" formatted="false">"女性 · 日本"</string>
     <string name="l_b92d51bc9701" formatted="false">"無法在此 Hermes 伺服器上使用 GPT-Live：%s"</string>
@@ -2647,7 +2647,7 @@
     <string name="l_bc4359231d61" formatted="false">"健身房"</string>
     <string name="l_bc4a7cb202c8" formatted="false">"登出 %s 以及這台裝置上的所有設定檔。"</string>
     <string name="l_bc7e56279678" formatted="false">"此主機尚未設定螢幕"</string>
-    <string name="l_bc857db07872" formatted="false">"Hermes 會告訴你要在 Conduit 中輸入的位址。"</string>
+    <string name="l_bc857db07872" formatted="false">"Hermes 會告訴你要在 CollaborativeIA 中輸入的位址。"</string>
     <string name="l_bc8691ad0672" formatted="false">"暫停，直到我重新開啟"</string>
     <string name="l_bce06414177f" formatted="false">"搜尋"</string>
     <string name="l_bcfc8dba0808" formatted="false">"這不會改變工作流程可以做的事：它們的核准仍依「安全」中的設定。"</string>
@@ -2714,11 +2714,11 @@
     <string name="l_c242e28b953c" formatted="false">"核准與安全性"</string>
     <string name="l_c27ab910edb6" formatted="false">"背景複盤"</string>
     <string name="l_c27e0a87b152" formatted="false">"無法檢查更新：%s"</string>
-    <string name="l_c2a0e7219f5e" formatted="false">"開啟 Conduit"</string>
+    <string name="l_c2a0e7219f5e" formatted="false">"開啟 CollaborativeIA"</string>
     <string name="l_c2a6e3eaf7b9" formatted="false">"已要求停止。"</string>
     <string name="l_c2a70544be54" formatted="false">"尚未建立類別。"</string>
     <string name="l_c2c6abc1f6b0" formatted="false">"圖片已儲存，但外觀設定未儲存。"</string>
-    <string name="l_c2da9ec2ab45" formatted="false">"這會刪除所有儀表板已儲存的聊天列表、對話副本、圖片、指令備註以及每個畫面上次顯示的內容。Hermes 上不會有任何變化，Conduit 會在你使用時重新儲存，但 Hermes 不保留的指令備註不會恢復。"</string>
+    <string name="l_c2da9ec2ab45" formatted="false">"這會刪除所有儀表板已儲存的聊天列表、對話副本、圖片、指令備註以及每個畫面上次顯示的內容。Hermes 上不會有任何變化，CollaborativeIA 會在你使用時重新儲存，但 Hermes 不保留的指令備註不會恢復。"</string>
     <string name="l_c2dcef472d10" formatted="false">"聽寫與語音訊息"</string>
     <string name="l_c2de18b8621c" formatted="false">"邀請已到期"</string>
     <string name="l_c2f9b7b4897f" formatted="false">"已連線"</string>
@@ -2734,7 +2734,7 @@
     <string name="l_c3e4338c75ff" formatted="false">"此 Hermes 還沒有憑證保險庫。請將 Hermes 更新到 0.23 或更新版本，以便在這裡保存登入資訊。"</string>
     <string name="l_c3eb2a20e4dd" formatted="false">"安裝前值得看一看"</string>
     <string name="l_c40500652307" formatted="false">"2FA 驗證碼"</string>
-    <string name="l_c40b5810226c" formatted="false">"請在 Android 設定中允許 Conduit 安裝應用程式，以完成更新。"</string>
+    <string name="l_c40b5810226c" formatted="false">"請在 Android 設定中允許 CollaborativeIA 安裝應用程式，以完成更新。"</string>
     <string name="l_c41387a0ef2e" formatted="false">"看板描述"</string>
     <string name="l_c44b69d3526e" formatted="false">"子代理程式"</string>
     <string name="l_c454869975a3" formatted="false">"沒有專案"</string>
@@ -2752,7 +2752,7 @@
     <string name="l_c4f8d16b02c5" formatted="false">"點「新增」即可在群組聊天中聚集機器人。"</string>
     <string name="l_c50108d610fa" formatted="false">"選擇連線方式"</string>
     <string name="l_c503af54cc9e" formatted="false">"你的手機"</string>
-    <string name="l_c504c5ed265b" formatted="false">"更新套件 ID 與 Conduit 不符。"</string>
+    <string name="l_c504c5ed265b" formatted="false">"更新套件 ID 與 CollaborativeIA 不符。"</string>
     <string name="l_c50737acec8e" formatted="false">"未來 60 天"</string>
     <string name="l_c513b8692285" formatted="false">"最小"</string>
     <string name="l_c518fb067439" formatted="false">"聆聽"</string>
@@ -2777,7 +2777,7 @@
     <string name="l_c6b084f600ab" formatted="false">"尚無工具"</string>
     <string name="l_c6ce5de260bc" formatted="false">"拷貝提示詞"</string>
     <string name="l_c6f71d85aeaa" formatted="false">"負責人"</string>
-    <string name="l_c70aae04fcaa" formatted="false">"Bot Chat"</string>
+    <string name="l_c70aae04fcaa" formatted="false">"Agent Chat"</string>
     <string name="l_c7200c1d446c" formatted="false">"主控台的回應出乎預期，請再試一次。"</string>
     <string name="l_c7223629677f" formatted="false">"Hermes 發生問題：%s。請查看 Hermes 記錄，然後再試一次。"</string>
     <string name="l_c72770b89257" formatted="false">"描述或個性未儲存。"</string>
@@ -2833,13 +2833,13 @@
     <string name="l_ca2414298ccb" formatted="false">"可以再啟動委派代理程式的層數。1 表示委派代理程式不能再啟動。"</string>
     <string name="l_ca3ce8f32f77" formatted="false">"搜尋 App"</string>
     <string name="l_ca4a7357765b" formatted="false">"語音需要注意"</string>
-    <string name="l_ca4de936f623" formatted="false">"Conduit 會檢查儀表板位址及其登入方式，只有在你輸入了使用者名稱和密碼時才會試用。不會儲存任何內容，Conduit 也還不會連線：你會在「檢閱」畫面上確認所有內容。"</string>
+    <string name="l_ca4de936f623" formatted="false">"CollaborativeIA 會檢查儀表板位址及其登入方式，只有在你輸入了使用者名稱和密碼時才會試用。不會儲存任何內容，CollaborativeIA 也還不會連線：你會在「檢閱」畫面上確認所有內容。"</string>
     <string name="l_ca7dec8eec42" formatted="false">"Pulse 注意到一件事"</string>
-    <string name="l_ca8618d65111" formatted="false">"當 Conduit 和 Hermes 電腦位於同一個家用或區域網路時使用。"</string>
+    <string name="l_ca8618d65111" formatted="false">"當 CollaborativeIA 和 Hermes 電腦位於同一個家用或區域網路時使用。"</string>
     <string name="l_caa17a601878" formatted="false">"已暫停：主機拒絕了上傳（%s）。"</string>
     <string name="l_caa1ce7c624c" formatted="false">"找不到你的位置。"</string>
     <string name="l_caaf33e7992b" formatted="false">"持卡人姓名（選填）"</string>
-    <string name="l_cafa53d42884" formatted="false">"只有在 Android 允許 Conduit 隨時使用你的位置時，「經過時」才會注意到你附近的商店。在下一個畫面，請為位置選擇「一律允許」。"</string>
+    <string name="l_cafa53d42884" formatted="false">"只有在 Android 允許 CollaborativeIA 隨時使用你的位置時，「經過時」才會注意到你附近的商店。在下一個畫面，請為位置選擇「一律允許」。"</string>
     <string name="l_cb0cb170d106" formatted="false">"伺服器"</string>
     <string name="l_cb0f2fa38e3c" formatted="false">"分享你選擇的聯絡人"</string>
     <string name="l_cb169170e08d" formatted="false">"https://hermes.example.com 或 http://100.x.y.z:9119"</string>
@@ -2851,8 +2851,8 @@
     <string name="l_cb79cdf92800" formatted="false">"先前已略過"</string>
     <string name="l_cb9ce97bfc9a" formatted="false">"教訓"</string>
     <string name="l_cba5b48143ab" formatted="false">"合併儀表板"</string>
-    <string name="l_cbc7904e5cb1" formatted="false">"Conduit 無法連線到推播中繼器。請檢查此裝置的網路連線後再試一次。"</string>
-    <string name="l_cbdd3be8a1eb" formatted="false">"Conduit 會開啟你的瀏覽器讓你登入。完成後回到這裡，Conduit 就會連線。"</string>
+    <string name="l_cbc7904e5cb1" formatted="false">"CollaborativeIA 無法連線到推播中繼器。請檢查此裝置的網路連線後再試一次。"</string>
+    <string name="l_cbdd3be8a1eb" formatted="false">"CollaborativeIA 會開啟你的瀏覽器讓你登入。完成後回到這裡，CollaborativeIA 就會連線。"</string>
     <string name="l_cc11b3a28fa3" formatted="false">"上下文"</string>
     <string name="l_cc2147f0bad4" formatted="false">"若登入被拒絕，請重新連線。"</string>
     <string name="l_cc22d984c3b1_other" formatted="false">"%s 個工具"</string>
@@ -2874,7 +2874,7 @@
     <string name="l_cd32c0f50ee4" formatted="false">"推理強度"</string>
     <string name="l_cd3e9b3e4476" formatted="false">"你在哪裡"</string>
     <string name="l_cd79df1a2ee0" formatted="false">"當委派代理程式的背景命令完成或符合監看內容時通知聊天。"</string>
-    <string name="l_cd9ed58faf5f" formatted="false">"讀取機器人的工作流在工作時的報告，並在某個工作流可能影響另一個時告訴它的 Bot Chat。"</string>
+    <string name="l_cd9ed58faf5f" formatted="false">"讀取機器人的工作流在工作時的報告，並在某個工作流可能影響另一個時告訴它的 Agent Chat。"</string>
     <string name="l_cdbbe5147945" formatted="false">"%1$s 超過了有其他人代理程式的群組可與他們分享的 %2$s MB。"</string>
     <string name="l_cdd7bb2816b7" formatted="false">"設定"</string>
     <string name="l_cde9afba0616" formatted="false">"建立新密鑰"</string>
@@ -2884,7 +2884,7 @@
     <string name="l_ce96f49e6ed9" formatted="false">"Hermes 正在加入提醒事項"</string>
     <string name="l_ceacaaf529a3" formatted="false">"來自 Hermes"</string>
     <string name="l_ceaec999d676" formatted="false">"已複製 %s 指令"</string>
-    <string name="l_cec9e3725077" formatted="false">"這不是 Conduit 配對碼。"</string>
+    <string name="l_cec9e3725077" formatted="false">"這不是 CollaborativeIA 配對碼。"</string>
     <string name="l_ced7d4a794fd" formatted="false">"繼續編輯"</string>
     <string name="l_cedb394bea65" formatted="false">"必要時會調整你的顏色，確保文字在淺色和深色模式下都清楚易讀。"</string>
     <string name="l_cef2fe093b68" formatted="false">"再試一次"</string>
@@ -2898,7 +2898,7 @@
     <string name="l_cf765512cc6d" formatted="false">"傳送中…"</string>
     <string name="l_cf9b77061f7b" formatted="false">"打開"</string>
     <string name="l_cfc853bf81c3" formatted="false">"與你連結的人邀請你加入一個群組。"</string>
-    <string name="l_cfcde694072f" formatted="false">"Conduit 已連到伺服器，但伺服器拒絕了這台裝置。如果代理伺服器、防火牆或存取清單只允許部分網路，請從允許的網路連線，例如你的 VPN、Tailscale 或家裡的 Wi-Fi。"</string>
+    <string name="l_cfcde694072f" formatted="false">"CollaborativeIA 已連到伺服器，但伺服器拒絕了這台裝置。如果代理伺服器、防火牆或存取清單只允許部分網路，請從允許的網路連線，例如你的 VPN、Tailscale 或家裡的 Wi-Fi。"</string>
     <string name="l_cfe1ada89606" formatted="false">"開關已在別處更改。現在顯示的是目前設定；請再試一次。"</string>
     <string name="l_cfea419c3b4e" formatted="false">"套用"</string>
     <string name="l_cfece1a3ac07" formatted="false">"還沒有工作"</string>
@@ -2957,7 +2957,7 @@
     <string name="l_d2fc73ff49a6" formatted="false">"留空即可沿用看板的專案目錄。"</string>
     <string name="l_d323c9b6ca37" formatted="false">"像一般來電一樣響鈴"</string>
     <string name="l_d325fcd91938" formatted="false">"排隊"</string>
-    <string name="l_d32f82b5edf7" formatted="false">"選擇 Conduit 要跟隨 Hermes、一律顯示，還是永不顯示維護更新。"</string>
+    <string name="l_d32f82b5edf7" formatted="false">"選擇 CollaborativeIA 要跟隨 Hermes、一律顯示，還是永不顯示維護更新。"</string>
     <string name="l_d346d1872ebb" formatted="false">"停止回覆和背景程序"</string>
     <string name="l_d34cc732a84c" formatted="false">"此核准請求已在其他地方回覆。"</string>
     <string name="l_d34d1bb4f934" formatted="false">"你的語音伺服器尚未請求文字。請在伺服器上設定位址和密鑰，然後重新啟動。"</string>
@@ -2969,7 +2969,7 @@
     <string name="l_d3ba172374f9" formatted="false">"無法載入模型。"</string>
     <string name="l_d3d1daaed9e8" formatted="false">"配對所有機器人"</string>
     <string name="l_d3f4cb898fbe" formatted="false">"重新命名"</string>
-    <string name="l_d3fac1457ad3" formatted="false">"將相機對準電腦上 Conduit 顯示的條碼。"</string>
+    <string name="l_d3fac1457ad3" formatted="false">"將相機對準電腦上 CollaborativeIA 顯示的條碼。"</string>
     <string name="l_d404968ea90b" formatted="false">"中"</string>
     <string name="l_d405ff78527c" formatted="false">"Hermes 會辨識其電腦上安裝的密碼管理工具。第一次需要從中取得登入資訊時，它會請你解鎖；Hermes 的記憶體中只保留管理工具的工作階段，絕不保留你的主密碼。"</string>
     <string name="l_d420052d31cc" formatted="false">"每隔…"</string>
@@ -3054,7 +3054,7 @@
     <string name="l_d9f8096f8823" formatted="false">"女性 · 英國"</string>
     <string name="l_d9fb64e46192" formatted="false">"無法拒絕：%s"</string>
     <string name="l_da15692ca2d5" formatted="false">"取消麥克風靜音"</string>
-    <string name="l_da166a112623" formatted="false">"Conduit 也有電腦版"</string>
+    <string name="l_da166a112623" formatted="false">"CollaborativeIA 也有電腦版"</string>
     <string name="l_da16e5ae58e1" formatted="false">"讀取和加入"</string>
     <string name="l_da24830f1f70" formatted="false">"昨天"</string>
     <string name="l_da33ddcb584a" formatted="false">"老師"</string>
@@ -3102,14 +3102,14 @@
     <string name="l_dd4e998b70e8" formatted="false">"Cloudflare 用戶端密鑰"</string>
     <string name="l_dd7a517fe12c" formatted="false">"需要認證資訊"</string>
     <string name="l_dd8a4502f45d" formatted="false">"「%s」卡片何時通知你"</string>
-    <string name="l_dda067c949cb" formatted="false">"當你請 Hermes 變更某項設定時，Conduit 會顯示該變更並等待你核准。"</string>
+    <string name="l_dda067c949cb" formatted="false">"當你請 Hermes 變更某項設定時，CollaborativeIA 會顯示該變更並等待你核准。"</string>
     <string name="l_ddb64ed3b1df" formatted="false">"與聽寫相同"</string>
     <string name="l_de00d27f4bc5" formatted="false">"Qwen Live 憑證無效。"</string>
     <string name="l_de1ac042ae63" formatted="false">"正在向 Hermes 確認⋯"</string>
     <string name="l_de2ab6b6f68d" formatted="false">"僅需要你處理"</string>
     <string name="l_de314fa0c9d9" formatted="false">"嚴重程度"</string>
     <string name="l_de4c4faf8aac" formatted="false">"僅記在看板上"</string>
-    <string name="l_de4f9686703d" formatted="false">"請幫我的 Hermes 主控台建立免費的 Cloudflare Tunnel，讓我不用 Tailscale 也能隨處使用 Conduit：先用快速通道即可（cloudflared tunnel --url http://localhost:&lt;主控台連接埠&gt;），若我有自有網域則用命名通道。請保持主控台驗證開啟，並告訴我要在 Conduit 輸入的確切 HTTPS 位址。"</string>
+    <string name="l_de4f9686703d" formatted="false">"請幫我的 Hermes 主控台建立免費的 Cloudflare Tunnel，讓我不用 Tailscale 也能隨處使用 CollaborativeIA：先用快速通道即可（cloudflared tunnel --url http://localhost:&lt;主控台連接埠&gt;），若我有自有網域則用命名通道。請保持主控台驗證開啟，並告訴我要在 CollaborativeIA 輸入的確切 HTTPS 位址。"</string>
     <string name="l_de60d57234d0" formatted="false">"體重、體脂、身高、瘦體重"</string>
     <string name="l_de69d54d09d5_other" formatted="false">"變更了 %s 個檔案"</string>
     <string name="l_de6b911b8e27" formatted="false">"委派代理程式逾時"</string>
@@ -3139,7 +3139,7 @@
     <string name="l_dff1b7baf783" formatted="false">"無法確認這個機器人的聊天室，請再試一次。"</string>
     <string name="l_e0049a66519c" formatted="false">"開啟"</string>
     <string name="l_e00ac23f2ac2" formatted="false">"類型"</string>
-    <string name="l_e015d133e738" formatted="false">"幫我透過 Tailscale 或 HTTPS 將執行 Conduit 的 Android 手機連線到這個 Hermes 主控台，若可用的話請列印 QR code。"</string>
+    <string name="l_e015d133e738" formatted="false">"幫我透過 Tailscale 或 HTTPS 將執行 CollaborativeIA 的 Android 手機連線到這個 Hermes 主控台，若可用的話請列印 QR code。"</string>
     <string name="l_e017b13f7cf4" formatted="false">"關閉代碼 %s"</string>
     <string name="l_e01fa717bacc" formatted="false">"離線"</string>
     <string name="l_e02bd35dd5b6" formatted="false">"標籤，例如 GitHub 工作帳號"</string>
@@ -3148,7 +3148,7 @@
     <string name="l_e0656033011e" formatted="false">"發布管道"</string>
     <string name="l_e06a33d6a57b" formatted="false">"跳到最下方"</string>
     <string name="l_e09212c7d3ea" formatted="false">"技能"</string>
-    <string name="l_e0a5da8d7ac3" formatted="false">"Live 通話由此伺服器自己的模型回答，其他通話的每一輪對話由 Conduit 外掛在此伺服器上負責，因此無需在伺服器上進行任何設定。"</string>
+    <string name="l_e0a5da8d7ac3" formatted="false">"Live 通話由此伺服器自己的模型回答，其他通話的每一輪對話由 CollaborativeIA 外掛在此伺服器上負責，因此無需在伺服器上進行任何設定。"</string>
     <string name="l_e0aa7b10d29c" formatted="false">"此請求已失效。"</string>
     <string name="l_e0aafffa028c" formatted="false">"已回答"</string>
     <string name="l_e0bc10747e6a" formatted="false">"Pulse 提到了這件事：%s\n\n幫我做好準備。"</string>
@@ -3167,7 +3167,7 @@
     <string name="l_e1f9d809f127" formatted="false">"直接連線會透過你加密的主控台工作階段抓取提醒。若你與推播中繼器配對，中繼器的 E2EE 金鑰會自動佈建。"</string>
     <string name="l_e214b8a29923" formatted="false">"文件"</string>
     <string name="l_e21602583ad0" formatted="false">"委派代理程式命令提醒"</string>
-    <string name="l_e235cb45b663" formatted="false">"Conduit 無法重新開啟該聊天，因此未傳送任何內容。請在 Conduit 中開啟它後再試一次。"</string>
+    <string name="l_e235cb45b663" formatted="false">"CollaborativeIA 無法重新開啟該聊天，因此未傳送任何內容。請在 CollaborativeIA 中開啟它後再試一次。"</string>
     <string name="l_e245c1092721" formatted="false">"無法載入報告"</string>
     <string name="l_e25c45d64396" formatted="false">"首次通話前會詢問"</string>
     <string name="l_e25d89fd0695" formatted="false">"將提示詞排入下一個回合"</string>
@@ -3289,16 +3289,16 @@
     <string name="l_ead19fb822ee" formatted="false">"超快"</string>
     <string name="l_eafb556167bc" formatted="false">"正在朗讀"</string>
     <string name="l_eb0c254ec917" formatted="false">"此主機沒有 sudo。請自行在主機上執行安裝指令。"</string>
-    <string name="l_eb20ab3bfc04" formatted="false">"更新 Conduit 外掛程式"</string>
+    <string name="l_eb20ab3bfc04" formatted="false">"更新 CollaborativeIA 外掛程式"</string>
     <string name="l_eb28210f7a63" formatted="false">"家用網路和 Tailscale 位址可以直接使用 ws://。網際網路上的伺服器需要 wss://。"</string>
     <string name="l_eb56239e9449" formatted="false">"取消釘選訊息"</string>
     <string name="l_eb5c5fd780b9" formatted="false">"你的語音伺服器沒有詢問 Hermes 就作答了。請確認它的模型位址和密鑰與「設定」&gt;「語音」&gt;「Local Live」一致，然後重新啟動它。"</string>
     <string name="l_eb9a4bc1c0c1" formatted="false">"日期"</string>
-    <string name="l_eba4d104fa2a" formatted="false">"Conduit 未能及時連上 Hermes。點一下以在聊天中回答。"</string>
+    <string name="l_eba4d104fa2a" formatted="false">"CollaborativeIA 未能及時連上 Hermes。點一下以在聊天中回答。"</string>
     <string name="l_ebb560fedff4" formatted="false">"適用於會檢查標頭的反向代理伺服器，例如 Pangolin、Traefik 或 nginx。只會透過 HTTPS 傳送到此伺服器。"</string>
     <string name="l_ebb617f368dc" formatted="false">"移除 %s？"</string>
     <string name="l_ebb7e14b1c9c" formatted="false">"群組名稱"</string>
-    <string name="l_ebd767809c05" formatted="false">"請更新 Hermes 主機上的 Conduit 外掛程式以分享健康資料。"</string>
+    <string name="l_ebd767809c05" formatted="false">"請更新 Hermes 主機上的 CollaborativeIA 外掛程式以分享健康資料。"</string>
     <string name="l_ebe9e51ee7ca" formatted="false">"嘗試次數過多。請稍候一分鐘再試。"</string>
     <string name="l_ebf9b78344e7" formatted="false">"局部多雲"</string>
     <string name="l_ebff91eb0fc5" formatted="false">"Hermes 需要確認後才能使用此模型。"</string>
@@ -3307,7 +3307,7 @@
     <string name="l_ec1d304c1e14" formatted="false">"連線後傳送"</string>
     <string name="l_ec23088006eb" formatted="false">"允許 Hermes 保留相關的工作記憶。"</string>
     <string name="l_ec23f0156b28" formatted="false">"%s 的動作"</string>
-    <string name="l_ec544a99f3f8" formatted="false">"這支手機沒有在留意商店：在「設定」&gt;「位置」中，在背景以「精確」模式分享，並允許 Conduit 隨時使用位置且開啟精確定位。"</string>
+    <string name="l_ec544a99f3f8" formatted="false">"這支手機沒有在留意商店：在「設定」&gt;「位置」中，在背景以「精確」模式分享，並允許 CollaborativeIA 隨時使用位置且開啟精確定位。"</string>
     <string name="l_ec7012cc15db" formatted="false">"停止螢幕"</string>
     <string name="l_ec724e74d043" formatted="false">"此 Hermes 主控台尚未啟用 Pulse。"</string>
     <string name="l_ec7b59833520" formatted="false">"輪次"</string>
@@ -3328,7 +3328,7 @@
     <string name="l_ed6683c9b203" formatted="false">"不安全的連線：此 http:// 位址不在私人或 Tailscale 網路中。"</string>
     <string name="l_ed73a79fbd35" formatted="false">"請輸入卡號。"</string>
     <string name="l_ed7acbbe5b24" formatted="false">"此訂閱源已不在其主機上。"</string>
-    <string name="l_ed89630c4cb5" formatted="false">"Conduit 會將你選擇的健康資料以端對端加密方式傳送到 %2$s 上的「%1$s」設定檔。資料絕不會經過 Conduit 的通知中繼，Conduit 的開發者也無法查看。"</string>
+    <string name="l_ed89630c4cb5" formatted="false">"CollaborativeIA 會將你選擇的健康資料以端對端加密方式傳送到 %2$s 上的「%1$s」設定檔。資料絕不會經過 CollaborativeIA 的通知中繼，CollaborativeIA 的開發者也無法查看。"</string>
     <string name="l_ed95b95175b9" formatted="false">"設定 Pulse 聊天"</string>
     <string name="l_ed9b6e3eb7af" formatted="false">"重新啟動後"</string>
     <string name="l_eda498e89212_other" formatted="false">"顯示全部 %s 行"</string>
@@ -3355,7 +3355,7 @@
     <string name="l_ef0b8488af1f" formatted="false">"你的 Hermes 儀表板正在執行嗎？"</string>
     <string name="l_ef7ec816998a" formatted="false">"儲存在"</string>
     <string name="l_ef80abdcc901" formatted="false">"允許 Hermes 使用 %s"</string>
-    <string name="l_ef8c659daf55" formatted="false">"這支手機沒有在留意商店：你的已儲存地點已用滿 Android 允許 Conduit 留意的全部地點。請在「設定」&gt;「位置」中移除一個地點來騰出名額。"</string>
+    <string name="l_ef8c659daf55" formatted="false">"這支手機沒有在留意商店：你的已儲存地點已用滿 Android 允許 CollaborativeIA 留意的全部地點。請在「設定」&gt;「位置」中移除一個地點來騰出名額。"</string>
     <string name="l_ef8eb6f258b7" formatted="false">"太小，不值得提"</string>
     <string name="l_ef98a0943623" formatted="false">"來自 Watch 通話"</string>
     <string name="l_efb27fe98e88" formatted="false">"讓 %s 協調"</string>
@@ -3373,13 +3373,13 @@
     <string name="l_f0314ab07bdf" formatted="false">"在你的螢幕上"</string>
     <string name="l_f05b1e53ab80" formatted="false">"尚未送達它的聊天"</string>
     <string name="l_f06ccf010de2" formatted="false">"登入成功"</string>
-    <string name="l_f074231cc62f" formatted="false">"Hermes Conduit for iOS"</string>
+    <string name="l_f074231cc62f" formatted="false">"Hermes CollaborativeIA for iOS"</string>
     <string name="l_f09b9f46808f" formatted="false">"你改為傳送了訊息，Hermes 不再等待這個問題的回答。"</string>
     <string name="l_f0bfa63a41ed" formatted="false">"連線到 Hermes 以管理它的 App。"</string>
     <string name="l_f0d0b0e94360" formatted="false">"接收穩定的 GitHub 發布版本。"</string>
     <string name="l_f0d34fcb855e" formatted="false">"已設定照片"</string>
     <string name="l_f0d8b2adf36b" formatted="false">"移除最後一輪使用者與助理的對話"</string>
-    <string name="l_f0e38fba35f3" formatted="false">"電腦上的 Conduit 可以把它的 Hermes 登入資訊傳送到這支手機，並為這支手機加密封存，途中任何人都無法讀取。"</string>
+    <string name="l_f0e38fba35f3" formatted="false">"電腦上的 CollaborativeIA 可以把它的 Hermes 登入資訊傳送到這支手機，並為這支手機加密封存，途中任何人都無法讀取。"</string>
     <string name="l_f0eb2b1f5ea4" formatted="false">"職責"</string>
     <string name="l_f104e81fdb78" formatted="false">"未加密的連線"</string>
     <string name="l_f1109d3dbc3c" formatted="false">"上次使用"</string>
@@ -3390,12 +3390,12 @@
     <string name="l_f18d1683ef56" formatted="false">"從 %s 下降"</string>
     <string name="l_f1bb84b40649" formatted="false">"最少使用優先"</string>
     <string name="l_f1da6ab77a83" formatted="false">"未命名裝置"</string>
-    <string name="l_f1de8beca8bc" formatted="false">"Conduit 無法連線到你的 Hermes 儀表板。請檢查此裝置的網路連線，並確認儀表板正在執行。"</string>
+    <string name="l_f1de8beca8bc" formatted="false">"CollaborativeIA 無法連線到你的 Hermes 儀表板。請檢查此裝置的網路連線，並確認儀表板正在執行。"</string>
     <string name="l_f2151bf6f4c1" formatted="false">"記憶、壓縮與子代理程式"</string>
-    <string name="l_f226bef92420" formatted="false">"點一下即可在 Conduit 中檢視。"</string>
-    <string name="l_f25178a76077" formatted="false">"已暫停：請更新此主機上的 Conduit 外掛程式，以分享你的行事曆和 iPhone 狀態。"</string>
+    <string name="l_f226bef92420" formatted="false">"點一下即可在 CollaborativeIA 中檢視。"</string>
+    <string name="l_f25178a76077" formatted="false">"已暫停：請更新此主機上的 CollaborativeIA 外掛程式，以分享你的行事曆和 iPhone 狀態。"</string>
     <string name="l_f264604373df" formatted="false">"在背景"</string>
-    <string name="l_f277fd295763" formatted="false">"推播中繼器要求註冊驗證，但 Conduit 無法完成。請先關閉通知再重新開啟，然後再試一次。"</string>
+    <string name="l_f277fd295763" formatted="false">"推播中繼器要求註冊驗證，但 CollaborativeIA 無法完成。請先關閉通知再重新開啟，然後再試一次。"</string>
     <string name="l_f27a59a10c21" formatted="false">"無法選出由誰回答，所以所有人都會回答。"</string>
     <string name="l_f2aab6bb5bb7" formatted="false">"你的語音伺服器無法朗讀回覆。"</string>
     <string name="l_f2c488582957" formatted="false">"貼上「%s」"</string>
@@ -3409,7 +3409,7 @@
     <string name="l_f341ad9a2b93" formatted="false">"記住它"</string>
     <string name="l_f3624da2d495" formatted="false">"房間設定已變更。"</string>
     <string name="l_f3711784577f" formatted="false">"需要選擇登入方式"</string>
-    <string name="l_f386ee535d29" formatted="false">"此儀表板使用瀏覽器登入。返回登入畫面後，Conduit 會開啟登入頁面。"</string>
+    <string name="l_f386ee535d29" formatted="false">"此儀表板使用瀏覽器登入。返回登入畫面後，CollaborativeIA 會開啟登入頁面。"</string>
     <string name="l_f39333badc61" formatted="false">"此設定檔的限制與執行預設值。大多數設定檔都不需要更改。"</string>
     <string name="l_f39634c38877" formatted="false">"你已核准"</string>
     <string name="l_f397c331a5f1" formatted="false">"工作已儲存，但其進階設定未儲存：%s"</string>
@@ -3425,7 +3425,7 @@
     <string name="l_f4847a7718a7" formatted="false">"已送達它的聊天"</string>
     <string name="l_f48b22222c23" formatted="false">"這台裝置無法掃描代碼，請改為輸入或貼上位址。"</string>
     <string name="l_f4c61aa67290" formatted="false">"聽寫需要麥克風和語音辨識的取用權限。你可以在「設定」中允許。"</string>
-    <string name="l_f4d1e555da57" formatted="false">"在 %1$s 通話期間，Conduit 會將你的麥克風音訊、逐字稿，以及 Hermes 加入的情境和工具結果傳送給 %2$s。其服務條款和隱私權政策適用。"</string>
+    <string name="l_f4d1e555da57" formatted="false">"在 %1$s 通話期間，CollaborativeIA 會將你的麥克風音訊、逐字稿，以及 Hermes 加入的情境和工具結果傳送給 %2$s。其服務條款和隱私權政策適用。"</string>
     <string name="l_f4e2c47048f1" formatted="false">"測試、排解或更改你的連線"</string>
     <string name="l_f4fb534baf61" formatted="false">"請 %s 協調任務、檢查檔案或執行工具。"</string>
     <string name="l_f50ef880a65e" formatted="false">"終端機後端為 Singularity 時使用的映像檔。"</string>
@@ -3439,7 +3439,7 @@
     <string name="l_f5c00d81dc28" formatted="false">"拍照或錄影需要相機取用權限。你可以在「設定」中允許。"</string>
     <string name="l_f5c8d04f7345" formatted="false">"允許委派代理程式啟動並協調自己的委派代理程式，最多到上方的深度。"</string>
     <string name="l_f5d332a557db" formatted="false">"「在每個聊天中顯示」會在所有聊天中顯示 Hermes 的思考過程。「需要時顯示」會隱藏它，並在步驟組的選單和回覆的⋯中提供「顯示思考過程」。「關閉」則在任何地方都隱藏。"</string>
-    <string name="l_f5d8e220d146" formatted="false">"Conduit 不會要求你開放原始的公用連接埠、建立防火牆規則或略過憑證檢查。"</string>
+    <string name="l_f5d8e220d146" formatted="false">"CollaborativeIA 不會要求你開放原始的公用連接埠、建立防火牆規則或略過憑證檢查。"</string>
     <string name="l_f620c1519b83" formatted="false">"這個連接器以 OAuth 登入。請從 Hermes 主控台完成登入。"</string>
     <string name="l_f673e54ed40e" formatted="false">"Qwen Live 拒絕了連線：%s"</string>
     <string name="l_f6848cde484b" formatted="false">"正在等你。打開聊天來回答。"</string>
@@ -3472,10 +3472,10 @@
     <string name="l_f8ca9098aaeb" formatted="false">"Hermes 想更改聯絡人"</string>
     <string name="l_f8dfaad6cf91" formatted="false">"伺服器錯誤（HTTP %s）"</string>
     <string name="l_f8f8163dcf4b" formatted="false">"顯示目前工作階段的狀態"</string>
-    <string name="l_f90ae3d712f7" formatted="false">"Conduit 目前未連線到 Hermes。它會自動重新連線，請稍後再試。"</string>
+    <string name="l_f90ae3d712f7" formatted="false">"CollaborativeIA 目前未連線到 Hermes。它會自動重新連線，請稍後再試。"</string>
     <string name="l_f9197b55df13" formatted="false">"詢問這張照片"</string>
     <string name="l_f922f483c919" formatted="false">"要中斷這個帳號的連接嗎？"</string>
-    <string name="l_f92607d1cefd" formatted="false">"Conduit 絕不會安裝或設定 Tailscale，也不會預設位址或連接埠：Hermes 會告訴你該用什麼。"</string>
+    <string name="l_f92607d1cefd" formatted="false">"CollaborativeIA 絕不會安裝或設定 Tailscale，也不會預設位址或連接埠：Hermes 會告訴你該用什麼。"</string>
     <string name="l_f92c73b039e7" formatted="false">"排程工作執行時，其報告會出現在該聊天室中。"</string>
     <string name="l_f92e7fa78a7e" formatted="false">"完整展開報告"</string>
     <string name="l_f9312169efb2" formatted="false">"已釘選"</string>
@@ -3485,7 +3485,7 @@
     <string name="l_f9547866358e" formatted="false">"請在下方選擇 UnifiedPush 分發器（ntfy、NextPush 或 Sunup），接收自架推播。"</string>
     <string name="l_f971209e2e1b" formatted="false">"不在其中的有：%s"</string>
     <string name="l_f9765235a857" formatted="false">"與機器人聊天相同"</string>
-    <string name="l_f98f1e90a700" formatted="false">"Conduit 無法讀取該影像。「向 Hermes 詢問畫面內容」需要截圖或其他影像。"</string>
+    <string name="l_f98f1e90a700" formatted="false">"CollaborativeIA 無法讀取該影像。「向 Hermes 詢問畫面內容」需要截圖或其他影像。"</string>
     <string name="l_f9a0ebd4c8a8" formatted="false">"沒有工作階段"</string>
     <string name="l_f9a4440fa3c1" formatted="false">"仍要連線"</string>
     <string name="l_f9b1f400d23f" formatted="false">"私人地點"</string>
@@ -3530,7 +3530,7 @@
     <string name="l_fc7dfe33d88e" formatted="false">"已啟用 · %s"</string>
     <string name="l_fc86bcf4153f" formatted="false">"儲存 Firebase 設定"</string>
     <string name="l_fc9368f5f880" formatted="false">"Hermes 會忘記這個連接器在此設定檔中的設定。"</string>
-    <string name="l_fcb7965e0aed" formatted="false">"這支手機上 Conduit 的位置資訊已關閉。"</string>
+    <string name="l_fcb7965e0aed" formatted="false">"這支手機上 CollaborativeIA 的位置資訊已關閉。"</string>
     <string name="l_fcc251ad8c36" formatted="false">"已連線，但其工具未能載入"</string>
     <string name="l_fce06e20e5f7" formatted="false">"留言"</string>
     <string name="l_fceb627b87f7" formatted="false">"失敗：%s"</string>
@@ -3548,7 +3548,7 @@
     <string name="l_fd9b5fbc80d5" formatted="false">"此檔案夾中還沒有內容。"</string>
     <string name="l_fda1f88d4a48" formatted="false">"已停止 %s"</string>
     <string name="l_fdb2a69daf22" formatted="false">"%s 需要你在聊天中回答後才能繼續。"</string>
-    <string name="l_fdd696a4d1df" formatted="false">"在 Conduit 開啟時說出短語，即可在這個設定檔上啟動語音。聆聽會在這支手機上執行，通話期間和背景中停止，聆聽時麥克風指示燈會保持開啟。"</string>
+    <string name="l_fdd696a4d1df" formatted="false">"在 CollaborativeIA 開啟時說出短語，即可在這個設定檔上啟動語音。聆聽會在這支手機上執行，通話期間和背景中停止，聆聽時麥克風指示燈會保持開啟。"</string>
     <string name="l_fddeefd0f3a7" formatted="false">"主機沒有此項目的同步路徑。"</string>
     <string name="l_fddfa8a287c2" formatted="false">"託管聊天室"</string>
     <string name="l_fe035157cda2" formatted="false">"連接埠"</string>
@@ -3562,7 +3562,7 @@
     <string name="l_feb5bead8e90_other" formatted="false">"還剩 %s 項"</string>
     <string name="l_feb6253f94e6" formatted="false">"你知道儀表板的連接埠。"</string>
     <string name="l_febf99538481" formatted="false">"%s 發現"</string>
-    <string name="l_fef65d00fb30" formatted="false">"透過系統瀏覽器登入時會自行使用 Authorization 標頭，因此這些請求不會帶上此標頭。如果代理伺服器需要此標頭，請使用密碼登入，或在 Hermes 主機上設定 HERMES_DASHBOARD_SESSION_TOKEN，Conduit 會改為詢問該權杖。"</string>
+    <string name="l_fef65d00fb30" formatted="false">"透過系統瀏覽器登入時會自行使用 Authorization 標頭，因此這些請求不會帶上此標頭。如果代理伺服器需要此標頭，請使用密碼登入，或在 Hermes 主機上設定 HERMES_DASHBOARD_SESSION_TOKEN，CollaborativeIA 會改為詢問該權杖。"</string>
     <string name="l_feff708248d9" formatted="false">"撥打給機器人"</string>
     <string name="l_ff1937b7c565" formatted="false">"%s 設定檔"</string>
     <string name="l_ff4fc0276e96" formatted="false">"設定檔"</string>

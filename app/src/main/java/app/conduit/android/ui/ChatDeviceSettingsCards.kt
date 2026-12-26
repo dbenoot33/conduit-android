@@ -148,7 +148,7 @@ fun ChatDeviceSettingsCards() {
             ) { on -> update { it.copy(cronReports = on) } }
             SwitchRow(
                 label = "Open reports in full",
-                help = "A report a scheduled job shows in a Bot Chat is folded to its first lines until you open it. Turn this on to show every report in full; Show less still folds one.",
+                help = "A report a scheduled job shows in a Agent Chat is folded to its first lines until you open it. Turn this on to show every report in full; Show less still folds one.",
                 checked = values.openReportsInFull,
             ) { on -> update { it.copy(openReportsInFull = on) } }
         }

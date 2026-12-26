@@ -111,13 +111,13 @@ sealed class ShortcutSendOutcome(val key: String) {
 
 enum class ShortcutSendErrorKind(val defaultMessage: () -> String) {
     Empty({ tr("There's no text to send. Give Send to Hermes a message.") }),
-    OutOfTime({ tr("Conduit ran out of time before it could send this. Nothing was sent; try again.") }),
-    NotConnected({ tr("Conduit couldn't reach Hermes. Open Conduit and check the connection.") }),
-    ChatUnavailable({ tr("Conduit couldn't find that chat on Hermes, so nothing was sent. Pick another chat.") }),
-    ChatUnconfirmed({ tr("Conduit couldn't confirm that chat on Hermes, so nothing was sent. Try again.") }),
-    ChatOnAnotherDashboard({ tr("That chat is on another Hermes dashboard. Switch to it in Conduit first, then run this again.") }),
-    ProfileOnAnotherDashboard({ tr("That profile is on another Hermes dashboard. Switch to it in Conduit first, then run this again.") }),
-    ReopenFailed({ tr("Conduit couldn't reopen that chat, so nothing was sent. Open it in Conduit and try again.") }),
+    OutOfTime({ tr("CollaborativeIA ran out of time before it could send this. Nothing was sent; try again.") }),
+    NotConnected({ tr("CollaborativeIA couldn't reach Hermes. Open CollaborativeIA and check the connection.") }),
+    ChatUnavailable({ tr("CollaborativeIA couldn't find that chat on Hermes, so nothing was sent. Pick another chat.") }),
+    ChatUnconfirmed({ tr("CollaborativeIA couldn't confirm that chat on Hermes, so nothing was sent. Try again.") }),
+    ChatOnAnotherDashboard({ tr("That chat is on another Hermes dashboard. Switch to it in CollaborativeIA first, then run this again.") }),
+    ProfileOnAnotherDashboard({ tr("That profile is on another Hermes dashboard. Switch to it in CollaborativeIA first, then run this again.") }),
+    ReopenFailed({ tr("CollaborativeIA couldn't reopen that chat, so nothing was sent. Open it in CollaborativeIA and try again.") }),
 }
 
 /** A failure a run reports in words the person can act on (iOS `ShortcutSendError`). */

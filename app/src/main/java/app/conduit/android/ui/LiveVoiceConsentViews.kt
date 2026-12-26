@@ -53,7 +53,7 @@ internal fun LiveVoiceConsentPanel(
         )
         Text(
             text = trf(
-                "During a %s call, Conduit sends your microphone audio, the transcript, and the context and tool results Hermes adds to %s. Their terms and privacy policy apply.",
+                "During a %s call, CollaborativeIA sends your microphone audio, the transcript, and the context and tool results Hermes adds to %s. Their terms and privacy policy apply.",
                 provider.displayName,
                 provider.company,
             ),
@@ -70,7 +70,7 @@ internal fun LiveVoiceConsentPanel(
             )
         }
         Text(
-            text = tr("Conduit asks once for each provider. You can take it back in Settings > Voice."),
+            text = tr("CollaborativeIA asks once for each provider. You can take it back in Settings > Voice."),
             style = MaterialTheme.typography.bodySmall,
             color = ConduitColors.TextSecondary,
             textAlign = TextAlign.Center,

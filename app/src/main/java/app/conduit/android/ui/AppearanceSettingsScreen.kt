@@ -131,7 +131,7 @@ fun AppearanceSettingsScreen(onBack: () -> Unit, unavailableTabs: Set<V2Tab> = e
                         color = ConduitColors.TextSecondary,
                     )
                     AccentPreview(accentLabel = currentAccentLabel)
-                    Footnote(tr("Choose the color of your own messages and Conduit’s highlights."))
+                    Footnote(tr("Choose the color of your own messages and CollaborativeIA’s highlights."))
                     AccentSwatches(
                         selected = currentAccent,
                         onSelect = { AppearanceSettings.setAccent(context, it) },
@@ -156,7 +156,7 @@ fun AppearanceSettingsScreen(onBack: () -> Unit, unavailableTabs: Set<V2Tab> = e
                         labelOf = { it.title },
                         onSelect = { AppearanceSettings.setPreference(context, it) },
                     )
-                    Footnote(tr("Choose how Conduit appears across this device."))
+                    Footnote(tr("Choose how CollaborativeIA appears across this device."))
                 }
             }
         }
@@ -177,7 +177,7 @@ fun AppearanceSettingsScreen(onBack: () -> Unit, unavailableTabs: Set<V2Tab> = e
                         labelOf = { it.title },
                         onSelect = { AppearanceSettings.setFaceStyle(context, it) },
                     )
-                    Footnote(tr("Choose the shape of bot and profile pictures and group chat icons. People’s own pictures stay round."))
+                    Footnote(tr("Choose the shape of agent and profile pictures and group chat icons. People’s own pictures stay round."))
                 }
             }
         }
@@ -218,7 +218,7 @@ fun AppearanceSettingsScreen(onBack: () -> Unit, unavailableTabs: Set<V2Tab> = e
             ConduitSettingsCard(modifier = Modifier.fillMaxWidth()) {
                 Column(modifier = Modifier.fillMaxWidth()) {
                     Box(Modifier.padding(start = 14.dp, end = 14.dp, top = 14.dp)) {
-                        Footnote(tr("Choose the order of the tabs, hide the ones you don't use, and add Pulse, Artifacts or Inbox as tabs. Conduit opens on the first tab."))
+                        Footnote(tr("Choose the order of the tabs, hide the ones you don't use, and add Pulse, Artifacts or Inbox as tabs. CollaborativeIA opens on the first tab."))
                     }
                     SettingsBadgeRow(
                         title = tr("Edit Tabs"),
@@ -244,7 +244,7 @@ fun AppearanceSettingsScreen(onBack: () -> Unit, unavailableTabs: Set<V2Tab> = e
                         selected = AppLanguageController.selection,
                         onSelect = { tag -> context.findActivity()?.let { AppLanguageController.select(it, tag) } },
                     )
-                    Footnote(tr("Choose the language Conduit’s interface uses. Speech, transcription, and provider language settings are unaffected."))
+                    Footnote(tr("Choose the language CollaborativeIA’s interface uses. Speech, transcription, and provider language settings are unaffected."))
                 }
             }
         }

@@ -57,7 +57,7 @@ class ArtifactsApi(private val http: DashboardHttp) {
         const val PAGE_SIZE = 60
 
         /** iOS `Failure.malformed`, in the words the plugin's other routes use. */
-        const val MALFORMED = "The host's answer couldn't be read. Update the Conduit plugin and try again."
+        const val MALFORMED = "The host's answer couldn't be read. Update the CollaborativeIA plugin and try again."
 
         /**
          * The list's query, in iOS' order: the page size, each of the chat's

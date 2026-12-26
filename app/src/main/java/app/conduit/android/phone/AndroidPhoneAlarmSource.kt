@@ -38,11 +38,11 @@ import java.util.Locale
 import java.util.UUID
 
 sealed class PhoneAlarmError(message: String) : Exception(message) {
-    class Denied : PhoneAlarmError(tr("Conduit isn't allowed to set exact alarms. Allow it in Android Settings."))
+    class Denied : PhoneAlarmError(tr("CollaborativeIA isn't allowed to set exact alarms. Allow it in Android Settings."))
     class Past : PhoneAlarmError(tr("That alarm time has already passed."))
     class NotFound : PhoneAlarmError(tr("That alarm isn't on this phone any more."))
     class Unavailable : PhoneAlarmError(tr("Alarms couldn't be reached just now. Try again."))
-    class NotOnScreen : PhoneAlarmError(tr("Open Conduit to start a timer in the Clock app."))
+    class NotOnScreen : PhoneAlarmError(tr("Open CollaborativeIA to start a timer in the Clock app."))
     class NoClockApp : PhoneAlarmError(tr("No Clock app on this phone can handle timers."))
     class SystemTimerFailed : PhoneAlarmError(tr("Couldn't start the timer in the Clock app."))
 }
@@ -291,7 +291,7 @@ class AndroidPhoneAlarmSource(
     companion object {
         const val CHANNEL_ALARMS = "conduit-phone-alarms"
         internal const val SYSTEM_TIMER_APPLIED_NOTE =
-            "Started in the Android Clock app. Android doesn't let Conduit read or cancel system timers."
+            "Started in the Android Clock app. Android doesn't let CollaborativeIA read or cancel system timers."
         private const val PI_FLAGS = PendingIntent.FLAG_UPDATE_CURRENT or PendingIntent.FLAG_IMMUTABLE
 
         fun setTimerIntent(seconds: Int, label: String?): Intent = Intent(AlarmClock.ACTION_SET_TIMER).apply {

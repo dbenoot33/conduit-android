@@ -852,7 +852,7 @@ class SignInViewModel(
         _state.update {
             it.copy(
                 edgeBrowserUrl = null, busy = false,
-                error = tr("This dashboard asks for sign-in through its sign-in service, which Conduit cannot open yet."),
+                error = tr("This dashboard asks for sign-in through its sign-in service, which CollaborativeIA cannot open yet."),
             )
         }
     }
@@ -1137,7 +1137,7 @@ class SignInViewModel(
             AuthError.AccessDenied, is AuthError.Network -> ConnectionSetupTestFailure.of(e).message
             is AuthError.Server -> "The dashboard returned an error (HTTP ${e.status})."
             AuthError.SessionExpired -> tr("Your sign-in expired. Sign in again.")
-            AuthError.NoSignInMethod -> tr("This dashboard offers no sign-in Conduit can use.")
+            AuthError.NoSignInMethod -> tr("This dashboard offers no sign-in CollaborativeIA can use.")
             AuthError.UnexpectedResponse -> tr("The dashboard answered unexpectedly. Try again.")
         }
 
