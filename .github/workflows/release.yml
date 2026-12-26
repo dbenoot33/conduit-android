@@ -45,16 +45,20 @@ jobs:
           KEY_PASSWORD: ${{ secrets.KEY_PASSWORD }}
         run: |
           if [ -z "$KEYSTORE_BASE64" ]; then
-            echo "::error::KEYSTORE_BASE64 secret is not set. See docs/RELEASE-GITHUB.md."
-            exit 1
-          fi
-          echo "$KEYSTORE_BASE64" | base64 -d > conduit-upload.jks
-          cat > keystore.properties <<EOF
+            # Fork CollaborativeIA : pas de secret de signature (keystore = chez
+            # David, hors CI). On construit un APK NON SIGNE (plan J4 : signature
+            # release =etape separee). Voir docs/RELEASE-GITHUB.md.
+            echo "::warning::No KEYSTORE_BASE64 secret; building an UNSIGNED release (upload signing stays with the owner)."
+            rm -f keystore.properties
+          else
+            echo "$KEYSTORE_BASE64" | base64 -d > conduit-upload.jks
+            cat > keystore.properties <<EOF
           storeFile=conduit-upload.jks
           storePassword=$KEYSTORE_PASSWORD
           keyAlias=$KEY_ALIAS
           keyPassword=$KEY_PASSWORD
           EOF
+          fi
 
       # Run debug unit tests before writing app/google-services.json: debug builds
       # use the .debug applicationIdSuffix, whereas the release Firebase config only
